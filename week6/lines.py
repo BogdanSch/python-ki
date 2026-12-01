@@ -14,7 +14,7 @@ class LineSegment:
         """
         return (end.y - begin.y) / (end.x - begin.x)
         
-    def 
+    def length(self)
 
 if __name__ == '__main__':
     segment = LineSegment(Point(1, 1), Point(3, 2))
