@@ -4,7 +4,7 @@ class RGB:
         self._green = green
         self._blue = blue
         
-    def set_red()
+    def set_red(self, red)
         
     def lighter(self, factor: float) -> 'RGB':
         """
