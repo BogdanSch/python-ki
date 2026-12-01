@@ -10,6 +10,9 @@ class Country:
         >>> usa = Country('United States of America', 313914040, 9826675)
         >>> canada.is_larger(usa)
         True
+                >>> usa = Country('United States of America', 313914040, 9826675)
+        >>> canada.is_larger(usa)
+        True
         """
         return self.area > other.area
         
