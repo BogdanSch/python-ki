@@ -13,7 +13,7 @@ class LineSegment:
         >>> ln1 = LineSegment(Point(1, 1), Point(3, 2))
         >>> ln1.slope()
         0.5
-        >>> ln2 = LineSegment(Point(1, 1), Point(3, 2))
+        >>> ln2 = LineSegment(Point(1, 1), Point(4, 2))
         >>> ln.slope()
         0.5
         """
