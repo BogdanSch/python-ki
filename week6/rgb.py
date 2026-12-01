@@ -11,8 +11,8 @@ class RGB:
         """
         
         value = factor * 255
-        new_red = 
-        return RGB(self._red + value, self._green + value, self._blue + value)
+        new_red = self._red + value
+        return RGB(, self._green + value, self._blue + value)
     
     def darker(self, factor: float) -> 'RGB':
         value = factor * 255
