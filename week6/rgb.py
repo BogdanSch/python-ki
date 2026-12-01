@@ -20,7 +20,7 @@ class RGB:
         return RGB(255 - self._red, 255 - self._green, 255 - self._blue)
         
     def to_hex(self) -> str:
-        
+        part_1 = 
         return hex(self._red, self._green, self._blue)
 
 if __name__ == '__main__':
