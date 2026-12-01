@@ -1,5 +1,4 @@
 if __name__ == '__main__':
-
     # stap 1
     # per land: naam, aantal mensen, opp. in vierkante kilometers
     canada = Country('Canada', 34482779, 9984670)
