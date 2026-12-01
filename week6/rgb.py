@@ -10,6 +10,13 @@ class RGB:
             self._red = 255
         elif new_red < 0:
             self._red = 0
+    
+    def set_red(self, value: int) -> None:
+       new_red = self._red + value
+        if new_red > 255:
+            self._red = 255
+        elif new_red < 0:
+            self._red = 0
         
     def lighter(self, factor: float) -> 'RGB':
         """
