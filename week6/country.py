@@ -11,7 +11,7 @@ class Country:
         >>> canada.is_larger(usa)
         True
         >>> uk = Country('United Kingdom', 69_483_939, 244_376)
-        >>> canada.is_larger(usa)
+        >>> canada.is_larger(u)
         True
         """
         return self.area > other.area
