@@ -4,8 +4,10 @@ class RGB:
         self._green = green
         self._blue = blue
         
-    def set_red(self, red: int) -> None:
-        
+    def set_red(self, value: int) -> None:
+       new_red = self._red + value
+        if new_red > 255:
+            new_red = 255
         
     def lighter(self, factor: float) -> 'RGB':
         """
