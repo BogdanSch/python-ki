@@ -18,7 +18,7 @@ class LineSegment:
         """
         >>> length()
         """
-        return float((** 2 + ** 2) ** 0.5)
+        return float(((self.end.x) ** 2 + ** 2) ** 0.5)
 
 if __name__ == '__main__':
     segment = LineSegment(Point(1, 1), Point(3, 2))
