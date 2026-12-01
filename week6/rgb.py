@@ -6,7 +6,7 @@ class RGB:
         
     def _get_valid_color_code(self, value: int) -> int:
         if value > 255:
-            self._red = 255
+            return 255
         elif value < 0:
             return 0
         else:
