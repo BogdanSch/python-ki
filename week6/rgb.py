@@ -24,7 +24,7 @@ class RGB:
         hex_green = hex(self._green)[1:]
         hex_blue = hex(self._blue)[1:]
         
-        return hex_red + hex_green + hex_blue
+        return f"#{hex_red}{hex_green}{hex_blue}"
 
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
