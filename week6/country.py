@@ -8,7 +8,8 @@ class Country:
         """
         >>> canada = Country('Canada', 34482779, 9984670)
         >>> usa = Country('United States of America', 313914040, 9826675)
-        >>> canada.is_larger(usa) # geeft True
+        >>> canada.is_larger(usa)
+        
         """
         return self.area > other.area
 
