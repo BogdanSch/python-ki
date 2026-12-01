@@ -22,7 +22,6 @@ class RGB:
         else:
             self._green = new_value
     
-    
     def set_green(self, value: int) -> None:
         new_value = self._red + value
         if new_value > 255:
