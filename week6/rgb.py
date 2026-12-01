@@ -7,7 +7,7 @@ class RGB:
     def lighter(self, factor: float) -> 'RGB':
         """
         >>> c = RGB(100, 150, 200)
-        >>> 
+        >>> c.lighter(0.2)
         """
         value = factor * 255
         return RGB(self._red + factor, self._green + factor, self._blue + percentage)
