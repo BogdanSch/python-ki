@@ -19,7 +19,7 @@ class Country:
         >>> c.population_density()
         0.1
         >>> a = Country('Land A', 50000, 50000)
-        >>> c.population_density()
+        >>> a.population_density()
         1
         """
         return self.population / self.area
