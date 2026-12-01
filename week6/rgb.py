@@ -22,7 +22,9 @@ class RGB:
     def to_hex(self) -> str:
         hex_red = hex(self._red)
         hex_green = hex(self._green)
-        return hex(, , self._blue)
+        hex_blue = hex(self._blue)
+        
+        return hex(, , )
 
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
