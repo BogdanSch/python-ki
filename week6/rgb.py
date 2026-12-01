@@ -5,7 +5,7 @@ class RGB:
         self._blue = blue
         
     def lighter(self) -> 'RGB':
-        return 
+        return RGB()
 
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
