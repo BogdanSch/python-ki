@@ -9,8 +9,7 @@ class RGB:
             return 255
         elif value < 0:
             return 0
-        else:
-            self._red = new_value
+        self._red = new_value
         
     def set_red(self, value: int) -> None:
         new_value = self._red + value
