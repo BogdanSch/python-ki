@@ -1,5 +1,5 @@
 class Point:
-    def __init__(x: int, y: int) -> None:
+    def __init__(self, x: int, y: int) -> None:
         self.x = x
         self.y = y
 
@@ -8,7 +8,7 @@ class LineSegment:
         self._begin = begin 
         self._end = end
         
-    def 
+    def slope(self)
 
 if __name__ == '__main__':
     segment = LineSegment(Point(1, 1), Point(3, 2))
