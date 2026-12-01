@@ -8,6 +8,7 @@ class RGB:
        new_red = self._red + value
         if new_red > 255:
             new_red = 255
+        elif new
         
     def lighter(self, factor: float) -> 'RGB':
         """
