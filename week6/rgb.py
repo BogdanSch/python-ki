@@ -5,7 +5,12 @@ class RGB:
         self._blue = blue
         
     def _get_valid_color_code(self, value: int) -> int:
-        
+        if value > 255:
+            self._red = 255
+        elif new_red < 0:
+            self._red = 0
+        else:
+            self._red = new_value
         
     def set_red(self, value: int) -> None:
         new_value = self._red + value
