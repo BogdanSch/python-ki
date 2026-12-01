@@ -4,7 +4,7 @@ class RGB:
         self._green = green
         self._blue = blue
         
-    def _get_valid_color_code(self, value: int) -> int:
+    def _get_valid_color_code(value: int) -> int:
         if value > 255:
             return 255
         elif value < 0:
