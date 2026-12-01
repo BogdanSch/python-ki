@@ -5,8 +5,8 @@ class RGB:
         self._blue = blue
         
     def set_red(self, value: int) -> None:
-        new_red = self._red + value
-        if new_red > 255:
+        newvalue = self._red + value
+        if newvalue > 255:
             self._red = 255
         elif new_red < 0:
             self._red = 0
