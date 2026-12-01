@@ -22,7 +22,7 @@ class Country:
         return self.population / self.area
         
     def __str__() -> str:
-        return f"{self.name} has a population of {self.population} "
+        return f"{self.name} has a population of {self.population} and is "
 
 if __name__ == '__main__':
     # stap 1
