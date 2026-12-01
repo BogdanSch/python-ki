@@ -14,7 +14,8 @@ class RGB:
     def darker(self, factor: float) -> 'RGB':
         value = factor * 255
         return RGB(self._red - factor, self._green - factor, self._blue - percentage)
-        
+    
+    def 
 
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
