@@ -30,7 +30,7 @@ class Country:
     def __str__(self) -> str:
         """
         >>> canada = Country('Canada', 34482779, 9984670)
-        
+        >>> print()
         """
         return f"{self.name} has a population of {self.population} and is {self.area} square km."
 
