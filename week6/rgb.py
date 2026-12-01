@@ -1,5 +1,6 @@
 class RGB:
-    
+    def __init__(self) -> None:
+        self._red = 
 
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
