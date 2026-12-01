@@ -29,7 +29,7 @@ class RGB:
         elif new_red < 0:
             self._blue = 0
         else:
-            self._green = new_value
+            self._blue = new_value
         
     def lighter(self, factor: float) -> 'RGB':
         """
