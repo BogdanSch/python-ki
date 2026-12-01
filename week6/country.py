@@ -1,5 +1,5 @@
 class Country:
-    def __init__(self, name: str, population: int, )
+    def __init__(self, name: str, population: int, area: int) -> None:
     def is_larger(self, other: 'Country'):
     ...
 
