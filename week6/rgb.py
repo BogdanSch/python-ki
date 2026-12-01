@@ -18,6 +18,8 @@ class RGB:
     
     def invert(self) -> 'RGB':
         return RGB(255 - self._red, 255 - self._green, 255 - self._blue)
+        
+    def 
 
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
