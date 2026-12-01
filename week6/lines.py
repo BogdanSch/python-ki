@@ -24,7 +24,7 @@ class LineSegment:
         >>> ln1 = LineSegment(Point(1, 0), Point(4, 0))
         >>> ln1.length()
         3.0
-        >>> ln2 = LineSegment(Point(1, 0), Point(4, 0))
+        >>> ln2 = LineSegment(Point(0, 0), Point(4, 0))
         >>> ln2.length()
         3.0
         """
