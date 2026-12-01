@@ -4,7 +4,8 @@ class RGB:
         self._green = green
         self._blue = blue
         
-    def _get_valid_color_code(self, )
+    def _get_valid_color_code(self, value: int) -> int:
+        
         
     def set_red(self, value: int) -> None:
         new_value = self._red + value
