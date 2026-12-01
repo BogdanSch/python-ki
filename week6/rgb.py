@@ -8,7 +8,7 @@ class RGB:
         """
         >>>
         """
-        percentage = factor * 255
+        value = factor * 255
         return RGB(self._red * factor, self._green * factor, self._blue * percentage)
     
     def darker(self, factor: float) -> 'RGB':
