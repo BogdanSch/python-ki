@@ -5,7 +5,7 @@ class Point:
 
 class LineSegment:
     def __init__(begin: 'Point', end: 'Point') -> None:
-        self.begin = begin 
+        self._begin = begin 
         self.end
 
 if __name__ == '__main__':
