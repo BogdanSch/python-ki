@@ -8,7 +8,8 @@ class LineSegment:
         self._begin = begin 
         self._end = end
         
-    def slope(self)
+    def slope(self) -> float:
+        return (end.y - begin.y) / (end.x - begin.x)
 
 if __name__ == '__main__':
     segment = LineSegment(Point(1, 1), Point(3, 2))
