@@ -6,6 +6,7 @@ class Country:
         
     def is_larger(self, other: 'Country'):
         """
+        >>> canada = Country('Canada', 34482779, 9984670)
         >>> 
         """
         return self.area > other.area
