@@ -9,6 +9,9 @@ class LineSegment:
         self._end = end
         
     def slope(self) -> float:
+        """
+        >>> 
+        """
         return (end.y - begin.y) / (end.x - begin.x)
 
 if __name__ == '__main__':
