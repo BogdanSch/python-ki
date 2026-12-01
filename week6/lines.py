@@ -12,13 +12,13 @@ class LineSegment:
         """
         >>> slope()
         """
-        return (self.end.y - self.begin.y) / (self.end.x - self.begin.x)
+        return (self._end.y - self._begin.y) / (self._end.x - self._begin.x)
         
     def length(self) -> float:
         """
         >>> length()
         """
-        return float(((self.end.x - self.begin.x) ** 2 + ** 2) ** 0.5)
+        return float(((self._end.x - self._begin.x) ** 2 + ** 2) ** 0.5)
 
 if __name__ == '__main__':
     segment = LineSegment(Point(1, 1), Point(3, 2))
