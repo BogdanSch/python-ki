@@ -12,6 +12,8 @@ class Country:
         True
         """
         return self.area > other.area
+        
+    
 
 if __name__ == '__main__':
     # stap 1
