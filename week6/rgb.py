@@ -21,8 +21,8 @@ class RGB:
         
     def to_hex(self) -> str:
         hex_red = hex(self._red)[1:]
-        hex_green = hex(self._green)
-        hex_blue = hex(self._blue)
+        hex_green = hex(self._green)[1:]
+        hex_blue = hex(self._blue)[1:]
         
         return hex(, , )
 
