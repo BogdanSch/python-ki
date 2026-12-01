@@ -6,7 +6,7 @@ class Country:
         
     def is_larger(self, other: 'Country'):
         """
-        
+        >>> 
         """
         return self.area > other.area
 
