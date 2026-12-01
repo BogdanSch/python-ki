@@ -12,7 +12,7 @@ class LineSegment:
         """
         >>> slope()
         """
-        return (end.y - begin.y) / (end.x - begin.x)
+        return (self.end.y - self.begin.y) / (self.end.x - self.begin.x)
         
     def length(self)
 
