@@ -15,7 +15,7 @@ class Country:
         
     def population_density(self) -> float:
         """
-        >>> c = Country('Canada', 34482779, 9984670)
+        >>> c = Country('Canada', 100, 9984670)
         >>> canada.population_density(usa)
         0.1
         """
