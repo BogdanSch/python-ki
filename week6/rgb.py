@@ -1,5 +1,5 @@
 class RGB:
-    def __init__(self, red: int, ) -> None:
+    def __init__(self, red: int, green: int, blue: int) -> None:
         self._red = 
 
 if __name__ == '__main__':
