@@ -10,7 +10,7 @@ class Country:
         >>> usa = Country('United States of America', 313914040, 9826675)
         >>> canada.is_larger(usa)
         True
-        >>> uk = Country('United Kingdom', 69483_939, 9826675)
+        >>> uk = Country('United Kingdom', 69_483_939, 9826675)
         >>> canada.is_larger(usa)
         True
         """
