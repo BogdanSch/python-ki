@@ -1,5 +1,5 @@
 class Country:
-    def __init__(self, )
+    def __init__(self, n)
     def is_larger(self, other: 'Country'):
     ...
 
