@@ -30,7 +30,7 @@ class LineSegment:
         """
         part_1 = (self._end.x - self._begin.x) ** 2
         part_2 = (self._end.y - self._begin.y) ** 2
-        return float(( + ) ** 0.5)
+        return float((part_1 + part_2) ** 0.5)
 
 if __name__ == '__main__':
     segment = LineSegment(Point(1, 1), Point(3, 2))
