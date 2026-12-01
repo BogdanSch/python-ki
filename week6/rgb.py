@@ -16,7 +16,7 @@ class RGB:
         return RGB(self._red - factor, self._green - factor, self._blue - percentage)
     
     def invert(self) -> 'RGB':
-        return RGB(255 - )
+        return RGB(255 - self._red, 255 - self._green, 255 - self._blue)
 
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
