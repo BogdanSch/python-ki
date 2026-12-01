@@ -13,7 +13,8 @@ class Country:
         """
         return self.area > other.area
         
-    def population_density(self) -> f
+    def population_density(self) -> float:
+        
 
 if __name__ == '__main__':
     # stap 1
