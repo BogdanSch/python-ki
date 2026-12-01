@@ -9,7 +9,6 @@ class RGB:
         >>> c = RGB(100, 150, 200)
         >>> c.lighter(0.2)
         """
-        
         value = factor * 255
         new_red = self._red + value
         new_green = self._green + value
