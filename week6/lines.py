@@ -1,5 +1,5 @@
 class Point:
-    def __init__():
+    def __init__(x: int, y: int) -> :
 
 if __name__ == '__main__':
     segment = LineSegment(Point(1, 1), Point(3, 2))
