@@ -8,7 +8,7 @@ class RGB:
         if value > 255:
             self._red = 255
         elif value < 0:
-            self._red = 0
+            return 0
         else:
             self._red = new_value
         
