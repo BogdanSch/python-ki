@@ -22,7 +22,7 @@ class Country:
         return self.population / self.area
         
     def __str__() -> str:
-        
+        return 
 
 if __name__ == '__main__':
     # stap 1
