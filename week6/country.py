@@ -1,8 +1,13 @@
 class Country:
     def __init__(self, name: str, population: int, area: int) -> None:
+        self.name = name
+        self.population = population
+        self.area = area
         
     def is_larger(self, other: 'Country'):
-    
+        """
+        
+        """
 
 if __name__ == '__main__':
     # stap 1
