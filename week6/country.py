@@ -8,7 +8,7 @@ class Country:
         """
         
         """
-        return self.
+        return self.area > other.area
 
 if __name__ == '__main__':
     # stap 1
