@@ -21,6 +21,7 @@ class LineSegment:
         
     def length(self) -> float:
         """
+        >>> ln1 = LineSegment(Point(1, 1), Point(3, 2))
         >>> length()
         """
         return float(((self._end.x - self._begin.x) ** 2 + (self._end.y - self._begin.y) ** 2) ** 0.5)
