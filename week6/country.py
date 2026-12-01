@@ -17,7 +17,7 @@ class Country:
         """
         >>> canada = Country('Canada', 34482779, 9984670)
         >>> canada.population_density(usa)
-        
+        0.1
         """
         return self.population / self.area
         
