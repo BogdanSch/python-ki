@@ -28,7 +28,7 @@ class LineSegment:
         >>> ln2.length()
         10.0
         """
-        
+        part_1 = 
         return float(((self._end.x - self._begin.x) ** 2 + (self._end.y - self._begin.y) ** 2) ** 0.5)
 
 if __name__ == '__main__':
