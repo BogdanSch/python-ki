@@ -1,3 +1,6 @@
+class RGB:
+    
+
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
     print(c)
