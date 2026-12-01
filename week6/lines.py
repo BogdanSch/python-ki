@@ -15,7 +15,7 @@ class LineSegment:
         0.5
         >>> ln2 = LineSegment(Point(1, 1), Point(2, 2))
         >>> ln.slope()
-        0.5
+        1
         """
         return (self._end.y - self._begin.y) / (self._end.x - self._begin.x)
         
