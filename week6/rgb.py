@@ -11,7 +11,7 @@ class RGB:
         """
         value = factor * 255
         new_red = self._red + value
-        if 
+        if new_red > 
         new_green = self._green + value
         new_blue = self._blue + value
         return RGB(new_red, new_green, new_blue)
