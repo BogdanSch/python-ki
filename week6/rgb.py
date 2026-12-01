@@ -4,7 +4,7 @@ class RGB:
         self._green = green
         self._blue = blue
         
-    def lighter(self, percentage: float) -> 'RGB':
+    def lighter(self, factor: float) -> 'RGB':
         factor = percentage * 255
         return RGB(self._red * factor, )
 
