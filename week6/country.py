@@ -1,3 +1,7 @@
+class Country:
+    def is_larger(self, other: 'Country'):
+    ...
+
 if __name__ == '__main__':
     # stap 1
     # per land: naam, aantal mensen, opp. in vierkante kilometers
