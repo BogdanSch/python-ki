@@ -1,5 +1,4 @@
 class RGB:
-
     def __init__(self, red: int, green: int, blue: int) -> None:
         self._red = self._get_valid_color_code(red)
         self._green = self._get_valid_color_code(green)
