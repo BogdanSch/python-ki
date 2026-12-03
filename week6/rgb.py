@@ -30,7 +30,7 @@ class RGB:
         >>> c._blue
         252
         """
-        new_red = self._get_valid_color_code(round(self._red + factor * (255 - self._red)))
+        new_red = self._get_valid_color_code(round(self.red + factor * (255 - self.red)))
         new_green = self._get_valid_color_code(round(self._green + factor * (255 - self._green)))
         new_blue = self._get_valid_color_code(round(self._blue + factor * (255 - self._blue)))
 
