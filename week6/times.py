@@ -1,6 +1,9 @@
 class Time:
     def __init__(self, text_time: str) -> None:
-        self.text_time = 
+        self.text_time = text_time
+        
+    def to_seconds(self) -> int:
+     return self.hours * 3600 + self.minutes * 60 + self.seconds
 
 if __name__ == '__main__':
     t = Time("10:31:00")
