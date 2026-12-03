@@ -10,7 +10,6 @@ class Point:
         7
         >>> p.y
         2
-
         >>> p = Point(-1, 4) + Point(3, 2)
         >>> p.x
         2
