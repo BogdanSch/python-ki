@@ -10,7 +10,7 @@ class Time:
         return Time()
         
     def __add__(self, other: int):
-        self._to_seconds() + other
+        new_time_seconds = self._to_seconds() + other
 
     def __sub__(self, other: int):
         ...
