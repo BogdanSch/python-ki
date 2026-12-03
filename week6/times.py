@@ -11,7 +11,7 @@ class Time:
     # def to_hours(self) -> int
         
     def next_hour(self) -> 'Time':
-        new_hours = self.hours + 1
+        new_hours = self.hours + 1 % 23
         if new_hours > 23:
             
         return Time()
