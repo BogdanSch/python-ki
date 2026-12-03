@@ -15,6 +15,12 @@ class Time:
         return self.hours * 3600 + self.minutes * 60 + self.seconds
         
     def next_hour(self) -> 'Time':
+        """
+        >>> str(Time("10:31:00").next_hour())
+        '11:00:00'
+        >>> str(Time("23:15:42").next_hour())
+        '00:00:00'
+        """
         new_hours = self.hours + 1 % 23
         text_time = f"{new_hours}:{self.minutes}:{self.seconds}"
         return Time(text_time)
