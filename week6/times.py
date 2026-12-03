@@ -62,12 +62,11 @@ class Time:
         
     def __sub__(self, other: int):
         """
-    >>> str(Time("10:31:00") - 45)
-    '10:30:15'
-
-    >>> str(Time("00:00:30") - 60)
-    '23:59:30'
-    """
+        >>> str(Time("10:31:00") - 45)
+        '10:30:15'
+        >>> str(Time("00:00:30") - 60)
+        '23:59:30'
+        """
         new_seconds = self.to_seconds() + other % 24 * 3600
         
         new_hours = new_seconds % 3600
