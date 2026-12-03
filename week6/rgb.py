@@ -96,7 +96,7 @@ class RGB:
         return f"#{hex_red}{hex_green}{hex_blue}"
         
     def __str__(self) -> str:
-        return f"RGB({self._red}, {self._green}, {self._blue})"
+        return f"RGB({self.red}, {self._green}, {self._blue})"
         
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
