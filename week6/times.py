@@ -78,13 +78,13 @@ class Time:
         return Time(text_time)
         
     def __str__(self) -> str:
-            """
-    >>> str(Time("10:31:00"))
-    '10:31:00'
-
-    >>> str(Time("01:02:03"))
-    '01:02:03'
-    """
+        """
+        >>> str(Time("10:31:00"))
+        '10:31:00'
+    
+        >>> str(Time("01:02:03"))
+        '01:02:03'
+        """
         return f"{self.hours}:{self.minutes}:{self.seconds}"
 
 if __name__ == '__main__':
