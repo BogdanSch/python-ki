@@ -84,7 +84,7 @@ class Time:
         >>> str(Time("01:02:03"))
         '01:02:03'
         """
-        return f"{self.hours:02d}:{self.minutes}:{self.seconds}"
+        return f"{self.hours:02d}:{self.minutes:02d}:{self.seconds:02d}"
 
 if __name__ == '__main__':
     t = Time("10:31:00")
