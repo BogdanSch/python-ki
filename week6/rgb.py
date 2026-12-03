@@ -62,7 +62,7 @@ class RGB:
         >>> RGB(0, 15, 255).to_hex()
         '#000fff'
         """
-        hex_red = hex(self._red)[2:].zfill(2)
+        hex_red = hex(self._red)[2:]
         hex_green = hex(self._green)[2:].zfill(2)
         hex_blue = hex(self._blue)[2:].zfill(2)
 
