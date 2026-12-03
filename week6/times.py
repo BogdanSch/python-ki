@@ -17,6 +17,7 @@ class Time:
         current_hour = self.hours
         prev_minutes = self.minutes - 1
         if prev_minutes < 0:
+            current_hour -= 1
             
         
         text_time = f"{new_hours}:{self.minutes}:{self.seconds}"
