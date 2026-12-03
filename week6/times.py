@@ -23,7 +23,7 @@ class Time:
         new_time_seconds = self._to_seconds() - other
         
     def __str__(self) -> str:
-        return f""
+        return f"{self.hours}:{self.minutes}:{self.seconds}"
 
 if __name__ == '__main__':
     t = Time("10:31:00")
