@@ -21,7 +21,7 @@ class Time:
         >>> str(Time("23:15:42").next_hour())
         '00:00:00'
         """
-        new_hours = self.hours + 1) % 23
+        new_hours = (self.hours + 1) % 23
         text_time = f"{new_hours}:{self.minutes}:{self.seconds}"
         return Time(text_time)
         
