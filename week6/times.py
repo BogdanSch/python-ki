@@ -14,7 +14,9 @@ class Time:
         return Time(text_time)
         
     def prev_minute(self) -> 'Time':
-        prev_minutes = self.minutes - 1 % 23
+        prev_minutes = self.minutes - 1
+        
+        
         text_time = f"{new_hours}:{self.minutes}:{self.seconds}"
         return Time(text_time)
         
