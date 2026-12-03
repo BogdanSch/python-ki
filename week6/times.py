@@ -27,7 +27,7 @@ class Time:
         new_time_seconds = self._to_seconds() + other
         
         new_hours = new_time_seconds % 3600
-        new_time_seconds -=
+        new_time_seconds -= new_hours * 3600
         
         new
         
