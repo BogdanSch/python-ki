@@ -20,7 +20,7 @@ class Time:
             current_hour -= 1
             
         
-        text_time = f"{new_hours}:{self.minutes}:{self.seconds}"
+        text_time = f"{current_hour}:{self.minutes}:{self.seconds}"
         return Time(text_time)
         
     def __add__(self, other: int):
