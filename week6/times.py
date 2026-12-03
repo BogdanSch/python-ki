@@ -1,9 +1,9 @@
 class Time:
     def __init__(self, text_time: str) -> None:
         time_components = ext_time.split(":")
-        self.hours = int(text_time[0])
-        self.minutes = int(text_time[1])
-        self.seconds = int(text_time[2])
+        self.hours = int(time_components[0])
+        self.minutes = int(time_components[1])
+        self.seconds = int(time_components[2])
     
     def to_seconds(self) -> int:
         return self.hours * 3600 + self.minutes * 60 + self.seconds
