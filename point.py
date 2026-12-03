@@ -22,7 +22,6 @@ class Point:
         """
         >>> Point(0, 0).distance_to(Point(3, 4))
         5.0
-
         >>> Point(1, 1).distance_to(Point(1, 1))
         0.0
         """
