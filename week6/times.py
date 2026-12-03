@@ -32,7 +32,8 @@ class Time:
         new_minutes = new_time_seconds % 60
         new_time_seconds -= new_minutes * 60
         
-        return 
+        text_time = f"{current_hour}:{prev_minutes}:{self.seconds}"
+        return Time(text_time)
         
     def __sub__(self, other: int):
         new_time_seconds = self._to_seconds() - other
