@@ -6,7 +6,7 @@ class Time:
         return self.hours * 3600 + self.minutes * 60 + self.seconds
         
     def next_hour(self) -> 'Time':
-        
+        return Time()
         
     def __add__(self, other: int):
     ...
