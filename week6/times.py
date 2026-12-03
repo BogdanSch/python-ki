@@ -13,7 +13,9 @@ class Time:
         text_time = f"{new_hours}:{self.minutes}:{self.seconds}"
         return Time(text_time)
         
-    def 
+    def prev_minute(self) -> 'Time':
+        
+        
     def __add__(self, other: int):
         new_time_seconds = self._to_seconds() + other
         
