@@ -24,7 +24,7 @@ class Time:
         return Time(text_time)
         
     def __add__(self, other: int):
-        new_seconds = self._to_seconds() + other
+        new_seconds = self.to_seconds() + other
         
         new_hours = new_seconds % 3600
         new_seconds -= new_hours * 3600
