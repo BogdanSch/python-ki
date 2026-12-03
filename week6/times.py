@@ -11,7 +11,7 @@ class Time:
         return Time()
         
     def __add__(self, other: int):
-        
+        self._to_seconds()
 
     def __sub__(self, other: int):
         ...
