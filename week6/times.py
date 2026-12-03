@@ -14,7 +14,7 @@ class Time:
         return Time(text_time)
         
     def prev_minute(self) -> 'Time':
-        
+        current_hour = self.hours
         prev_minutes = self.minutes - 1
         if prev_minutes < 0:
             
