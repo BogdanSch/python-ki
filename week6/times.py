@@ -1,5 +1,6 @@
 class Time:
     def __init__(self, text_time: str) -> None:
+        self.hours = text_time[]
         self.text_time = text_time
     
     def to_seconds(self) -> int:
