@@ -22,7 +22,7 @@ class Time:
         '00:00:00'
         """
         new_hours = (self.hours + 1) % 24
-        text_time = f"{new_hours}:00:00"
+        text_time = f"{new_hours}:0:0"
         return Time(text_time)
         
     def prev_minute(self) -> 'Time':
