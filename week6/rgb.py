@@ -56,11 +56,11 @@ class RGB:
     >>> c._blue
     255
     """
-        return RGB(
-            255 - self._red,
-            255 - self._green,
-            255 - self._blue
-        )
+    return RGB(
+        255 - self._red,
+        255 - self._green,
+        255 - self._blue
+    )
 
     def to_hex(self) -> str:
         """
