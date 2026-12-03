@@ -36,7 +36,16 @@ class Time:
         return Time(text_time)
         
     def __sub__(self, other: int):
-        new_time_seconds = self._to_seconds() - other
+                new_seconds = self._to_seconds() + other
+        
+        new_hours = new_seconds % 3600
+        new_seconds -= new_hours * 3600
+        
+        new_minutes = new_seconds % 60
+        new_seconds -= new_minutes * 60
+        
+        text_time = f"{new_hours}:{new_minutes}:{new_seconds}"
+        return Time(text_time)
         
     def __str__(self) -> str:
         return f"{self.hours}:{self.minutes}:{self.seconds}"
