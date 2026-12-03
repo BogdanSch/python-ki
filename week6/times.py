@@ -61,7 +61,7 @@ class Time:
         return Time(text_time)
         
     def __sub__(self, other: int):
-            """
+        """
     >>> str(Time("10:31:00") - 45)
     '10:30:15'
 
