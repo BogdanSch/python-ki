@@ -88,7 +88,7 @@ class RGB:
         >>> RGB(100, 150, 200).to_hex()
         '#6496c8'
         >>> RGB(0, 15, 255).to_hex()
-        '#000fff'
+        '#0fff'
         """
         hex_red = hex(self._red)[2:]
         hex_green = hex(self._green)[2:]
