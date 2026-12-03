@@ -8,8 +8,6 @@ class Time:
     def to_seconds(self) -> int:
         return self.hours * 3600 + self.minutes * 60 + self.seconds
         
-    # def to_hours(self) -> int
-        
     def next_hour(self) -> 'Time':
         new_hours = self.hours + 1 % 23
         text_time = f"{new_hours}:{self.minutes}:{self.seconds}"
