@@ -1,5 +1,8 @@
 class Point:
     def __init__(self, x: int, y: int)
+    
+    def __str__(self) -> str:
+        return f"{self.x}"
 
 if __name__ == '__main__':
     p1 = Point(2, 3)
