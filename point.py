@@ -1,5 +1,5 @@
 class Point:
-    def __init__(self, )
+    def __init__(self, x: )
 
 if __name__ == '__main__':
     p1 = Point(2, 3)
