@@ -90,13 +90,13 @@ class RGB:
         '#0fff'
         """
         hex_red = hex(self.red)[2:]
-        hex_green = hex(self._green)[2:]
+        hex_green = hex(self.green)[2:]
         hex_blue = hex(self._blue)[2:]
 
         return f"#{hex_red}{hex_green}{hex_blue}"
         
     def __str__(self) -> str:
-        return f"RGB({self.red}, {self._green}, {self._blue})"
+        return f"RGB({self.red}, {self.green}, {self._blue})"
         
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
