@@ -39,14 +39,14 @@ class RGB:
     def darker(self, factor: float) -> 'RGB':
         """
         >>> c = RGB(100, 150, 200).darker(0.3)
-        >>> c._red
+        >>> c.red
         70
         >>> c._green
         105
         >>> c._blue
         140
         >>> c = RGB(10, 20, 30).darker(0.5)
-        >>> c._red
+        >>> c.red
         5
         >>> c._green
         10
