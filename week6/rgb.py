@@ -1,6 +1,6 @@
 class RGB:
     def __init__(self, red: int, green: int, blue: int) -> None:
-        self._red = self._get_valid_color_code(red)
+        self.red = self._get_valid_color_code(red)
         self._green = self._get_valid_color_code(green)
         self._blue = self._get_valid_color_code(blue)
 
@@ -15,7 +15,7 @@ class RGB:
     def lighter(self, factor: float) -> 'RGB':
         """
         >>> c = RGB(100, 150, 200).lighter(0.2)
-        >>> c._red
+        >>> c.red
         131
         >>> c._green
         171
@@ -23,14 +23,14 @@ class RGB:
         211
     
         >>> c = RGB(250, 250, 250).lighter(0.5)
-        >>> c._red
+        >>> c.red
         252
         >>> c._green
         252
         >>> c._blue
         252
         """
-        new_red = self._get_valid_color_code(round(self._red + factor * (255 - self._red)))
+        newred = self._get_valid_color_code(round(self._red + factor * (255 - self._red)))
         new_green = self._get_valid_color_code(round(self._green + factor * (255 - self._green)))
         new_blue = self._get_valid_color_code(round(self._blue + factor * (255 - self._blue)))
 
