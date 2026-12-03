@@ -12,10 +12,14 @@ class RGB:
             return 0
         return value
 
+    def __repr__(self) -> str:
+        return f"RGB({self._red}, {self._green}, {self._blue})"
+
     def lighter(self, factor: float) -> 'RGB':
         """
         >>> RGB(100, 150, 200).lighter(0.2)
         RGB(131, 171, 211)
+
         >>> RGB(250, 250, 250).lighter(0.5)
         RGB(252, 252, 252)
         """
