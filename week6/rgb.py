@@ -5,7 +5,6 @@ class RGB:
         self._green = self._get_valid_color_code(green)
         self._blue = self._get_valid_color_code(blue)
 
-    @staticmethod
     def _get_valid_color_code(value: int) -> int:
         if value > 255:
             return 255
