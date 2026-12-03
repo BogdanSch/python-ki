@@ -1,7 +1,8 @@
 class Time:
     def __init__(self, text_time: str) -> None:
         self.text_time = text_time
-        
+    
+    @staticmethod
     def _to_seconds(self) -> int:
         return self.hours * 3600 + self.minutes * 60 + self.seconds
         
