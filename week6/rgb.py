@@ -34,9 +34,9 @@ class RGB:
         >>> RGB(10, 20, 30).darker(0.5)
         RGB(5, 10, 15)
         """
-        new_red = round(self._red * (1 - factor))
-        new_green = round(self._green * (1 - factor))
-        new_blue = round(self._blue * (1 - factor))
+        new_red = self._get_valid_color_code(round(self._red * (1 - factor))
+        new_green = self._get_valid_color_code(round(self._green * (1 - factor))
+        new_blue = self._get_valid_color_code(round(self._blue * (1 - factor))
 
         return RGB(new_red, new_green, new_blue)
 
