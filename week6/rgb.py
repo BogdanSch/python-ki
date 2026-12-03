@@ -62,14 +62,14 @@ class RGB:
     def invert(self) -> 'RGB':
         """
         >>> c = RGB(100, 150, 200).invert()
-        >>> c._red
+        >>> c.red
         155
         >>> c._green
         105
         >>> c._blue
         55
         >>> c = RGB(0, 0, 0).invert()
-        >>> c._red
+        >>> c.red
         255
         >>> c._green
         255
@@ -77,7 +77,7 @@ class RGB:
         255
         """
         return RGB(
-            255 - self._red,
+            255 - self.red,
             255 - self._green,
             255 - self._blue
         )
