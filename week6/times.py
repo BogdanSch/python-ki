@@ -42,6 +42,13 @@ class Time:
         return Time(text_time)
         
     def __add__(self, other: int):
+            """
+    >>> str(Time("10:31:00") + 90)
+    '10:32:30'
+
+    >>> str(Time("23:59:30") + 60)
+    '00:00:30'
+    """
         new_seconds = self.to_seconds() + other
         
         new_hours = new_seconds % 3600
