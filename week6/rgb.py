@@ -2,7 +2,7 @@ class RGB:
     def __init__(self, red: int, green: int, blue: int) -> None:
         self.red = self._get_valid_color_code(red)
         self.green = self._get_valid_color_code(green)
-        self._blue = self._get_valid_color_code(blue)
+        self.blue = self._get_valid_color_code(blue)
 
     @staticmethod
     def _get_valid_color_code(value: int) -> int:
@@ -19,7 +19,7 @@ class RGB:
         131
         >>> c.green
         171
-        >>> c._blue
+        >>> c.blue
         211
     
         >>> c = RGB(250, 250, 250).lighter(0.5)
@@ -27,12 +27,12 @@ class RGB:
         252
         >>> c.green
         252
-        >>> c._blue
+        >>> c.blue
         252
         """
         new_red = self._get_valid_color_code(round(self.red + factor * (255 - self.red)))
         new_green = self._get_valid_color_code(round(self.green + factor * (255 - self.green)))
-        new_blue = self._get_valid_color_code(round(self._blue + factor * (255 - self._blue)))
+        new_blue = self._get_valid_color_code(round(self.blue + factor * (255 - self.blue)))
 
         return RGB(new_red, new_green, new_blue)
 
@@ -43,19 +43,19 @@ class RGB:
         70
         >>> c.green
         105
-        >>> c._blue
+        >>> c.blue
         140
         >>> c = RGB(10, 20, 30).darker(0.5)
         >>> c.red
         5
         >>> c.green
         10
-        >>> c._blue
+        >>> c.blue
         15
         """
         new_red = self._get_valid_color_code(round(self.red * (1 - factor)))
         new_green = self._get_valid_color_code(round(self.green * (1 - factor)))
-        new_blue = self._get_valid_color_code(round(self._blue * (1 - factor)))
+        new_blue = self._get_valid_color_code(round(self.blue * (1 - factor)))
 
         return RGB(new_red, new_green, new_blue)
 
@@ -66,20 +66,20 @@ class RGB:
         155
         >>> c.green
         105
-        >>> c._blue
+        >>> c.blue
         55
         >>> c = RGB(0, 0, 0).invert()
         >>> c.red
         255
         >>> c.green
         255
-        >>> c._blue
+        >>> c.blue
         255
         """
         return RGB(
             255 - self.red,
             255 - self.green,
-            255 - self._blue
+            255 - self.blue
         )
 
     def to_hex(self) -> str:
@@ -91,12 +91,12 @@ class RGB:
         """
         hex_red = hex(self.red)[2:]
         hex_green = hex(self.green)[2:]
-        hex_blue = hex(self._blue)[2:]
+        hex_blue = hex(self.blue)[2:]
 
         return f"#{hex_red}{hex_green}{hex_blue}"
         
     def __str__(self) -> str:
-        return f"RGB({self.red}, {self.green}, {self._blue})"
+        return f"RGB({self.red}, {self.green}, {self.blue})"
         
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
