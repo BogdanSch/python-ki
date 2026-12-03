@@ -6,6 +6,13 @@ class Time:
         self.seconds = int(time_components[2])
     
     def to_seconds(self) -> int:
+         """
+    >>> Time("01:01:01").to_seconds()
+    3661
+
+    >>> Time("00:00:30").to_seconds()
+    30
+    """
         return self.hours * 3600 + self.minutes * 60 + self.seconds
         
     def next_hour(self) -> 'Time':
