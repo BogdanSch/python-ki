@@ -26,6 +26,13 @@ class Time:
         return Time(text_time)
         
     def prev_minute(self) -> 'Time':
+            """
+    >>> str(Time("10:31:00").prev_minute())
+    '10:30:00'
+
+    >>> str(Time("10:00:00").prev_minute())
+    '09:59:00'
+    """
         current_hour = self.hours
         prev_minutes = self.minutes - 1
         if prev_minutes < 0:
