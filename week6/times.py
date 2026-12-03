@@ -29,7 +29,7 @@ class Time:
         new_hours = new_time_seconds % 3600
         new_time_seconds -= new_hours * 3600
         
-        new_minutes = 
+        new_minutes = new_time_seconds % 60
         
     def __sub__(self, other: int):
         new_time_seconds = self._to_seconds() - other
