@@ -1,5 +1,6 @@
 class Time:
-    def __init__(self, )
+    def __init__(self, time: str) -> None:
+        
 
 if __name__ == '__main__':
     t = Time("10:31:00")
