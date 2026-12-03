@@ -20,9 +20,9 @@ class RGB:
         >>> RGB(250, 250, 250).lighter(0.5)
         RGB(252, 252, 252)
         """
-        new_red = self._get_valid_color_code(round(self._red + factor * (255 - self._red))
-        new_green = self._get_valid_color_code(round(self._green + factor * (255 - self._green))
-        new_blue = self._get_valid_color_code(round(self._blue + factor * (255 - self._blue))
+        new_red = self._get_valid_color_code(round(self._red + factor * (255 - self._red)))
+        new_green = self._get_valid_color_code(round(self._green + factor * (255 - self._green)))
+        new_blue = self._get_valid_color_code(round(self._blue + factor * (255 - self._blue)))
 
         return RGB(new_red, new_green, new_blue)
 
