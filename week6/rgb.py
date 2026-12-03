@@ -35,7 +35,6 @@ class RGB:
         105
         >>> c._blue
         140
-    
         >>> c = RGB(10, 20, 30).darker(0.5)
         >>> c._red
         5
