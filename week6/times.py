@@ -8,8 +8,8 @@ class Time:
     def __add__(self, other: int):
     ...
 
-def __sub__(self, other: int):
-    ...
+    def __sub__(self, other: int):
+        ...
 
 if __name__ == '__main__':
     t = Time("10:31:00")
