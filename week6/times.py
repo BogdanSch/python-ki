@@ -50,7 +50,7 @@ class Time:
         """
         new_seconds = (self.to_seconds() + other) % (24 * 3600)
         
-        new_hours = new_seconds % 3600
+        new_hours = new_seconds // 3600
         new_seconds -= new_hours * 3600
         
         new_minutes = new_seconds % 60
