@@ -1,3 +1,5 @@
+class Time:
+    def __init__(self, )
 
 if __name__ == '__main__':
     t = Time("10:31:00")
