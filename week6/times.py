@@ -15,7 +15,8 @@ class Time:
         
     def prev_minute(self) -> 'Time':
         prev_minutes = self.minutes - 1
-        
+        if prev_minutes < 0:
+            
         
         text_time = f"{new_hours}:{self.minutes}:{self.seconds}"
         return Time(text_time)
