@@ -13,7 +13,7 @@ class Time:
     def next_hour(self) -> 'Time':
         new_hours = self.hours + 1 % 23
         text_time = f"{new_hours}:{self.minutes}:{self.seconds}"
-        return Time()
+        return Time(text_time)
         
     def __add__(self, other: int):
         new_time_seconds = self._to_seconds() + other
