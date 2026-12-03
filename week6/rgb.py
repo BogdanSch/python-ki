@@ -51,27 +51,27 @@ class RGB:
         return RGB(new_red, new_green, new_blue)
 
     def invert(self) -> 'RGB':
-    """
-    >>> c = RGB(100, 150, 200).invert()
-    >>> c._red
-    155
-    >>> c._green
-    105
-    >>> c._blue
-    55
-    >>> c = RGB(0, 0, 0).invert()
-    >>> c._red
-    255
-    >>> c._green
-    255
-    >>> c._blue
-    255
-    """
-    return RGB(
-        255 - self._red,
-        255 - self._green,
-        255 - self._blue
-    )
+        """
+        >>> c = RGB(100, 150, 200).invert()
+        >>> c._red
+        155
+        >>> c._green
+        105
+        >>> c._blue
+        55
+        >>> c = RGB(0, 0, 0).invert()
+        >>> c._red
+        255
+        >>> c._green
+        255
+        >>> c._blue
+        255
+        """
+        return RGB(
+            255 - self._red,
+            255 - self._green,
+            255 - self._blue
+        )
 
     def to_hex(self) -> str:
         """
