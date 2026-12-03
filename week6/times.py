@@ -26,7 +26,7 @@ class Time:
         return Time(text_time)
         
     def prev_minute(self) -> 'Time':
-            """
+        """
         >>> str(Time("10:31:00").prev_minute())
         '10:30:00'
         >>> str(Time("10:00:00").prev_minute())
