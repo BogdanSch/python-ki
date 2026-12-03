@@ -5,7 +5,11 @@ class Time:
     def _to_seconds(self) -> int:
         return self.hours * 3600 + self.minutes * 60 + self.seconds
         
-    
+    def __add__(self, other: int):
+    ...
+
+def __sub__(self, other: int):
+    ...
 
 if __name__ == '__main__':
     t = Time("10:31:00")
