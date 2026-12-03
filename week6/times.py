@@ -3,7 +3,7 @@ class Time:
         time_components = ext_time.split(":")
         self.hours = int(text_time[0])
         self.minutes = int(text_time[1])
-        self.text_time = text_time
+        self.misnutes = int(text_time[1])
     
     def to_seconds(self) -> int:
         return self.hours * 3600 + self.minutes * 60 + self.seconds
