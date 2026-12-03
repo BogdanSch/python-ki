@@ -66,7 +66,7 @@ class Time:
         >>> str(Time("00:00:30") - 60)
         '23:59:30'
         """
-        new_seconds = (self.to_seconds() + other) % (24 * 3600)
+        new_seconds = (self.to_seconds() - other) % (24 * 3600)
         
         new_hours = new_seconds % 3600
         new_seconds -= new_hours * 3600
