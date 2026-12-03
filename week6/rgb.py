@@ -1,7 +1,7 @@
 class RGB:
     def __init__(self, red: int, green: int, blue: int) -> None:
         self.red = self._get_valid_color_code(red)
-        self._green = self._get_valid_color_code(green)
+        self.green = self._get_valid_color_code(green)
         self._blue = self._get_valid_color_code(blue)
 
     @staticmethod
@@ -17,7 +17,7 @@ class RGB:
         >>> c = RGB(100, 150, 200).lighter(0.2)
         >>> c.red
         131
-        >>> c._green
+        >>> c.green
         171
         >>> c._blue
         211
@@ -25,13 +25,13 @@ class RGB:
         >>> c = RGB(250, 250, 250).lighter(0.5)
         >>> c.red
         252
-        >>> c._green
+        >>> c.green
         252
         >>> c._blue
         252
         """
         new_red = self._get_valid_color_code(round(self.red + factor * (255 - self.red)))
-        new_green = self._get_valid_color_code(round(self._green + factor * (255 - self._green)))
+        new_green = self._get_valid_color_code(round(self.green + factor * (255 - self.green)))
         new_blue = self._get_valid_color_code(round(self._blue + factor * (255 - self._blue)))
 
         return RGB(new_red, new_green, new_blue)
@@ -41,20 +41,20 @@ class RGB:
         >>> c = RGB(100, 150, 200).darker(0.3)
         >>> c.red
         70
-        >>> c._green
+        >>> c.green
         105
         >>> c._blue
         140
         >>> c = RGB(10, 20, 30).darker(0.5)
         >>> c.red
         5
-        >>> c._green
+        >>> c.green
         10
         >>> c._blue
         15
         """
         new_red = self._get_valid_color_code(round(self.red * (1 - factor)))
-        new_green = self._get_valid_color_code(round(self._green * (1 - factor)))
+        new_green = self._get_valid_color_code(round(self.green * (1 - factor)))
         new_blue = self._get_valid_color_code(round(self._blue * (1 - factor)))
 
         return RGB(new_red, new_green, new_blue)
@@ -64,21 +64,21 @@ class RGB:
         >>> c = RGB(100, 150, 200).invert()
         >>> c.red
         155
-        >>> c._green
+        >>> c.green
         105
         >>> c._blue
         55
         >>> c = RGB(0, 0, 0).invert()
         >>> c.red
         255
-        >>> c._green
+        >>> c.green
         255
         >>> c._blue
         255
         """
         return RGB(
             255 - self.red,
-            255 - self._green,
+            255 - self.green,
             255 - self._blue
         )
 
