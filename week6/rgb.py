@@ -1,48 +1,73 @@
 class RGB:
+
     def __init__(self, red: int, green: int, blue: int) -> None:
-        self._red = red
-        self._green = green
-        self._blue = blue
-        
+        self._red = self._get_valid_color_code(red)
+        self._green = self._get_valid_color_code(green)
+        self._blue = self._get_valid_color_code(blue)
+
+    @staticmethod
     def _get_valid_color_code(value: int) -> int:
         if value > 255:
             return 255
         elif value < 0:
             return 0
         return value
-        
+
+    def __repr__(self) -> str:
+        return f"RGB({self._red}, {self._green}, {self._blue})"
+
     def lighter(self, factor: float) -> 'RGB':
         """
-        >>> c = RGB(100, 150, 200)
-        >>> c.lighter(0.2)
+        >>> RGB(100, 150, 200).lighter(0.2)
+        RGB(131, 171, 211)
+
+        >>> RGB(250, 250, 250).lighter(0.5)
+        RGB(252, 252, 252)
         """
-        value = factor * 255
-        new_red = self._red + value
-        if new_red > 255:
-            new_red = 255
-        new_green = self._green + value
-        new_blue = self._blue + value
+        new_red = round(self._red + factor * (255 - self._red))
+        new_green = round(self._green + factor * (255 - self._green))
+        new_blue = round(self._blue + factor * (255 - self._blue))
+
         return RGB(new_red, new_green, new_blue)
-    
+
     def darker(self, factor: float) -> 'RGB':
-        value = factor * 255
-        return RGB(self._red - value, self._green - value, self._blue - value)
-    
+        """
+        >>> RGB(100, 150, 200).darker(0.3)
+        RGB(70, 105, 140)
+
+        >>> RGB(10, 20, 30).darker(0.5)
+        RGB(5, 10, 15)
+        """
+        new_red = round(self._red * (1 - factor))
+        new_green = round(self._green * (1 - factor))
+        new_blue = round(self._blue * (1 - factor))
+
+        return RGB(new_red, new_green, new_blue)
+
     def invert(self) -> 'RGB':
-        return RGB(255 - self._red, 255 - self._green, 255 - self._blue)
-        
+        """
+        >>> RGB(100, 150, 200).invert()
+        RGB(155, 105, 55)
+
+        >>> RGB(0, 0, 0).invert()
+        RGB(255, 255, 255)
+        """
+        return RGB(
+            255 - self._red,
+            255 - self._green,
+            255 - self._blue
+        )
+
     def to_hex(self) -> str:
-        hex_red = hex(self._red)[1:]
-        hex_green = hex(self._green)[1:]
-        hex_blue = hex(self._blue)[1:]
-        
+        """
+        >>> RGB(100, 150, 200).to_hex()
+        '#6496c8'
+
+        >>> RGB(0, 15, 255).to_hex()
+        '#000fff'
+        """
+        hex_red = hex(self._red)[2:].zfill(2)
+        hex_green = hex(self._green)[2:].zfill(2)
+        hex_blue = hex(self._blue)[2:].zfill(2)
+
         return f"#{hex_red}{hex_green}{hex_blue}"
-
-if __name__ == '__main__':
-    c = RGB(100, 150, 200)
-    print(c)
-
-    print(c.lighter(0.2))   # iets lichtere kleur
-    print(c.darker(0.3))    # iets donkerdere kleur
-    print(c.invert())       # omgekeerde kleur
-    print(c.to_hex())       # geeft een CSS-kleur, bijvoorbeeld '#6496c8'
