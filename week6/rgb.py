@@ -67,3 +67,12 @@ class RGB:
         hex_blue = hex(self._blue)[2:]
 
         return f"#{hex_red}{hex_green}{hex_blue}"
+        
+if __name__ == '__main__':
+    c = RGB(100, 150, 200)
+    print(c)
+
+    print(c.lighter(0.2))   # iets lichtere kleur
+    print(c.darker(0.3))    # iets donkerdere kleur
+    print(c.invert())       # omgekeerde kleur
+    print(c.to_hex())       # geeft een CSS-kleur, bijvoorbeeld '#6496c8'
