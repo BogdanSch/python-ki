@@ -31,7 +31,6 @@ class Point:
         """
         >>> str(Point(2, 3))
         '(2, 3)'
-
         >>> str(Point(-1, 5))
         '(-1, 5)'
         """
