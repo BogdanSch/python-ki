@@ -53,7 +53,7 @@ class RGB:
         >>> c._blue
         15
         """
-        new_red = self._get_valid_color_code(round(self._red * (1 - factor)))
+        new_red = self._get_valid_color_code(round(self.red * (1 - factor)))
         new_green = self._get_valid_color_code(round(self._green * (1 - factor)))
         new_blue = self._get_valid_color_code(round(self._blue * (1 - factor)))
 
