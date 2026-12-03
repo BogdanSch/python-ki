@@ -26,6 +26,7 @@ class Time:
     def __add__(self, other: int):
         new_time_seconds = self._to_seconds() + other
         
+        new_hours = new
         
     def __sub__(self, other: int):
         new_time_seconds = self._to_seconds() - other
