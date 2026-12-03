@@ -12,7 +12,7 @@ class Time:
         
     def next_hour(self) -> 'Time':
         new_hours = self.hours + 1
-        if new_hours
+        if new_hours > 2
         return Time()
         
     def __add__(self, other: int):
