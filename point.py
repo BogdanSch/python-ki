@@ -7,7 +7,7 @@ class Point:
         return Point(self.x + other.x, self.y + other.y)
         
     distance_to(self, other: ) -> float:
-        return ** 0.5
+        return () ** 0.5
     
     def __str__(self) -> str:
         return f"({self.x}, {self.y})"
