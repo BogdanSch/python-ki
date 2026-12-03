@@ -11,9 +11,10 @@ class Time:
         
     def __add__(self, other: int):
         new_time_seconds = self._to_seconds() + other
+        
 
     def __sub__(self, other: int):
-        ...
+        new_time_seconds = self._to_seconds() - other
 
 if __name__ == '__main__':
     t = Time("10:31:00")
