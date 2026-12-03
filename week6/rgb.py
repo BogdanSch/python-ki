@@ -27,12 +27,23 @@ class RGB:
         return RGB(new_red, new_green, new_blue)
 
     def darker(self, factor: float) -> 'RGB':
-        """
-        >>> RGB(100, 150, 200).darker(0.3)
-        RGB(70, 105, 140)
-        >>> RGB(10, 20, 30).darker(0.5)
-        RGB(5, 10, 15)
-        """
+    """
+    >>> c = RGB(100, 150, 200).darker(0.3)
+    >>> c._red
+    70
+    >>> c._green
+    105
+    >>> c._blue
+    140
+
+    >>> c = RGB(10, 20, 30).darker(0.5)
+    >>> c._red
+    5
+    >>> c._green
+    10
+    >>> c._blue
+    15
+    """
         new_red = self._get_valid_color_code(round(self._red * (1 - factor)))
         new_green = self._get_valid_color_code(round(self._green * (1 - factor)))
         new_blue = self._get_valid_color_code(round(self._blue * (1 - factor)))
