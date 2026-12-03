@@ -11,7 +11,7 @@ class Time:
     # def to_hours(self) -> int
         
     def next_hour(self) -> 'Time':
-        new_hours = self.hours + 
+        new_hours = self.hours + 1
         return Time()
         
     def __add__(self, other: int):
