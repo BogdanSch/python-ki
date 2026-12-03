@@ -26,11 +26,11 @@ class Time:
     def __add__(self, other: int):
         new_seconds = self._to_seconds() + other
         
-        new_hours = new_time_seconds % 3600
-        new_time_seconds -= new_hours * 3600
+        new_hours = new_seconds % 3600
+        new_seconds -= new_hours * 3600
         
-        new_minutes = new_time_seconds % 60
-        new_time_seconds -= new_minutes * 60
+        new_minutes = new_seconds % 60
+        new_seconds -= new_minutes * 60
         
         text_time = f"{new_hours}:{new_minutes}:{self.seconds}"
         return Time(text_time)
