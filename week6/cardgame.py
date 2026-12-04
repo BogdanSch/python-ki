@@ -2,14 +2,14 @@ class Card:
     pass
 
 class Deck:
-    def __init__(self):
+    def __init__(self) -> None:
         self._suits = ['Hearts','Diamonds','Clubs','Spades']
         self._values = ['A','2','3','4','5','6','7','8','9','10','J','Q','K']
         self._cards = [Card(suit, value) for suit in self._suits for value in self._values]
         
     def shuffle(self):
     def deal(self):
-    def description(self):
+    def description(self) -> str:
         return f"{len(self._cards)} cards in the deck"
 
 if __name__ == "__main__":
