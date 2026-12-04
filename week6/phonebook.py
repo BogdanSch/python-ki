@@ -32,7 +32,7 @@ class Phonebook:
         return names
     
     def count_contacts(self) -> int:
-        return count(self._contacts.keys())
+        return len(self._contacts.keys())
         
     def to_dict(self) -> dict[str, str]:
         return self._contacts.copy()
