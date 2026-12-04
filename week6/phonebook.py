@@ -39,3 +39,4 @@ class Phonebook:
         
     def merge(self, other_phonebook: 'Phonebook') -> None:
         other_contacts = other_phonebook.list_contacts()
+        
