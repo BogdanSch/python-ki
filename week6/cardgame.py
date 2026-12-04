@@ -3,7 +3,8 @@ class Card:
 
 class Deck:
     def shuffle():
-    
+    def deal():
+    def description():
 
 if __name__ == "__main__":
     
