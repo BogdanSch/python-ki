@@ -1,5 +1,5 @@
 class Card:
-    pass
+    def __init__(self, )
 
 class Deck:
     def __init__(self) -> None:
