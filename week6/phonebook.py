@@ -8,7 +8,6 @@ class Phonebook:
         >>> pb.add_contact("Alice", "123")
         >>> pb.get_number("Alice")
         '123'
-    
         >>> pb = Phonebook()
         >>> pb.add_contact("Bob", "456")
         >>> pb.count_contacts()
