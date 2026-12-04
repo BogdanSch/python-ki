@@ -12,7 +12,6 @@ class Phonebook:
         >>> pb.add_contact("Bob", "456")
         >>> pb.count_contacts()
         1
-        >>> pb = Phonebook()
         >>> pb.add_contact("Bob", "456")
         Traceback (most recent call last):
         ...
