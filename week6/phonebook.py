@@ -40,7 +40,7 @@ class Phonebook:
     def merge(self, other_phonebook: 'Phonebook') -> None:
         other_phonebook = other_phonebook.to_dict()
         
-        for name, phone_number in other_contacts:
+        for name, phone_number in other_phonebook.:
             other_phone_number = other_phonebook.get_number(contact)
             if other_phone_number == None:
                 continue
