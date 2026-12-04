@@ -1,7 +1,10 @@
 class Inventory:
     def __init__(self) -> None:
         self._inventory = dict()
-        self.
+        self._limit = 20
+        
+    def __len__(self) -> int:
+        return self.__init__
 
 if __name__ == '__main__':
     inv = Inventory()
