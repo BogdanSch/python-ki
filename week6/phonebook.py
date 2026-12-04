@@ -124,7 +124,7 @@ class Phonebook:
         >>> pb1.merge(pb2)
         >>> pb1.count_contacts()
         4
-        >>> pb1.get_number("Bob")
+        >>> pb1.get_number("Bohdan")
         '456'
         """
         other_phonebook = other.to_dict()
