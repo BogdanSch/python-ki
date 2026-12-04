@@ -10,4 +10,5 @@ class Phonebook:
     def get_number(self, name: str) -> str | None:
         return self._contacts.get(name, None)
         
-    def remove_contact(self, name: str)
+    def remove_contact(self, name: str) -> None:
+        
