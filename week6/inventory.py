@@ -5,11 +5,17 @@ class Inventory:
         self._limit = DEFAULT_LIMIT
         
     def add_item(self, name, amount=1):
+        pass
     def remove_item(self, name, amount=1):
+        pass
     def get_quantity(self, name):
+        pass
     def list_items(self, sorted=False):
+        pass
     def set_limit(self):
+        pass
     def find_by_min_quantity(self):
+        pass
     
     def __contains__(self, name: str) -> bool:
         return self._inventory.get(name, None) != None  
