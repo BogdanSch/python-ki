@@ -5,7 +5,7 @@ class Deck:
     def __init__(self):
         self._suits = ['Hearts','Diamonds','Clubs','Spades']
         self._values = ['A','2','3','4','5','6','7','8','9','10','J','Q','K']
-        self._cards = [for suit in self._suits for ]
+        self._cards = [for suit in self._suits for value in self._values]
         
         
     def shuffle(self):
