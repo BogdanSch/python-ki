@@ -13,5 +13,5 @@ class Phonebook:
     def remove_contact(self, name: str) -> None:
         self._contacts.pop('key', None)
         
-    def update_number(name, new_number):
+    def update_number(self, name, new_number):
         
