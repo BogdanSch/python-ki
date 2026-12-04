@@ -41,8 +41,4 @@ class Phonebook:
         other_phonebook = other_phonebook.to_dict()
         
         for name, phone_number in other_phonebook.items():
-            other_phone_number = other_phonebook.get_number(contact)
-            if other_phone_number == None:
-                continue
-            
             self.add_contact(contact, other_phone_number)
