@@ -5,4 +5,6 @@ class Phonebook:
     def add_contact(name: str, number: str) -> None:
         if name in self._contacts:
             raise KeyError(f"duplicate key")
-        self._contacts[]
+        self._contacts[name] = number
+        
+    def 
