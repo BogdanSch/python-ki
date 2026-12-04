@@ -4,7 +4,9 @@ class Inventory:
         self._inventory = dict()
         self._limit = DEFAULT_LIMIT
     
-    def __contains__(self)
+    def __contains__(self, name: str) -> bool:
+        
+        
     def __len__(self) -> int:
         return len(self._inventory.keys())
 
