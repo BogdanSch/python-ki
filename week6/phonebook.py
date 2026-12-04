@@ -30,16 +30,16 @@ class Phonebook:
         
     def remove_contact(self, name: str) -> None:
         """
-    >>> pb = Phonebook({"Alice": "123"})
-    >>> pb.remove_contact("Alice")
-    >>> pb.get_number("Alice") is None
-    True
-
-    >>> pb = Phonebook()
-    >>> pb.remove_contact("Bob")
-    >>> pb.count_contacts()
-    0
-    """
+        >>> pb = Phonebook({"Alice": "123"})
+        >>> pb.remove_contact("Alice")
+        >>> pb.get_number("Alice") is None
+        True
+    
+        >>> pb = Phonebook()
+        >>> pb.remove_contact("Bob")
+        >>> pb.count_contacts()
+        0
+        """
         self._contacts.pop(name, None)
         
     def update_number(self, name: str, new_number: str) -> None:
