@@ -42,6 +42,17 @@ class Phonebook:
         self._contacts.pop(name, None)
         
     def update_number(self, name: str, new_number: str) -> None:
+        """
+    >>> pb = Phonebook({"Alice": "123"})
+    >>> pb.update_number("Alice", "456")
+    >>> pb.get_number("Alice")
+    '456'
+
+    >>> pb = Phonebook()
+    >>> pb.update_number("Bob", "999")
+    >>> pb.count_contacts()
+    0
+    """
         if name not in self._contacts:
             return
         self._contacts[name] = new_number
