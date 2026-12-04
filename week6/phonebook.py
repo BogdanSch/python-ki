@@ -89,7 +89,6 @@ class Phonebook:
         >>> pb = Phonebook({"Alice": "123", "Bob": "123", "Carl": "456"})
         >>> pb.reverse_lookup("123")
         ['Alice', 'Bob']
-    
         >>> pb.reverse_lookup("999")
         []
         """
