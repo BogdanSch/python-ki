@@ -107,6 +107,15 @@ class Phonebook:
         return len(self._contacts.keys())
         
     def to_dict(self) -> dict[str, str]:
+        """
+        >>> pb = Phonebook({"Alice": "123"})
+        >>> pb.to_dict()
+        {'Alice': '123'}
+    
+        >>> pb = Phonebook()
+        >>> pb.to_dict()
+        {}
+        """
         return self._contacts.copy()
         
     def merge(self, other: 'Phonebook') -> None:
