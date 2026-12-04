@@ -22,7 +22,6 @@ class Phonebook:
         >>> pb = Phonebook({"Alice": "123"})
         >>> pb.get_number("Alice")
         '123'
-    
         >>> pb = Phonebook()
         >>> pb.get_number("Bob") is None
         True
