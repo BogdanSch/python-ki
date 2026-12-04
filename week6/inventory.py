@@ -9,6 +9,8 @@ class Inventory:
         self._inventory[name] += amount
         # remove_item(name, amount=1): verwijdert een hoeveelheid; bedenk hoe je negatieve hoeveelheden voorkomt
     def remove_item(self, name: str, amount: int = 1):
+        if name not in sef._inventory:
+            return
         self._inventory[]
     
     def get_quantity(self, name):
