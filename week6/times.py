@@ -35,7 +35,7 @@ class Time:
         current_hour = self.hours
         prev_minutes = self.minutes - 1
         if prev_minutes < 0:
-            
+            current_hour - current_hour - 1) % 24
             current_hour -= 1 
             current_hour % 24
             prev_minutes = 60 + prev_minutes
