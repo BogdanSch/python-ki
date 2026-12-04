@@ -30,7 +30,6 @@ class Deck:
         """
         >>> Deck().description()
         '52 cards in the deck'
-    
         >>> deck = Deck()
         >>> deck.deal()
         >>> deck.description()
