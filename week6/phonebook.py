@@ -38,4 +38,4 @@ class Phonebook:
         return self._contacts.copy()
         
     def merge(self, other_phonebook: 'Phonebook') -> None:
-        other_contacts = other_phonebook.
+        other_contacts = other_phonebook.list_contacts()
