@@ -2,7 +2,7 @@ class Inventory:
     DEFAULT_LIMIT = 20
     def __init__(self) -> None:
         self._inventory = dict()
-        self._limit = DEFAULT_LIMIT
+        self._limit = Inventory.DEFAULT_LIMIT
         
     def add_item(self, name, amount=1):
         pass
