@@ -36,7 +36,7 @@ class Time:
         >>> str(Time("10:00:00").prev_minute())
         '09:59:00'
         >>> str(Time("00:00:00").prev_minute())
-    '23:59:00'
+        '23:59:00'
         """
         current_hour = self.hours
         prev_minutes = self.minutes - 1
