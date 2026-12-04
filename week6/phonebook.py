@@ -96,6 +96,7 @@ class Phonebook:
         return names
     
     def count_contacts(self) -> int:
+        
         return len(self._contacts.keys())
         
     def to_dict(self) -> dict[str, str]:
