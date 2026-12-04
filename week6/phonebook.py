@@ -7,4 +7,5 @@ class Phonebook:
             raise KeyError(f"duplicate key")
         self._contacts[name] = number
         
-    def get_number(name)
+    def get_number(name) -> str | None:
+        return ()
