@@ -2,10 +2,10 @@ class Inventory:
     DEFAULT_LIMIT = 20
     def __init__(self) -> None:
         self._inventory = dict()
-        self._limit = 20
+        self._limit = DEFAULT_LIMIT
         
     def __len__(self) -> int:
-        return self.__init__
+        return self._in
 
 if __name__ == '__main__':
     inv = Inventory()
