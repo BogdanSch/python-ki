@@ -10,6 +10,7 @@ class Deck:
     def shuffle(self):
     def deal(self):
     def description(self):
+        return f"{len(self._cards)} cards in the deck"
 
 if __name__ == "__main__":
     
