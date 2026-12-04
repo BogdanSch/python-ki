@@ -19,14 +19,14 @@ class Phonebook:
         
     def get_number(self, name: str) -> str | None:
          """
-    >>> pb = Phonebook({"Alice": "123"})
-    >>> pb.get_number("Alice")
-    '123'
-
-    >>> pb = Phonebook()
-    >>> pb.get_number("Bob") is None
-    True
-    """
+        >>> pb = Phonebook({"Alice": "123"})
+        >>> pb.get_number("Alice")
+        '123'
+    
+        >>> pb = Phonebook()
+        >>> pb.get_number("Bob") is None
+        True
+        """
         return self._contacts.get(name, None)
         
     def remove_contact(self, name: str) -> None:
