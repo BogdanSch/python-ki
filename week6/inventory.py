@@ -5,7 +5,7 @@ class Inventory:
         self._limit = DEFAULT_LIMIT
         
     def __len__(self) -> int:
-        return self._in
+        return self._inventory
 
 if __name__ == '__main__':
     inv = Inventory()
