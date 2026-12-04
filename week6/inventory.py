@@ -18,7 +18,8 @@ class Inventory:
         return self._inventory.get(name, 0)
     
     def list_items(self, sorted: bool = False) -> list[tuple[str, int]]:
-        
+        for key, value in self._inventory.items():
+            
         pass
     
     def set_limit(self):
