@@ -16,5 +16,5 @@ class Phonebook:
     def update_number(self, name: str, new_number: str) -> None:
         if name not in self._contacts:
             return
-        
+        self._contacts[name] = new_number
         
