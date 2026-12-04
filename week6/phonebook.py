@@ -100,7 +100,6 @@ class Phonebook:
         >>> pb = Phonebook()
         >>> pb.count_contacts()
         0
-    
         >>> pb = Phonebook({"Alice": "123", "Bob": "456"})
         >>> pb.count_contacts()
         2
