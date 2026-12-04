@@ -41,4 +41,4 @@ class Phonebook:
         other_contacts = other_phonebook.list_contacts()
         
         for contact in other_contacts:
-            self.
+            self.add_contact(contact, )
