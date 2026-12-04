@@ -5,7 +5,7 @@ class Inventory:
         self._limit = Inventory.DEFAULT_LIMIT
     # add_item(name, amount=1): voegt items toe of verhoogt de hoeveelheid (standaard-amount is 1, zoals je ziet)
     def add_item(self, name: str, amount: int = 1):
-        
+        self._inventory
     def remove_item(self, name, amount=1):
         pass
     def get_quantity(self, name):
