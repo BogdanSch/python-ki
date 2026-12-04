@@ -13,4 +13,6 @@ class Deck:
         return f"{len(self._cards)} cards in the deck"
 
 if __name__ == "__main__":
+    deck = Deck()
+    print(deck.description())
     
