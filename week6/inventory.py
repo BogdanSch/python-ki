@@ -3,6 +3,8 @@ class Inventory:
     def __init__(self) -> None:
         self._inventory = dict()
         self._limit = DEFAULT_LIMIT
+        
+    add_item(name, amount=1)
     
     def __contains__(self, name: str) -> bool:
         return self._inventory.get(name, None) != None  
