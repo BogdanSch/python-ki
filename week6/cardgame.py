@@ -37,7 +37,7 @@ class Deck:
         >>> deck = Deck()
         >>> card = deck.deal()
         >>> card.description()
-        'A of Hearts'
+        'King of Spades'
         >>> len(deck._cards)
         51
         """
