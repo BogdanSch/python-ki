@@ -15,7 +15,7 @@ class Deck:
         self._cards = [Card(suit, value) for suit in self._suits for value in self._values]
         
     def shuffle(self) -> None:
-        self.
+        rad
         
     def deal(self):
     def description(self) -> str:
