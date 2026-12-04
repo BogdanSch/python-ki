@@ -78,7 +78,6 @@ class Phonebook:
         >>> pb = Phonebook({"Alice": "1", "Alex": "2", "Bob": "3"})
         >>> pb.search_by_prefix("Al")
         ['Alice', 'Alex']
-    
         >>> pb.search_by_prefix("X")
         []
         """
