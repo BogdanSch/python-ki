@@ -38,7 +38,7 @@ class Phonebook:
         return self._contacts.copy()
         
     def merge(self, other_phonebook: 'Phonebook') -> None:
-        other_contacts = other_phonebook.list_contacts()
+        other_contacts = other_phonebook.to_dict()
         
         for contact in other_contacts:
             other_phone_number = other_phonebook.get_number(contact)
