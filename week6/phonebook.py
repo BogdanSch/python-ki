@@ -25,7 +25,6 @@ class Phonebook:
     
     def search_by_prefix(self, prefix: str) -> list[str]:
         names = [key for key in self._contacts.keys() if prefix in key]
-        names.sort()
         return names
         
     def reverse_lookup(self, number: str) -> list[str]:
