@@ -3,6 +3,17 @@ class Phonebook:
         self._contacts = contact_list.copy() if contact_list != None else dict()
         
     def add_contact(self, name: str, number: str) -> None:
+         """
+    >>> pb = Phonebook()
+    >>> pb.add_contact("Alice", "123")
+    >>> pb.get_number("Alice")
+    '123'
+
+    >>> pb = Phonebook()
+    >>> pb.add_contact("Bob", "456")
+    >>> pb.count_contacts()
+    1
+    """
         if name in self._contacts:
             raise KeyError(f"duplicate key")
         self._contacts[name] = number
