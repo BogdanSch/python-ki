@@ -126,7 +126,7 @@ class Phonebook:
         4
         >>> pb1.get_number("Bohdan")
         '789'
-        >>> pb1.get_number("Bohdan")
+        >>> pb1.get_number("Jan")
         '789'
         """
         other_phonebook = other.to_dict()
