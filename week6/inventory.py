@@ -4,12 +4,12 @@ class Inventory:
         self._inventory = dict()
         self._limit = DEFAULT_LIMIT
         
-    add_item(name, amount=1)
-    remove_item(name, amount=1)
-    get_quantity(name)
-    list_items(sorted=False)
-    set_limit()
-    find_by_min_quantity()
+    def add_item(name, amount=1)
+    def remove_item(name, amount=1)
+    def get_quantity(name)
+    def list_items(sorted=False)
+    def set_limit()
+    def find_by_min_quantity()
     
     def __contains__(self, name: str) -> bool:
         return self._inventory.get(name, None) != None  
