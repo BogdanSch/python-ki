@@ -85,7 +85,14 @@ class Phonebook:
         return names
         
     def reverse_lookup(self, number: str) -> list[str]:
-        
+        """
+        >>> pb = Phonebook({"Alice": "123", "Bob": "123", "Carl": "456"})
+        >>> pb.reverse_lookup("123")
+        ['Alice', 'Bob']
+    
+        >>> pb.reverse_lookup("999")
+        []
+        """
         names = [key for key, value in self._contacts.items() if value == number]
         return names
     
