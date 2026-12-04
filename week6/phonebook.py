@@ -111,7 +111,6 @@ class Phonebook:
         >>> pb = Phonebook({"Alice": "123"})
         >>> pb.to_dict()
         {'Alice': '123'}
-    
         >>> pb = Phonebook()
         >>> pb.to_dict()
         {}
