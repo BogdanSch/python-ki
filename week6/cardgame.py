@@ -48,7 +48,7 @@ class Deck:
         >>> Deck().description()
         '52 cards in the deck'
         >>> deck = Deck()
-        >>> deck.deal()
+        >>> card = deck.deal()
         >>> deck.description()
         '51 cards in the deck'
         """
