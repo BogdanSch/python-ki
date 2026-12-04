@@ -118,7 +118,16 @@ class Phonebook:
         return self._contacts.copy()
         
     def merge(self, other: 'Phonebook') -> None:
-        
+        """
+        >>> pb1 = Phonebook({"Alice": "123"})
+        >>> pb2 = Phonebook({"Bob": "456"})
+        >>> pb1.merge(pb2)
+        >>> pb1.count_contacts()
+        2
+    
+        >>> pb1.get_number("Bob")
+        '456'
+        """
         other_phonebook = other.to_dict()
         
         for name, phone_number in other_phonebook.items():
