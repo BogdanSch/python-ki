@@ -96,7 +96,15 @@ class Phonebook:
         return names
     
     def count_contacts(self) -> int:
-        
+        """
+        >>> pb = Phonebook()
+        >>> pb.count_contacts()
+        0
+    
+        >>> pb = Phonebook({"Alice": "123", "Bob": "456"})
+        >>> pb.count_contacts()
+        2
+        """
         return len(self._contacts.keys())
         
     def to_dict(self) -> dict[str, str]:
