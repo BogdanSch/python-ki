@@ -24,6 +24,15 @@ class Deck:
         random.shuffle(self._cards)
         
     def deal(self) -> 'Card':
+        """
+        >>> deck = Deck()
+        >>> card = deck.deal()
+        >>> card.description()
+        'A of Hearts'
+    
+        >>> len(deck._cards)
+        51
+        """
         return self._cards.pop(0)
         
     def description(self) -> str:
