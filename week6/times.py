@@ -53,6 +53,8 @@ class Time:
         '10:32:30'
         >>> str(Time("23:59:30") + 60)
         '00:00:30'
+        >>> str(Time("12:00:00") + 3600)
+        '13:00:00'
         """
         new_seconds = (self.to_seconds() + other) % (24 * 3600)
         
