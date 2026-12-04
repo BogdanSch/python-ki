@@ -61,7 +61,6 @@ class Phonebook:
     >>> pb = Phonebook({"Bob": "1", "Alice": "2"})
     >>> pb.list_contacts()
     ['Alice', 'Bob']
-
     >>> pb = Phonebook()
     >>> pb.list_contacts()
     []
