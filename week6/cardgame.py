@@ -1,5 +1,6 @@
 class Card:
-    def __init__(self, suit: str, )
+    def __init__(self, suit: str, value: str) -> None:
+        
 
 class Deck:
     def __init__(self) -> None:
