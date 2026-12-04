@@ -57,6 +57,15 @@ class Phonebook:
         self._contacts[name] = new_number
         
     def list_contacts(self) -> list[str]:
+    """
+    >>> pb = Phonebook({"Bob": "1", "Alice": "2"})
+    >>> pb.list_contacts()
+    ['Alice', 'Bob']
+
+    >>> pb = Phonebook()
+    >>> pb.list_contacts()
+    []
+    """
         names = [key for key in self._contacts.keys()]
         names.sort()
         return names
