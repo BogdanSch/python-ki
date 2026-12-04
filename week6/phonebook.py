@@ -12,7 +12,7 @@ class Phonebook:
         >>> pb.add_contact("Bob", "456")
         >>> pb.count_contacts()
         1
-        >>> pb.add_contact("Bob", "456")
+        >>> pb.add_contact("Bob", "965")
         Traceback (most recent call last):
         ...
         KeyError: 'duplicate key'
