@@ -41,7 +41,7 @@ class Time:
         text_time = f"{current_hour}:{prev_minutes}:{self.seconds}"
         return Time(text_time)
         
-    def __add__(self, other: int):
+    def __add__(self, other: int) -> 'Time':
         """
         >>> str(Time("10:31:00") + 90)
         '10:32:30'
