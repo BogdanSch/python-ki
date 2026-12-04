@@ -18,7 +18,7 @@ class Phonebook:
         self._contacts[name] = number
         
     def get_number(self, name: str) -> str | None:
-         """
+        """
         >>> pb = Phonebook({"Alice": "123"})
         >>> pb.get_number("Alice")
         '123'
