@@ -23,4 +23,4 @@ class Phonebook:
         names.sort()
         return names
     
-    def search_by_prefix(self, prefix):
+    def search_by_prefix(self, prefix)  -> list[str]:
