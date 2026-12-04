@@ -3,7 +3,8 @@ class Card:
         self.suit = suit
         self.value = value
         
-    def 
+    def description(self) -> str:
+        return f""
 
 class Deck:
     def __init__(self) -> None:
