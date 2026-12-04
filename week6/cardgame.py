@@ -21,7 +21,7 @@ class Deck:
         self._cards = [Card(suit, value) for suit in self._suits for value in self._values]
         
     def shuffle(self) -> None:
-            """
+        """
         >>> deck = Deck()
         >>> len(deck._cards)
         52
