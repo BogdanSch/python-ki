@@ -42,5 +42,7 @@ class Phonebook:
         
         for contact in other_contacts:
             other_phone_number = other_phonebook.get_number(contact)
+            if other_phone_number == None:
+                continue
             
             self.add_contact(contact, )
