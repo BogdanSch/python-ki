@@ -14,5 +14,7 @@ class Phonebook:
         self._contacts.pop('key', None)
         
     def update_number(self, name: str, new_number: str) -> None:
-        if 
+        if name not in self._contacts:
+            return
+        
         
