@@ -34,7 +34,6 @@ class Phonebook:
         >>> pb.remove_contact("Alice")
         >>> pb.get_number("Alice") is None
         True
-    
         >>> pb = Phonebook()
         >>> pb.remove_contact("Bob")
         >>> pb.count_contacts()
