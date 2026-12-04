@@ -8,8 +8,8 @@ class Inventory:
     def remove_item(self, name, amount=1)
     def get_quantity(self, name)
     def list_items(self, sorted=False)
-    def set_limit(self, )
-    def find_by_min_quantity(self, )
+    def set_limit(self)
+    def find_by_min_quantity(self)
     
     def __contains__(self, name: str) -> bool:
         return self._inventory.get(name, None) != None  
