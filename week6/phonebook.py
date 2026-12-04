@@ -120,7 +120,7 @@ class Phonebook:
     def merge(self, other: 'Phonebook') -> None:
         """
         >>> pb1 = Phonebook({"Alice": "123", "Bob": "456"})
-        >>> pb2 = Phonebook({"Bohdan": "789", "Jan": "102"})
+        >>> pb2 = Phonebook({"Bohdan": "789", "Jan": "101"})
         >>> pb1.merge(pb2)
         >>> pb1.count_contacts()
         2
