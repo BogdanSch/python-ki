@@ -27,6 +27,7 @@ if __name__ == "__main__":
     deck = Deck()
     deck.shuffle()
     print(deck.description())
+    
     card = deck.deal()
     print(deck.description())
     
