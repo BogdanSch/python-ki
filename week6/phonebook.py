@@ -36,8 +36,9 @@ class Phonebook:
         True
     
         >>> pb = Phonebook()
-        >>> pb.remove_contact("Bob") is None
-        True
+        >>> pb.remove_contact("Bob")
+        >>> pb.count_contacts()
+        0
         """
         self._contacts.pop(name, None)
         
