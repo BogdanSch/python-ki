@@ -6,13 +6,12 @@ class Card:
         self.value = value
         
     def description(self) -> str:
-            """
-    >>> Card("Spades", "A").description()
-    'A of Spades'
-
-    >>> Card("Hearts", "10").description()
-    '10 of Hearts'
-    """
+        """
+        >>> Card("Spades", "A").description()
+        'A of Spades'
+        >>> Card("Hearts", "10").description()
+        '10 of Hearts'
+        """
         return f"{self.value} of {self.suit}"
 
 class Deck:
