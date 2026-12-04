@@ -31,5 +31,5 @@ class Phonebook:
         names = [key for key, value in self._contacts.items() if value == number]
         return names
     
-    def count_contacts() -> int:
+    def count_contacts(self) -> int:
         
