@@ -11,6 +11,8 @@ class Time:
         3661
         >>> Time("00:00:30").to_seconds()
         30
+        >>> Time("23:59:59").to_seconds()
+        86399
         """
         return self.hours * 3600 + self.minutes * 60 + self.seconds
         
