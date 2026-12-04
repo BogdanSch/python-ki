@@ -8,4 +8,4 @@ class Phonebook:
         self._contacts[name] = number
         
     def get_number(name) -> str | None:
-        return ()
+        return s
