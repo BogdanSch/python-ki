@@ -32,4 +32,4 @@ class Phonebook:
         return names
     
     def count_contacts(self) -> int:
-        
+        return count()
