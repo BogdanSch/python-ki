@@ -28,6 +28,6 @@ class Phonebook:
         return names
         
     def reverse_lookup(self, number: str) -> list[str]:
-        names = [key for key, value in self._contacts.items() if prefix in key]
+        names = [key for key, value in self._contacts.items() if ]
         return names
         
