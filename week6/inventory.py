@@ -17,7 +17,7 @@ class Inventory:
     def get_quantity(self, name: str) -> int:
         return self._inventory.get(name, 0)
     
-    def list_items(self, sorted: bool = False) -> list[:
+    def list_items(self, sorted: bool = False) -> list[str]:
         pass
     
     def set_limit(self):
