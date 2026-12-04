@@ -1,4 +1,5 @@
 class Inventory:
+    
     def __init__(self) -> None:
         self._inventory = dict()
         self._limit = 20
