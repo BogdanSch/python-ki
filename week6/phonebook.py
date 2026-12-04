@@ -1,3 +1,3 @@
 class :
     def __init__(self, contact_list: dict | None = None) -> None:
-        self._contacts = dict()
+        self._contacts = 
