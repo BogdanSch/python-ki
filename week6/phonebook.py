@@ -54,7 +54,7 @@ class Phonebook:
         >>> pb = Phonebook()
         >>> pb.update_number("Bob", "999")
         >>> pb.get_number("Bob")
-        None
+        
         """
         if name not in self._contacts:
             return
