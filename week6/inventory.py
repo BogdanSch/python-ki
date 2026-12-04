@@ -7,7 +7,7 @@ class Inventory:
     def add_item(self, name: str, amount: int = 1) -> None:
         self._inventory.setdefault(name, 0)
         self._inventory[name] += amount
-        
+        # remove_item(name, amount=1): verwijdert een hoeveelheid; bedenk hoe je negatieve hoeveelheden voorkomt
     def remove_item(self, name, amount=1):
         pass
     
