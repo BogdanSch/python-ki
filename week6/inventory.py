@@ -7,6 +7,7 @@ class Inventory:
     add_item(name, amount=1)
     remove_item(name, amount=1)
     get_quantity(name)
+    list_items(sorted=False)
     
     def __contains__(self, name: str) -> bool:
         return self._inventory.get(name, None) != None  
