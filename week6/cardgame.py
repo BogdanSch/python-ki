@@ -15,4 +15,5 @@ class Deck:
 if __name__ == "__main__":
     deck = Deck()
     print(deck.description())
+    card = deck.deal()
     
