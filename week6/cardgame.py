@@ -14,7 +14,9 @@ class Deck:
         self._values = ['A','2','3','4','5','6','7','8','9','10','J','Q','K']
         self._cards = [Card(suit, value) for suit in self._suits for value in self._values]
         
-    def shuffle(self):
+    def shuffle(self) -> None:
+        self.
+        
     def deal(self):
     def description(self) -> str:
         return f"{len(self._cards)} cards in the deck"
