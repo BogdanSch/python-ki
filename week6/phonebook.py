@@ -20,6 +20,6 @@ class Phonebook:
         
     def list_contacts(self) -> list[str]:
         names = [key for key in self._contacts.keys()]
-        names.sort()
+        names.sort(key=str.lower)
         return names
         
