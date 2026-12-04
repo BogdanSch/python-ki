@@ -12,7 +12,7 @@ class Inventory:
         if name not in sef._inventory:
             return
         difference = self._inventory[name] - amount
-        self._inventory[name] =  if 
+        self._inventory[name] = difference if 
     
     def get_quantity(self, name):
         pass
