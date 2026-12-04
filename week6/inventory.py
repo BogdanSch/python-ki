@@ -15,7 +15,7 @@ class Inventory:
         self._inventory[name] = new_value if new_value >= 0 else 0
     
     def get_quantity(self, name: str) -> int:
-        return self._inventory.get()
+        return self._inventory.get(name, 0)
     
     def list_items(self, sorted=False):
         pass
