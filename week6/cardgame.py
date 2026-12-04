@@ -17,7 +17,7 @@ class Deck:
     def shuffle(self) -> None:
         random.shuffle(self._cards)
         
-    def deal(self):
+    def deal(self) -> 'Card':
         return self._cards.pop(0)
         
     def description(self) -> str:
