@@ -5,7 +5,7 @@ class Inventory:
         self._limit = DEFAULT_LIMIT
         
     add_item(name, amount=1)
-    
+    remove_item(name, amount=1)
     def __contains__(self, name: str) -> bool:
         return self._inventory.get(name, None) != None  
         
