@@ -4,7 +4,7 @@ class Card:
         self.value = value
         
     def description(self) -> str:
-        return f"{self."
+        return f"{self.value} of {self.}"
 
 class Deck:
     def __init__(self) -> None:
