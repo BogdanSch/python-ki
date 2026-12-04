@@ -1,4 +1,5 @@
 class Inventory:
+    
 
 if __name__ == '__main__':
     inv = Inventory()
