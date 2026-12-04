@@ -123,8 +123,7 @@ class Phonebook:
         >>> pb2 = Phonebook({"Bohdan": "789", "Jan": "123"})
         >>> pb1.merge(pb2)
         >>> pb1.count_contacts()
-        2
-    
+        4
         >>> pb1.get_number("Bob")
         '456'
         """
