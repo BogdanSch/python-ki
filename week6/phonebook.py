@@ -78,7 +78,7 @@ class Phonebook:
         >>> pb = Phonebook({"Alice": "1", "Alex": "2", "Bob": "3"})
         >>> pb.search_by_prefix("Al")
         ['Alice', 'Alex']
-        >>> pb.search_by_prefix("X")
+        >>> pb.search_by_prefix("Sh")
         []
         """
         names = [key for key in self._contacts.keys() if key.startswith(prefix)]
