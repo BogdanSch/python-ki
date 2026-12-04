@@ -5,7 +5,7 @@ class Inventory:
         self._limit = DEFAULT_LIMIT
     
     def __contains__(self, name: str) -> bool:
-        return self._inventory.get(name, False)  
+        return self._inventory.get(name, None) != None  
         
     def __len__(self) -> int:
         return len(self._inventory.keys())
