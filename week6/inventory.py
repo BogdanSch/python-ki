@@ -9,7 +9,7 @@ class Inventory:
     get_quantity(name)
     list_items(sorted=False)
     set_limit()
-    
+    find_by_min_quantity()
     
     def __contains__(self, name: str) -> bool:
         return self._inventory.get(name, None) != None  
