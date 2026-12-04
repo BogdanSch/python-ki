@@ -45,4 +45,4 @@ class Phonebook:
             if other_phone_number == None:
                 continue
             
-            self.add_contact(contact, other_phonebook)
+            self.add_contact(contact, other_phone_number)
