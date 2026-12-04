@@ -1,6 +1,6 @@
 class Inventory:
     def __init__(self) -> None:
-        
+        self._
 
 if __name__ == '__main__':
     inv = Inventory()
