@@ -28,5 +28,6 @@ class Phonebook:
         names.sort()
         return names
         
-    def reverse_lookup(self, number: str) -> 
+    def reverse_lookup(self, number: str) -> list[str]:
+        
         
