@@ -18,7 +18,7 @@ class Deck:
         random.shuffle(self._cards)
         
     def deal(self):
-        return self._cards.pop()
+        return self._cards.pop(0)
         
     def description(self) -> str:
         return f"{len(self._cards)} cards in the deck"
