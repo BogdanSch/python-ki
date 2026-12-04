@@ -11,6 +11,7 @@ class Inventory:
     def remove_item(self, name: str, amount: int = 1) -> None:
         if name not in sef._inventory:
             return
+        difference = 
         self._inventory[name] = self._inventory[name] - amount if 
     
     def get_quantity(self, name):
