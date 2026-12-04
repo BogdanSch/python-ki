@@ -27,6 +27,15 @@ class Deck:
         return self._cards.pop(0)
         
     def description(self) -> str:
+        """
+        >>> Deck().description()
+        '52 cards in the deck'
+    
+        >>> deck = Deck()
+        >>> deck.deal()
+        >>> deck.description()
+        '51 cards in the deck'
+        """
         return f"{len(self._cards)} cards in the deck"
 
 if __name__ == "__main__":
