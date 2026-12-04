@@ -47,7 +47,6 @@ class Phonebook:
         >>> pb.update_number("Alice", "456")
         >>> pb.get_number("Alice")
         '456'
-    
         >>> pb = Phonebook()
         >>> pb.update_number("Bob", "999")
         >>> pb.count_contacts()
