@@ -24,7 +24,7 @@ class Phonebook:
         return names
     
     def search_by_prefix(self, prefix) -> list[str]:
-        names = [key for key in self._contacts.keys() if key]
+        names = [key for key in self._contacts.keys() if in key]
         names.sort()
         return names
         
