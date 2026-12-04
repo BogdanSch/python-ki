@@ -18,5 +18,6 @@ class Phonebook:
             return
         self._contacts[name] = new_number
         
-    
+    def list_contacts(self) -> list[str]:
+        
         
