@@ -41,7 +41,7 @@ class Deck:
         >>> len(deck._cards)
         51
         """
-        return self._cards.pop(0)
+        return self._cards.pop()
         
     def description(self) -> str:
         """
