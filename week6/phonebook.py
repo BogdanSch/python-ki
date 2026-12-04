@@ -13,8 +13,8 @@ class Phonebook:
         >>> pb.count_contacts()
         1
         Traceback (most recent call last):
-...
-KeyError: 'duplicate key'
+        ...
+        KeyError: 'duplicate key'
         """
         if name in self._contacts:
             raise KeyError(f"duplicate key")
