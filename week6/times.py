@@ -22,6 +22,7 @@ class Time:
         '11:00:00'
         >>> str(Time("23:15:42").next_hour())
         '00:00:00'
+        
         """
         new_hours = (self.hours + 1) % 24
         text_time = f"{new_hours}:0:0"
