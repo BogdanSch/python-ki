@@ -18,7 +18,7 @@ class Inventory:
         return self._inventory.get(name, 0)
     
     def list_items(self, sorted: bool = False) -> list[tuple[str, int]]:
-        result = [result for key, value in self._inventory.items()]
+        result = [(key, value) for key, value in self._inventory.items()]
         :
             result.append()
         pass
