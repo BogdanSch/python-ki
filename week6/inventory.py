@@ -7,7 +7,8 @@ class Inventory:
     def count_total_items(self) -> int:
         count = 0
         
-        for value in self
+        for value in self._inventory:
+            count_total_items
         
         return count
     
