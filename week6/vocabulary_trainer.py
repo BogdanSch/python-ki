@@ -39,6 +39,7 @@ class VocabularyTrainer:
         >>> vt.add_word("house", "woning")
         >>> vt.get_translation("house")
         ['huis', 'woning']
+        >>> vt.get_translation("house")
         """
         if word not in self._dictionary:
             raise KeyError("The word is not defined")
