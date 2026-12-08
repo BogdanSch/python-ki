@@ -47,7 +47,7 @@ class Inventory:
         1
         """
         if self.reached_limit(self.count_total_items() + amount):
-            raise E
+            raise raise Exception("Sorry, no numbers below zero")
         if  or amount <= 0:
             return
         
