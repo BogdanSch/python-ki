@@ -9,3 +9,5 @@ class VocabularyTrainer:
         
     def remove_word(word: str) -> None:
         self._dictionary.pop(word)
+        
+    def 
