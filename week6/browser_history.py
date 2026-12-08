@@ -64,7 +64,7 @@ class BrowserHistory:
         >>> h.visit("youtube.com")
         >>> h.current()
         'youtube.com'
-        >>> h.visit("github.com")
+        >>> h.visit("xbox.com")
         >>> h.current()
         'github.com'
         """
