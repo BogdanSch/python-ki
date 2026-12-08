@@ -13,7 +13,7 @@ class BrowserHistory:
         
     def back(self) -> str | None:
         if self._current_index == 0:
-            return
+            raise IndexError("Index out of range")
 
         self._current_index -= 1
         return self._history[self._current_index]
