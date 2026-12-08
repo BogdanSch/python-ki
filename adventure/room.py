@@ -12,4 +12,6 @@ class Room:
         return self.short_description if self._is_visited else self.long_description
         
     def add_connection(self, direction: str, target: 'Room') -> None:
-        self._connections[direction] = 
+        self._connections[direction] = target
+        
+    def 
