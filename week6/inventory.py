@@ -84,7 +84,16 @@ class Inventory:
         return self._inventory.get(name, 0)
     
     def list_items(self, sorted: bool = False) -> list[tuple[str, int]]:
-        
+        """
+        >>> inv = Inventory()
+        >>> inv.add_item("apple", 2)
+        >>> inv.add_item("banana", 3)
+        >>> ("apple", 2) in inv.list_items()
+        True
+    
+        >>> inv.list_items(sorted=True)
+        [('apple', 2), ('banana', 3)]
+        """
         result = [(key, value) for key, value in self._inventory.items()]
         if sorted:
             result.sort(key=lambda x: x[0])
