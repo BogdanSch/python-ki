@@ -86,20 +86,19 @@ class BrowserHistory:
         return [url for url in self._history if processed_text in url.lower()]
 
     def clear(self) -> None:
-            """
-    >>> h = BrowserHistory()
-    >>> h.visit("google.com")
-    >>> h.clear()
-    >>> h.current() is None
-    True
-
-    >>> h = BrowserHistory()
-    >>> h.visit("google.com")
-    >>> h.visit("github.com")
-    >>> h.clear()
-    >>> len(h._history)
-    0
-    """
+        """
+        >>> h = BrowserHistory()
+        >>> h.visit("google.com")
+        >>> h.clear()
+        >>> h.current() is None
+        True
+        >>> h = BrowserHistory()
+        >>> h.visit("google.com")
+        >>> h.visit("github.com")
+        >>> h.clear()
+        >>> len(h._history)
+        0
+        """
         self._history.clear()
         self._current_index = -1
         
