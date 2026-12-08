@@ -14,5 +14,7 @@ class VocabularyTrainer:
         if word not in self._dictionary:
             raise KeyError("The word is not defined")
             
-        return 
+        return self._dictionary[word]
+        
+    def 
         
