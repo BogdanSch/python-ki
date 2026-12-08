@@ -91,7 +91,7 @@ class Inventory:
         >>> inv.list_items(sorted=True)
         [('apple', 2), ('banana', 3)]
         """
-        result = [key for key, value in self._inventory.key()]
+        result = [key for key, value in self._inventory.keys()]
         if sorted:
             result.sort(key=lambda x: x[0])
             
