@@ -25,7 +25,7 @@ class VocabularyTrainer:
             return
         
         score = 0
-        
+
         for i in range(n_questions):
             choice = random.choice(words)
             
