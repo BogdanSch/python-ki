@@ -10,7 +10,6 @@ class Inventory:
         >>> inv = Inventory()
         >>> inv.count_total_items()
         0
-    
         >>> inv = Inventory()
         >>> inv.add_item("apple", 3)
         >>> inv.add_item("sword", 2)
