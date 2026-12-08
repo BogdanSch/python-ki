@@ -10,7 +10,7 @@ class VocabularyTrainer:
     def remove_word(word: str) -> None:
         self._dictionary.pop(word)
         
-    def get_translation(word: str) -> :
+    def get_translation(word: str) -> list[str]:
         if word not in self._dictionary:
             raise KeyError("The word is not defined")
         
