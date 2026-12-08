@@ -53,10 +53,12 @@ class BrowserHistory:
         ...
         IndexError: Index out of range
         """
-        if self._current_index == len(self._history) - 1:
-            raise IndexError("Index out of range") 
-        
-        self._current_index += 1
+        if len(self._history) == 0:
+            raise IndexError("History is empty")
+
+        if self._current_index < len(self._history) - 1:
+            self._current_index += 1
+    
         return self._history[self._current_index]
 
     def current(self) -> str | None:
