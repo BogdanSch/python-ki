@@ -26,6 +26,7 @@ class VocabularyTrainer:
         for i in range(n_questions):
             choice = random.choice(words)
             
+            print(choice)
             user_translation = input("")
         
         
