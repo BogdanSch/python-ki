@@ -60,7 +60,7 @@ class BrowserHistory:
         IndexError: Index out of range
         """
         if len(self._history) == 0:
-            raise IndexError("History is empty")
+            raise IndexError("Index out of range")
 
         if self._current_index < len(self._history) - 1:
             self._current_index += 1
