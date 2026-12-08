@@ -1,5 +1,5 @@
 class Room:
-    def __init__(self, short_description: str, long_description: str) -> None:
+    def __init__(self, room_id: int, short_description: str, long_description: str) -> None:
         self.short_description = short_description
         self.long_description = long_description
         self._is_visited = False
