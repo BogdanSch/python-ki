@@ -36,5 +36,7 @@ class VocabularyTrainer:
             else:
                 print(f"Incorrect! It is {",".join(user_translation)}")
                 
+                
+                
         
         
