@@ -73,6 +73,7 @@ class BrowserHistory:
         return self._history[self._current_index]
     
     def find(self, text: str) -> list[str]:
+        
         processed_text = text.lower()
         return [url for url in self._history if processed_text in url.lower()]
 
