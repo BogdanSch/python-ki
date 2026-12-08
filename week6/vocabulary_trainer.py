@@ -2,7 +2,7 @@ import random
 
 class VocabularyTrainer:
     def __init__(self) -> None:
-        self._dictionary: dict[str, list[str]] = dict()
+        self._dictionary: dict[str, set[str]] = dict()
         
     def add_word(self, word: str, translation: str) -> None:
         self._dictionary.setdefault(word, []).append(translation)
