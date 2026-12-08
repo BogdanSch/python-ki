@@ -17,7 +17,7 @@ def load_room_graph():
             if line == "\n":
                 break
             
-            connections_room_data = line.split("\t")
+            connections_data = line.split("\t")
         # source_room = rooms[1]
         # destination_room = rooms[2]
         # source_room.add_connection("WEST", destination_room)
