@@ -5,7 +5,9 @@ class VocabularyTrainer:
         self._dictionary: dict[str, str] = dict()
         
     def add_word(word: str, translation: str) -> None:
-        if :
+        if word in self._dictionary:
             raise ValueError("The word is already defined")
             
-        self._dictionary[word]
+        self._dictionary[word] = translation
+        
+    def 
