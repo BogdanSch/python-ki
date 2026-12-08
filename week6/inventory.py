@@ -128,7 +128,6 @@ class Inventory:
         >>> inv.add_item("apple")
         >>> "apple" in inv
         True
-    
         >>> "banana" in inv
         False
         """
