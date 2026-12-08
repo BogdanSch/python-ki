@@ -73,7 +73,16 @@ class BrowserHistory:
         return self._history[self._current_index]
     
     def find(self, text: str) -> list[str]:
+        """
+        >>> h = BrowserHistory()
+        >>> h.visit("google.com")
+        >>> h.visit("github.com")
+        >>> h.find("goo")
+        ['google.com']
         
+        >>> h.find("COM")
+        ['google.com', 'github.com']
+        """
         processed_text = text.lower()
         return [url for url in self._history if processed_text in url.lower()]
 
