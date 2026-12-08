@@ -20,7 +20,7 @@ class BrowserHistory:
         self._history.append(url)
         self._current_index = len(self._history) - 1
         
-    def back(self) -> str | None:
+    def back(self) -> str:
         """
         >>> h = BrowserHistory()
         >>> h.visit("google.com")
