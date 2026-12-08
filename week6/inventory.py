@@ -13,7 +13,7 @@ class Inventory:
         return count
         
     def check_limit_capacity(self, new_value: int) -> bool:
-        return 
+        return new_value
         
     
     # add_item(name, amount=1): voegt items toe of verhoogt de hoeveelheid (standaard-amount is 1, zoals je ziet)
