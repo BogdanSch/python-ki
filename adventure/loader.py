@@ -1,7 +1,7 @@
 from room import Room
 
 def load_room_graph():
-    rooms: dict[str, ] = dict()
+    rooms: dict[str, 'Room'] = dict()
     with open("TinyAdv.dat") as f:
         for i in range(2):
             line = f.readline()
