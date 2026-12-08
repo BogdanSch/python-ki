@@ -1,4 +1,4 @@
 class BrowserHistory:
     def __init__(self) -> None:
         self._history = []
-        
+        self._current_index = 
