@@ -11,5 +11,5 @@ class VocabularyTrainer:
         self._dictionary.pop(word)
         
     def get_translation(word: str) -> :
-        if :
+        if word not in self._dictionary:
             raise KeyError("The word is not defined")
