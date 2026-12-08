@@ -31,6 +31,8 @@ class VocabularyTrainer:
             
             if user_translation == self.get_translation(choice):
                 score += 1
-                print(f"Correct! It is indeed {}")
+                print(f"Correct! It is indeed {user_translation}")
+            else:
+                
         
         
