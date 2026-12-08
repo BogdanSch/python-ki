@@ -12,7 +12,7 @@ class Inventory:
         
         return count
         
-    def check_limit_capacity(self, new_value: int) -> bool:
+    def is_limit_capacity(self, new_value: int) -> bool:
         return new_value
         
     
