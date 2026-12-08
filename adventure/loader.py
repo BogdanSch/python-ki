@@ -9,6 +9,7 @@ def load_room_graph():
                 break
             
             room_data = line.split("\t")
+            room_id = int(room_data[0])
             rooms[int(room_data[0])] = Room()
 
     
