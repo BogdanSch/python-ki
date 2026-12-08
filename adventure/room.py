@@ -14,7 +14,7 @@ class Room:
     def add_connection(self, direction: str, other: 'Room') -> None:
         self._connections[direction] = target
         
-    def has_connection(self, direction: str, other: 'Room') -> bool:
+    def has_connection(self, direction: str) -> bool:
         if direction not in self._connections:
             return False
         returnself._connections[direction] == other
