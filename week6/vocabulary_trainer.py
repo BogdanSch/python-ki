@@ -16,7 +16,7 @@ class VocabularyTrainer:
             
         return self._dictionary[word]
         
-    def list_words(self, ) :
+    def list_words(self) -> :
         
         
     def train(n_questions: int = 5):
