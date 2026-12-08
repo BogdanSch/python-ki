@@ -66,7 +66,7 @@ class BrowserHistory:
         'youtube.com'
         >>> h.visit("xbox.com")
         >>> h.current()
-        'github.com'
+        'xbox.com'
         """
         if len(self._history) == 0:
             return
