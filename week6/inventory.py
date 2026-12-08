@@ -25,7 +25,7 @@ class Inventory:
         return result
     
     def set_limit(self):
-        self.
+        self._limit = 
     
     def find_by_min_quantity(self):
         pass
