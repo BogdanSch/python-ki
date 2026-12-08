@@ -32,7 +32,7 @@ class BrowserHistory:
         ...
         IndexError: Index out of range
         """
-        if self._current_index == 0:
+        if self._current_index == -1:
             raise IndexError("Index out of range")
 
         self._current_index -= 1
