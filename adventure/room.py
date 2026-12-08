@@ -5,4 +5,6 @@ class Room:
         self._is_visited = False
         
     def set_visited(self) -> None:
-        self._
+        self._is_visited = True
+        
+        
