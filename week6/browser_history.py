@@ -4,6 +4,7 @@ class BrowserHistory:
         self._current_index = -1
         
     def visit(self, url: str) -> None:
+        self._history.append(url)
         
     
     
