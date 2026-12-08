@@ -6,17 +6,17 @@ class Inventory:
         
     def count_total_items(self) -> int:
         def count_total_items(self) -> int:
-    """
-    >>> inv = Inventory()
-    >>> inv.count_total_items()
-    0
-
-    >>> inv = Inventory()
-    >>> inv.add_item("apple", 3)
-    >>> inv.add_item("sword", 2)
-    >>> inv.count_total_items()
-    5
-    """
+        """
+        >>> inv = Inventory()
+        >>> inv.count_total_items()
+        0
+    
+        >>> inv = Inventory()
+        >>> inv.add_item("apple", 3)
+        >>> inv.add_item("sword", 2)
+        >>> inv.count_total_items()
+        5
+        """
         count = 0
         
         for value in self._inventory.values():
