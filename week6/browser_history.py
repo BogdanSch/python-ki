@@ -39,7 +39,22 @@ class BrowserHistory:
         return self._history[self._current_index]
         
     def forward(self) -> str:
-        
+        """
+        >>> h = BrowserHistory()
+        >>> h.visit("google.com")
+        >>> h.visit("github.com")
+        >>> h.back()
+        'google.com'
+        >>> h.forward()
+        'github.com'
+    
+        >>> h = BrowserHistory()
+        >>> h.visit("google.com")
+        >>> h.forward()
+        Traceback (most recent call last):
+        ...
+        IndexError: Index out of range
+        """
         if self._current_index == len(self._history) - 1:
             raise IndexError("Index out of range") 
         
