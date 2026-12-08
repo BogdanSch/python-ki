@@ -78,7 +78,6 @@ class Inventory:
         >>> inv.add_item("apple", 5)
         >>> inv.get_quantity("apple")
         5
-    
         >>> inv.get_quantity("banana")
         0
         """
