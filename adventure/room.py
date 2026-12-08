@@ -16,3 +16,4 @@ class Room:
         
     def has_connection(self, direction: str, other: 'Room') -> bool:
         
+        
