@@ -18,5 +18,5 @@ class Room:
         if direction not in self._connections:
             return False
             
-        return 
+        returnself._connections[direction] == other
         
