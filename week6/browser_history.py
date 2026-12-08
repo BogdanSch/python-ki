@@ -38,7 +38,7 @@ class BrowserHistory:
         self._current_index -= 1
         return self._history[self._current_index]
         
-    def forward(self) -> str | None:
+    def forward(self) -> str:
         
         if self._current_index == len(self._history) - 1:
             raise IndexError("Index out of range") 
