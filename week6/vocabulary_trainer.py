@@ -29,6 +29,7 @@ class VocabularyTrainer:
             print(choice)
             user_translation = input("Translation: ")
             
-            if user_translation ==     
+            if user_translation == self.get_translation(choice):
+                
         
         
