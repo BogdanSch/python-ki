@@ -32,7 +32,7 @@ class Inventory:
         pass
     
     def __contains__(self, name: str) -> bool:
-        return name in self._inventory.get(name, None) != None  
+        return name in self._inventory
         
     def __len__(self) -> int:
         return len(self._inventory.keys())
