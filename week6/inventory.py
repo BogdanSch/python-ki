@@ -28,7 +28,6 @@ class Inventory:
         >>> inv = Inventory()
         >>> inv.reached_limit(10)
         False
-    
         >>> inv = Inventory()
         >>> inv.reached_limit(25)
         True
