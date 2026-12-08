@@ -7,7 +7,7 @@ def load_room_graph():
             if line == "\n":
                 break
             
-            line.split("\t")
+            room_data = line.split("\t")
             print(line)
 
     
