@@ -18,6 +18,7 @@ class Adventure():
 class Room:
     def __init__(self, short_description: str, long_description: str) -> None:
         
+        
 
 if __name__ == "__main__":
     from sys import argv
