@@ -57,7 +57,7 @@ class BrowserHistory:
         >>> h.forward()
         Traceback (most recent call last):
         ...
-        IndexError: Index out of range
+        IndexError: History is empty
         """
         if len(self._history) == 0:
             raise IndexError("History is empty")
