@@ -47,7 +47,7 @@ class Inventory:
         1
         """
         if self.reached_limit(self.count_total_items() + amount):
-            raise raise Exception("")
+            raise raise Exception("inventory limit reached")
         if amount <= 0:
             return
         
