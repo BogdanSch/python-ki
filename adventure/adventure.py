@@ -16,7 +16,7 @@ class Adventure():
         pass
 
 class Room:
-    def __init__(self) -> None:
+    def __init__(self, short_description: str, ) -> None:
         
 
 if __name__ == "__main__":
