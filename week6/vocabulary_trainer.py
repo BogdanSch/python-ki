@@ -5,7 +5,7 @@ class VocabularyTrainer:
         self._dictionary: dict[str, set[str]] = dict()
         
     def add_word(self, word: str, translation: str) -> None:
-        self._dictionary.setdefault(word, []).append(translation)
+        self._dictionary.setdefault(word, set()).append(translation)
         
     def remove_word(self, word: str) -> None:
         self._dictionary.pop(word)
