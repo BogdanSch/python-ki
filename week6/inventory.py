@@ -1,7 +1,7 @@
 class Inventory:
     DEFAULT_LIMIT = 20
     def __init__(self) -> None:
-        self._inventory = dict()
+        self._inventory: dict[str, int] = dict()
         self._limit = Inventory.DEFAULT_LIMIT
         
     def count_total_items(self) -> int:
