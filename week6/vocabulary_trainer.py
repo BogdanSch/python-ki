@@ -10,7 +10,6 @@ class VocabularyTrainer:
         >>> vt.add_word("house", "huis")
         >>> vt.get_translation("house")
         ['huis']
-    
         >>> vt.add_word("house", "woning")
         >>> vt.get_translation("house")
         ['huis', 'woning']
