@@ -98,7 +98,16 @@ class Inventory:
         return result
     
     def set_limit(self, value: int) -> None:
-        
+        """
+        >>> inv = Inventory()
+        >>> inv.set_limit(50)
+        >>> inv._limit
+        50
+    
+        >>> inv.set_limit(10)
+        >>> inv._limit
+        10
+        """
         self._limit = value
     
     def find_by_min_quantity(self, min_value: int) -> list[str]:
