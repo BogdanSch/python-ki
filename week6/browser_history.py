@@ -19,7 +19,7 @@ class BrowserHistory:
         return self._history[self._current_index]
         
     def forward(self) -> str | None:
-        if self._current_index == len(self._history):
+        if self._current_index == len(self._history) - 1:
             return
         
         self._current_index += 1
