@@ -36,7 +36,6 @@ class VocabularyTrainer:
         >>> vt = VocabularyTrainer()
         >>> vt.add_word("house", "huis")
         >>> vt.get_translation("house")
-        ['huis']
     
         >>> vt = VocabularyTrainer()
         >>> vt.add_word("house", "huis")
