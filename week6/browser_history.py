@@ -21,6 +21,20 @@ class BrowserHistory:
         self._current_index = len(self._history) - 1
         
     def back(self) -> str | None:
+        """
+        >>> h = BrowserHistory()
+        >>> h.visit("google.com")
+        >>> h.visit("github.com")
+        >>> h.back()
+        'google.com'
+    
+        >>> h = BrowserHistory()
+        >>> h.visit("google.com")
+        >>> h.back()
+        Traceback (most recent call last):
+        ...
+        IndexError: Index out of range
+        """
         if self._current_index == 0:
             raise IndexError("Index out of range")
 
