@@ -90,7 +90,6 @@ class Inventory:
         >>> inv.add_item("banana", 3)
         >>> ("apple", 2) in inv.list_items()
         True
-    
         >>> inv.list_items(sorted=True)
         [('apple', 2), ('banana', 3)]
         """
