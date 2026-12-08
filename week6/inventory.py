@@ -103,7 +103,6 @@ class Inventory:
         >>> inv.set_limit(50)
         >>> inv._limit
         50
-    
         >>> inv.set_limit(10)
         >>> inv._limit
         10
