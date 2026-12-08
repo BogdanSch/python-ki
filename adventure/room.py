@@ -3,7 +3,7 @@ class Room:
         self.short_description = short_description
         self.long_description = long_description
         self._is_visited = False
-        self._connections: dict[str, 'Room'] = 
+        self._connections: dict[str, 'Room'] = dict()
         
     def set_visited(self) -> None:
         self._is_visited = True
