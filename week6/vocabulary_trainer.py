@@ -30,11 +30,11 @@ class VocabularyTrainer:
             user_translation = input("Translation: ").lower()
             translations = self.get_translation(choice)
             
-            if user_translation in translation:
+            if user_translation in translations:
                 score += 1
                 print(f"Correct! It is indeed {user_translation}")
             else:
-                print(f"Incorrect! It is {",".join(user_translation)}")
+                print(f"Incorrect! It is {",".join(translations)}")
                 
         print(f"Well done! Your score = {score}")
                 
