@@ -3,3 +3,5 @@ class Room:
         self.short_description = short_description
         self.long_description = long_description
         self._is_visited = False
+        
+    set_visited 
