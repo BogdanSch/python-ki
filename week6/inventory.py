@@ -138,7 +138,6 @@ class Inventory:
         >>> inv = Inventory()
         >>> len(inv)
         0
-    
         >>> inv.add_item("apple")
         >>> inv.add_item("banana")
         >>> len(inv)
