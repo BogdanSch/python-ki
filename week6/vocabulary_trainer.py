@@ -27,7 +27,7 @@ class VocabularyTrainer:
             choice = random.choice(words)
             
             print(choice)
-            user_translation = input("Translation: ")
+            user_translation = input("Translation: ").lower()
             
             if user_translation == self.get_translation(choice):
                 
