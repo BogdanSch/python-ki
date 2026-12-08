@@ -93,7 +93,7 @@ class Inventory:
         """
         result = [key for key in self._inventory.keys()]
         if sorted:
-            result.sort(key=lambda x: x[0])
+            result.sort()
             
         return result
     
