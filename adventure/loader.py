@@ -16,4 +16,4 @@ def load_room_graph():
 
 if __name__ == '__main__':
     graph = load_room_graph()
-    print()
+    print(graph)
