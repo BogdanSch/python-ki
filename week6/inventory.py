@@ -135,6 +135,16 @@ class Inventory:
         return name in self._inventory
         
     def __len__(self) -> int:
+        """
+        >>> inv = Inventory()
+        >>> len(inv)
+        0
+    
+        >>> inv.add_item("apple")
+        >>> inv.add_item("banana")
+        >>> len(inv)
+        2
+        """
         return len(self._inventory.keys())
 
 if __name__ == '__main__':
