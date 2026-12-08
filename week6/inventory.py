@@ -11,7 +11,7 @@ class Inventory:
         
         # remove_item(name, amount=1): verwijdert een hoeveelheid; bedenk hoe je negatieve hoeveelheden voorkomt
     def remove_item(self, name: str, amount: int = 1) -> None:
-        
+        if amount <
         if name not in self._inventory:
             return
         new_value = self._inventory[name] - amount
