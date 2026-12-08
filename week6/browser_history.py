@@ -26,5 +26,6 @@ class BrowserHistory:
         return self._history[self._current_index]
 
     def current(self) -> str | None:
+        
         return self._history[self._current_index]
         
