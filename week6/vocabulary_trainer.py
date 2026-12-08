@@ -5,6 +5,16 @@ class VocabularyTrainer:
         self._dictionary: dict[str, set[str]] = dict()
         
     def add_word(self, word: str, translation: str) -> None:
+        """
+        >>> vt = VocabularyTrainer()
+        >>> vt.add_word("house", "huis")
+        >>> vt.get_translation("house")
+        ['huis']
+    
+        >>> vt.add_word("house", "woning")
+        >>> vt.get_translation("house")
+        ['huis', 'woning']
+        """
         self._dictionary.setdefault(word, set()).add(translation)
         
     def remove_word(self, word: str) -> None:
