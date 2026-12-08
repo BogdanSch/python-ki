@@ -20,6 +20,7 @@ def load_room_graph():
             connections_data = line.split("\t")
             source_room = rooms[connections_data[0]]
             
+            for i in range()
         # source_room = rooms[1]
         # destination_room = rooms[2]
         # source_room.add_connection("WEST", destination_room)
