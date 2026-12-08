@@ -24,7 +24,7 @@ class Inventory:
         result.sort(key=lambda x: x[0])
         return result
     
-    def set_limit(self):
+    def set_limit(self, value: int) -> None:
         self._limit = 
     
     def find_by_min_quantity(self):
