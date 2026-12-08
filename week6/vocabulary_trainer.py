@@ -8,6 +8,6 @@ class VocabularyTrainer:
         if word in self._dictionary:
             raise ValueError("The word is already defined")
             
-        self._dictionary[word] = translation
+        self._dictionary.set[word] = translation
         
     def remove_word(word)
