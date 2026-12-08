@@ -8,7 +8,7 @@ class Inventory:
         count = 0
         
         for value in self._inventory:
-            count_total_items
+            count += value
         
         return count
     
