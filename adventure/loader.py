@@ -11,5 +11,6 @@ def load_room_graph():
             room_data = line.split("\t")
             room_id = int(room_data[0])
             rooms[room_id] = Room(room_id, room_data[1], room_data[2].trim())
+            
 
     
