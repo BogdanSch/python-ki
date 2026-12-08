@@ -35,4 +35,5 @@ class BrowserHistory:
 
     def clear(self) -> None:
         self._history.clear()
+        self._current_index = -1
         
