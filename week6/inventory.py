@@ -3,10 +3,13 @@ class Inventory:
     def __init__(self) -> None:
         self._inventory = dict()
         self._limit = Inventory.DEFAULT_LIMIT
+        
+    def 
     # add_item(name, amount=1): voegt items toe of verhoogt de hoeveelheid (standaard-amount is 1, zoals je ziet)
     def add_item(self, name: str, amount: int = 1) -> None:
         self._inventory.setdefault(name, 0)
         self._inventory[name] += amount
+        
         # remove_item(name, amount=1): verwijdert een hoeveelheid; bedenk hoe je negatieve hoeveelheden voorkomt
     def remove_item(self, name: str, amount: int = 1) -> None:
         if name not in sef._inventory:
