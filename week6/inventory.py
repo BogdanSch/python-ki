@@ -59,7 +59,6 @@ class Inventory:
         >>> inv.remove_item("apple", 2)
         >>> inv.get_quantity("apple")
         3
-    
         >>> inv.remove_item("apple", 10)
         >>> inv.get_quantity("apple")
         0
