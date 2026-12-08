@@ -18,6 +18,18 @@ class VocabularyTrainer:
         self._dictionary.setdefault(word, set()).add(translation)
         
     def remove_word(self, word: str) -> None:
+        """
+        >>> vt = VocabularyTrainer()
+        >>> vt.add_word("house", "huis")
+        >>> vt.remove_word("house")
+        >>> vt.list_words()
+        []
+    
+        >>> vt = VocabularyTrainer()
+        >>> vt.remove_word("unknown")
+        >>> vt.list_words()
+        []
+        """
         self._dictionary.pop(word, None)
         
     def get_translation(self, word: str) -> list[str]:
