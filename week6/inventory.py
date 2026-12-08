@@ -123,6 +123,7 @@ class Inventory:
         return [key for key, value in self._inventory.items() if value >= min_value]
     
     def __contains__(self, name: str) -> bool:
+        
         return name in self._inventory
         
     def __len__(self) -> int:
