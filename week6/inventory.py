@@ -80,7 +80,7 @@ class Inventory:
         >>> inv.get_quantity("banana")
         0
         """
-        return int(self._inventory.get(name, 0)
+        return int(self._inventory.get(name, 0))
     
     def list_items(self, sorted: bool = False) -> list[tuple[str, int]]:
         """
