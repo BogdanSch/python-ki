@@ -21,8 +21,8 @@ def load_room_graph():
             source_room = rooms[connections_data[0]]
             
             for i in range(1, len(connections_data)):
-                
-        # destination_room = rooms[2]
+                destination_room = rooms[2]
+        # 
         # source_room.add_connection("WEST", destination_room)
     
     return rooms
