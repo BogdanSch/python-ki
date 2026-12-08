@@ -4,4 +4,4 @@ class Room:
         self.long_description = long_description
         self._is_visited = False
         
-    set_visited 
+    def set_visited(self) ->  
