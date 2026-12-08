@@ -32,18 +32,18 @@ class VocabularyTrainer:
         self._dictionary.pop(word, None)
         
     def get_translation(self, word: str) -> list[str]:
-            """
-    >>> vt = VocabularyTrainer()
-    >>> vt.add_word("house", "huis")
-    >>> vt.get_translation("house")
-    ['huis']
-
-    >>> vt = VocabularyTrainer()
-    >>> vt.add_word("house", "huis")
-    >>> vt.add_word("house", "woning")
-    >>> vt.get_translation("house")
-    ['huis', 'woning']
-    """
+        """
+        >>> vt = VocabularyTrainer()
+        >>> vt.add_word("house", "huis")
+        >>> vt.get_translation("house")
+        ['huis']
+    
+        >>> vt = VocabularyTrainer()
+        >>> vt.add_word("house", "huis")
+        >>> vt.add_word("house", "woning")
+        >>> vt.get_translation("house")
+        ['huis', 'woning']
+        """
         if word not in self._dictionary:
             raise KeyError("The word is not defined")
             
