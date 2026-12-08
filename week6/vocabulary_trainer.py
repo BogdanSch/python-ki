@@ -21,3 +21,4 @@ class VocabularyTrainer:
         
     def train(n_questions = 5):
         
+        
