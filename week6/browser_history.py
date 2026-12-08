@@ -27,7 +27,6 @@ class BrowserHistory:
         >>> h.visit("github.com")
         >>> h.back()
         'google.com'
-    
         >>> h = BrowserHistory()
         >>> h.visit("google.com")
         >>> h.back()
