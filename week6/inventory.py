@@ -15,7 +15,6 @@ class Inventory:
     def reached_limit(self, new_value: int) -> bool:
         return new_value > self._limit
         
-    
     # add_item(name, amount=1): voegt items toe of verhoogt de hoeveelheid (standaard-amount is 1, zoals je ziet)
     def add_item(self, name: str, amount: int = 1) -> None:
         if self.reached_limit(self.count_total_items() + amount):
