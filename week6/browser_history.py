@@ -1,2 +1,3 @@
 class BrowserHistory:
-    def 
+    def __init__(self) -> None:
+        
