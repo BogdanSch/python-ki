@@ -146,7 +146,7 @@ class Inventory:
         return len(self._inventory.keys())
 
 if __name__ == '__main__':
-    Inventory.DEFAULT_LIMIT
+    print(Inventory.DEFAULT_LIMIT)
     inv = Inventory()
     inv.add_item("apple", 5)
     inv.add_item("sword")
