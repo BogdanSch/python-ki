@@ -19,3 +19,5 @@ class Room:
             return False
         returnself._connections[direction] == other
         
+    
+        
