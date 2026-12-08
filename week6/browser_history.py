@@ -31,6 +31,6 @@ class BrowserHistory:
         return self._history[self._current_index]
     
     def find(self, text: str) -> list[str]:
-        return [for self._history]
+        return [for url in self._history]
     
         
