@@ -18,6 +18,7 @@ def load_room_graph():
                 break
             
             connections_data = line.split("\t")
+            source_room = rooms[connections_data[0]]
             
         # source_room = rooms[1]
         # destination_room = rooms[2]
