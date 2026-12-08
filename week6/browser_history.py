@@ -37,7 +37,6 @@ class BrowserHistory:
     
         if self._current_index > 0:
             self._current_index -= 1
-    
         return self._history[self._current_index]
         
     def forward(self) -> str:
