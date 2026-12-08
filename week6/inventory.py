@@ -36,6 +36,7 @@ class Inventory:
     
     def list_items(self, sorted: bool = False) -> list[tuple[str, int]]:
         result = [(key, value) for key, value in self._inventory.items()]
+        if sorted:
         result.sort(key=lambda x: x[0])
         return result
     
