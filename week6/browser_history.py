@@ -34,5 +34,5 @@ class BrowserHistory:
         return [url for url in self._history if text in url.lower()]
 
     def clear(self) -> None:
-        self._history = []
+        self._history.clear()
         
