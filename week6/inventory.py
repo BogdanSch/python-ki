@@ -24,6 +24,7 @@ class Inventory:
         return count
         
     def reached_limit(self, new_value: int) -> bool:
+        
         return new_value > self._limit
         
     def add_item(self, name: str, amount: int = 1) -> None:
