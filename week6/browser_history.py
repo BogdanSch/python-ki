@@ -47,9 +47,6 @@ class BrowserHistory:
         'google.com'
         >>> h.forward()
         'github.com'
-    
-        >>> h = BrowserHistory()
-        >>> h.visit("google.com")
         >>> h.forward()
         Traceback (most recent call last):
         ...
