@@ -61,7 +61,7 @@ class BrowserHistory:
     def current(self) -> str | None:
         """
         >>> h = BrowserHistory()
-        >>> h.visit("edge.com")
+        >>> h.visit("youtube.com")
         >>> h.current()
         'google.com'
         >>> h.visit("github.com")
