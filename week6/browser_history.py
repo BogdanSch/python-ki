@@ -69,7 +69,7 @@ class BrowserHistory:
         'xbox.com'
         """
         if len(self._history) == 0:
-            return
+            return None
         return self._history[self._current_index]
     
     def find(self, text: str) -> list[str]:
