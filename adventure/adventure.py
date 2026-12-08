@@ -37,7 +37,6 @@ if __name__ == "__main__":
 
     # Welcome user
     print("Welcome to Adventure.\n")
-
     # Print very first room description
     print(adventure.room_description())
 
