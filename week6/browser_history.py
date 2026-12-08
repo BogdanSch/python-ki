@@ -59,7 +59,15 @@ class BrowserHistory:
         return self._history[self._current_index]
 
     def current(self) -> str | None:
-        
+        """
+        >>> h = BrowserHistory()
+        >>> h.visit("google.com")
+        >>> h.current()
+        'google.com'
+        >>> h.visit("github.com")
+        >>> h.current()
+        'github.com'
+        """
         if len(self._history) == 0:
             return
         return self._history[self._current_index]
