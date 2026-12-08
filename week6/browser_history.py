@@ -54,6 +54,7 @@ class BrowserHistory:
         >>> h.forward()
         'github.com'
         >>> h.clear()
+        >>> h.forward()
         Traceback (most recent call last):
         ...
         IndexError: Index out of range
