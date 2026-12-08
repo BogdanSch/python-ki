@@ -8,5 +8,6 @@ class BrowserHistory:
             self._history = self._history[:self._current_index + 1]
         
         self._history.append(url)
+        self._current_index = len()
     
     
