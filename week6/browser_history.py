@@ -13,6 +13,7 @@ class BrowserHistory:
         
     def back(self) -> None:
         if self._current_index == 0:
-            
+            return
+
         self._current_index = self._current_index - 1 if self._current_index != 0 else 0
     
