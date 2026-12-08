@@ -13,6 +13,7 @@ def load_room_graph():
             rooms[room_id] = Room(room_id, room_data[1], room_data[2].trim())
     
     return rooms
+
 if __name__ == '__main__':
     graph = load_room_graph()
     print()
