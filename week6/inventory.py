@@ -73,6 +73,15 @@ class Inventory:
             self._inventory.pop(name)
             
     def get_quantity(self, name: str) -> int:
+            """
+    >>> inv = Inventory()
+    >>> inv.add_item("apple", 5)
+    >>> inv.get_quantity("apple")
+    5
+
+    >>> inv.get_quantity("banana")
+    0
+    """
         return self._inventory.get(name, 0)
     
     def list_items(self, sorted: bool = False) -> list[tuple[str, int]]:
