@@ -10,4 +10,4 @@ class VocabularyTrainer:
             
         self._dictionary[word] = translation
         
-    def 
+    def remove_word(word)
