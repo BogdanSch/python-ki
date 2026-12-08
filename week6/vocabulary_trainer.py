@@ -24,7 +24,6 @@ class VocabularyTrainer:
         >>> vt.remove_word("house")
         >>> vt.list_words()
         []
-    
         >>> vt = VocabularyTrainer()
         >>> vt.remove_word("unknown")
         >>> vt.list_words()
