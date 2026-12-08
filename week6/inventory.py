@@ -23,7 +23,7 @@ class Inventory:
         self._inventory[name] += amount
         
     def remove_item(self, name: str, amount: int = 1) -> None:
-        if amount <= 0 or name not in self._inventory: 
+        if amount <= 0 or name not in self: 
             return
         
         new_value = self._inventory[name] - amount
