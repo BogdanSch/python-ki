@@ -1,3 +1,3 @@
 class VocabularyTrainer:
     def __init__(self) -> None:
-        self._
+        self._dictionary = dict()
