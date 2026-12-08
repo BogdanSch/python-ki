@@ -27,7 +27,7 @@ class Inventory:
     def set_limit(self, value: int) -> None:
         self._limit = value
     
-    def find_by_min_quantity(self, minima) ->:
+    def find_by_min_quantity(self, minima: int) -> :
         pass
     
     def __contains__(self, name: str) -> bool:
