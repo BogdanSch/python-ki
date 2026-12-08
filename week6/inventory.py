@@ -53,17 +53,17 @@ class Inventory:
         self._inventory[name] += amount
         
     def remove_item(self, name: str, amount: int = 1) -> None:
-            """
-            >>> inv = Inventory()
-            >>> inv.add_item("apple", 5)
-            >>> inv.remove_item("apple", 2)
-            >>> inv.get_quantity("apple")
-            3
-        
-            >>> inv.remove_item("apple", 10)
-            >>> inv.get_quantity("apple")
-            0
-            """
+        """
+        >>> inv = Inventory()
+        >>> inv.add_item("apple", 5)
+        >>> inv.remove_item("apple", 2)
+        >>> inv.get_quantity("apple")
+        3
+    
+        >>> inv.remove_item("apple", 10)
+        >>> inv.get_quantity("apple")
+        0
+        """
         if amount <= 0 or name not in self: 
             return
         
