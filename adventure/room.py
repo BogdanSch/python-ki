@@ -18,6 +18,6 @@ class Room:
         return direction in self._connections:
     
     def get_connection(self, direction: str) -> 'Room':
-        return 
+        return self._connections 
     
         
