@@ -7,7 +7,7 @@ def load_room_graph():
             if line == "\n":
                 break
             
-            .split()
+            line.split("\t")
             print(line)
 
     
