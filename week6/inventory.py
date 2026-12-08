@@ -46,7 +46,7 @@ class Inventory:
         >>> inv.get_quantity("sword")
         1
         """
-        if self.reached_limit(self.count_total_items() + amount) or amount < 0:
+        if self.reached_limit(self.count_total_items() + amount) or amount <= 0:
             return
         
         self._inventory.setdefault(name, 0)
