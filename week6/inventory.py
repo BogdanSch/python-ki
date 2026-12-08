@@ -85,7 +85,7 @@ class Inventory:
         """
         return int(self._inventory.get(name, 0))
     
-    def list_items(self, sorted: bool = False) -> list[tuple[str, int]]:
+    def list_items(self, sorted: bool = False) -> list[str]:
         """
         >>> inv = Inventory()
         >>> inv.add_item("apple", 2)
