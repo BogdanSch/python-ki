@@ -115,7 +115,7 @@ class Inventory:
         >>> inv.add_item("apple", 5)
         >>> inv.add_item("banana", 2)
         >>> inv.add_item("mango", 1)
-        >>> inv.find_by_min_quantity(3)
+        >>> inv.find_by_min_quantity(2)
         ['apple']
     
         >>> inv.find_by_min_quantity(10)
