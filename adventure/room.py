@@ -15,7 +15,7 @@ class Room:
         self._connections[direction] = target
         
     def has_connection(self, direction: str) -> bool:
-        if direction not in self._connections:
+        return direction not in self._connections:
         
     
         
