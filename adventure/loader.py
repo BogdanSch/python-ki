@@ -12,7 +12,7 @@ def load_room_graph():
             room_id = int(room_data[0])
             rooms[room_id] = Room(room_id, room_data[1], room_data[2].strip())
         
-        
+        while True:
         source_room = rooms[1]
         destination_room = rooms[2]
         source_room.add_connection("WEST", destination_room)
