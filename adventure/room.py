@@ -8,4 +8,4 @@ class Room:
         self._is_visited = True
         
     def description(self) -> str:
-        
+        return 
