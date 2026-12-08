@@ -21,7 +21,8 @@ class VocabularyTrainer:
         
     def train(self, n_questions: int = 5) -> None:
         words = self.list_words()
-        if words 
+        if len(words) == 0:
+            return
         
         score = 0
         
