@@ -27,3 +27,4 @@ class BrowserHistory:
 
     def current(self) -> str | None:
         
+        
