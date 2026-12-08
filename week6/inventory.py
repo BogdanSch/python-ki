@@ -29,6 +29,7 @@ class Inventory:
         if name not in self._inventory:
             return
         new_value = self._inventory[name] - amount
+        if new_value > 
         self._inventory[name] = new_value if new_value >= 0 else 0
     
     def get_quantity(self, name: str) -> int:
