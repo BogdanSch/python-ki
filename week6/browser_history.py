@@ -21,6 +21,8 @@ class BrowserHistory:
     def forward(self) -> str | None:
         if self._current_index == len(self._history):
             return
+        
+        se
 
         
     
