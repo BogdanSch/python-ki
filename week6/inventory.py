@@ -25,14 +25,14 @@ class Inventory:
         
     def reached_limit(self, new_value: int) -> bool:
         """
-    >>> inv = Inventory()
-    >>> inv.reached_limit(10)
-    False
-
-    >>> inv = Inventory()
-    >>> inv.reached_limit(25)
-    True
-    """
+        >>> inv = Inventory()
+        >>> inv.reached_limit(10)
+        False
+    
+        >>> inv = Inventory()
+        >>> inv.reached_limit(25)
+        True
+        """
         return new_value > self._limit
         
     def add_item(self, name: str, amount: int = 1) -> None:
