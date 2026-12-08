@@ -17,7 +17,7 @@ class VocabularyTrainer:
         return self._dictionary[word]
         
     def list_words(self) -> list[str]:
-        return [key for key in self._dictionary.keys() ]
+        return [key for key in self._dictionary.keys()]
         
         
     def train(n_questions: int = 5):
