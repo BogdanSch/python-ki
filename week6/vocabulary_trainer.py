@@ -29,6 +29,6 @@ class VocabularyTrainer:
             print(choice)
             user_translation = input("Translation: ")
             
-                
+            if user_translation ==     
         
         
