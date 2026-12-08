@@ -36,6 +36,17 @@ class Inventory:
         return new_value > self._limit
         
     def add_item(self, name: str, amount: int = 1) -> None:
+        """
+    >>> inv = Inventory()
+    >>> inv.add_item("apple", 5)
+    >>> inv.get_quantity("apple")
+    5
+
+    >>> inv = Inventory()
+    >>> inv.add_item("sword")
+    >>> inv.get_quantity("sword")
+    1
+    """
         if self.reached_limit(self.count_total_items() + amount) or amount < 0:
             return
         
