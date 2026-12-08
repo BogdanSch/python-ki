@@ -26,6 +26,7 @@ class Inventory:
     def reached_limit(self, new_value: int) -> bool:
         """
         >>> inv = Inventory()
+        >>> inv.set_limit(20)
         >>> inv.reached_limit(10)
         False
         >>> inv = Inventory()
