@@ -34,7 +34,7 @@ class VocabularyTrainer:
                 score += 1
                 print(f"Correct! It is indeed {user_translation}")
             else:
-                print(f"Incorrect! It is {","user_translation}")
+                print(f"Incorrect! It is {",".join(user_translation}")
                 
         
         
