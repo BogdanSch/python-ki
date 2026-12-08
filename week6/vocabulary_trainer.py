@@ -19,6 +19,6 @@ class VocabularyTrainer:
     def list_words():
         
         
-    def train(n_questions = 5):
+    def train(n_questions: int = 5):
         
         
