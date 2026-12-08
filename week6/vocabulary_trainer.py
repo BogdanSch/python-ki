@@ -28,6 +28,7 @@ class VocabularyTrainer:
             
             print(choice)
             user_translation = input("Translation: ").lower()
+            translation = 
             
             if user_translation == self.get_translation(choice):
                 score += 1
