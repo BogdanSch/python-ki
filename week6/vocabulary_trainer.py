@@ -8,7 +8,7 @@ class VocabularyTrainer:
         self._dictionary.setdefault(word, set()).add(translation)
         
     def remove_word(self, word: str) -> None:
-        self._dictionary.pop(word)
+        self._dictionary.pop(word, None)
         
     def get_translation(self, word: str) -> list[str]:
         if word not in self._dictionary:
