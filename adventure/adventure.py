@@ -15,6 +15,7 @@ class Adventure():
         # TODO
         pass
 
+class 
 
 if __name__ == "__main__":
     from sys import argv
