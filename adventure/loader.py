@@ -1,1 +1,2 @@
-def load_room_graph()
+def load_room_graph():
+    
