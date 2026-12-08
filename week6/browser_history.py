@@ -17,3 +17,4 @@ class BrowserHistory:
 
         self._current_index -= 1
     
+    def 
