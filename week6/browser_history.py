@@ -5,15 +5,15 @@ class BrowserHistory:
         
     def visit(self, url: str) -> None:
         """
-    >>> h = BrowserHistory()
-    >>> h.visit("google.com")
-    >>> h.current()
-    'google.com'
-
-    >>> h.visit("github.com")
-    >>> h.current()
-    'github.com'
-    """
+        >>> h = BrowserHistory()
+        >>> h.visit("google.com")
+        >>> h.current()
+        'google.com'
+    
+        >>> h.visit("github.com")
+        >>> h.current()
+        'github.com'
+        """
         if (self._current_index != -1 and 
             self._current_index != len(self._history) - 1):
             self._history = self._history[:self._current_index + 1]
