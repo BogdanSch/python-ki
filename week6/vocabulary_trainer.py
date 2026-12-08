@@ -19,7 +19,7 @@ class VocabularyTrainer:
     def list_words(self) -> list[str]:
         return [key for key in self._dictionary.keys()]
         
-    def train(self, n_questions: int = 5):
+    def train(self, n_questions: int = 5) -> None:
         words = self.list_words()
         score = 0
         
