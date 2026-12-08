@@ -33,6 +33,7 @@ class VocabularyTrainer:
                 score += 1
                 print(f"Correct! It is indeed {user_translation}")
             else:
+                print(f"Correct! It is indeed {user_translation}")
                 
         
         
