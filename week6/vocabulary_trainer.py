@@ -20,7 +20,10 @@ class VocabularyTrainer:
         return [key for key in self._dictionary.keys()]
         
     def train(self, n_questions: int = 5):
-        self.list_words()
+        words = self.list_words()
+        
+        for i in range(n_questions):
+            
         
         
         
