@@ -79,7 +79,6 @@ class BrowserHistory:
         >>> h.visit("github.com")
         >>> h.find("goo")
         ['google.com']
-        
         >>> h.find("COM")
         ['google.com', 'github.com']
         """
