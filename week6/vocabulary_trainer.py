@@ -30,7 +30,7 @@ class VocabularyTrainer:
             user_translation = input("Translation: ").lower()
             translation = self.get_translation(choice)
             
-            if user_translation == translation:
+            if user_translation in translation:
                 score += 1
                 print(f"Correct! It is indeed {user_translation}")
             else:
