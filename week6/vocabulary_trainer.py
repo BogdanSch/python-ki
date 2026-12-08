@@ -30,6 +30,6 @@ class VocabularyTrainer:
             user_translation = input("Translation: ").lower()
             
             if user_translation == self.get_translation(choice):
-                
+                                
         
         
