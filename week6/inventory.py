@@ -32,7 +32,7 @@ class Inventory:
         if new_value > 0:
             self._inventory[name] = new_value
         else:
-            
+            .pop("model")
         self._inventory[name] = new_value if new_value >= 0 else 0
     
     def get_quantity(self, name: str) -> int:
