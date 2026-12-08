@@ -8,4 +8,4 @@ class VocabularyTrainer:
         self._dictionary.setdefault(word, []).append(translation)
         
     def remove_word(word: str):
-        
+        self._dictionary.pop(word)
