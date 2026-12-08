@@ -5,6 +5,6 @@ class BrowserHistory:
         
     def visit(self, url: str) -> None:
         self._history.append(url)
-        if _current_index != len()
+        if self._current_index != len()
     
     
