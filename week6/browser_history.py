@@ -2,5 +2,8 @@ class BrowserHistory:
     def __init__(self) -> None:
         self._history = []
         self._current_index = -1
+        
+    def visit(self, url: str) -> None:
+        
     
     
