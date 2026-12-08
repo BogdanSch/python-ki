@@ -89,7 +89,7 @@ class Inventory:
         >>> inv.add_item("apple", 2)
         >>> inv.add_item("banana", 3)
         >>> inv.list_items(sorted=True)
-        [('apple', 2), ('banana', 3)]
+        ['apple', 2), ('banana', 3)]
         """
         result = [key for key in self._inventory.keys()]
         if sorted:
