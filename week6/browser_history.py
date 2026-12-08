@@ -11,5 +11,5 @@ class BrowserHistory:
         self._current_index = len(_history) - 1
         
     def back(self) -> None:
-        self._current_index = 
+        self._current_index = self._current_index - 1 if 
     
