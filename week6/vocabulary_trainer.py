@@ -16,5 +16,5 @@ class VocabularyTrainer:
             
         return self._dictionary[word]
         
-    def 
+    def list_words()
         
