@@ -5,7 +5,6 @@ class Inventory:
         self._limit = Inventory.DEFAULT_LIMIT
         
     def count_total_items(self) -> int:
-        def count_total_items(self) -> int:
         """
         >>> inv = Inventory()
         >>> inv.count_total_items()
