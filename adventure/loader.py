@@ -13,6 +13,9 @@ def load_room_graph():
             rooms[room_id] = Room(room_id, room_data[1], room_data[2].strip())
         
         while True:
+            line = f.readline()
+            if line == "\n":
+                break
         source_room = rooms[1]
         destination_room = rooms[2]
         source_room.add_connection("WEST", destination_room)
