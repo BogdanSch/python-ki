@@ -27,7 +27,7 @@ class VocabularyTrainer:
             choice = random.choice(words)
             
             print(choice)
-            user_translation = input("")
+            user_translation = input("Translation: ")
         
         
         
