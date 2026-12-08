@@ -22,7 +22,8 @@ class BrowserHistory:
         if self._current_index == len(self._history):
             return
         
-        se
+        self._current_index += 1
+        return self._history[self._current_index]
 
         
     
