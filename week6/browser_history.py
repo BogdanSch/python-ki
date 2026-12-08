@@ -18,6 +18,7 @@ class BrowserHistory:
         self._current_index -= 1
         return self._history[self._current_index]
         
-    def forward()
+    def forward(self) -> str | None:
+        
     
     def 
