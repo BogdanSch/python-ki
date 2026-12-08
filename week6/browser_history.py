@@ -11,7 +11,7 @@ class BrowserHistory:
         self._history.append(url)
         self._current_index = len(_history) - 1
         
-    def back(self) -> None:
+    def back(self) -> str | None:
         if self._current_index == 0:
             return
 
