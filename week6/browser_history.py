@@ -29,6 +29,7 @@ class BrowserHistory:
         'google.com'
         >>> h.back()
         'google.com'
+        >>>
         Traceback (most recent call last):
         ...
         IndexError: Index out of range
