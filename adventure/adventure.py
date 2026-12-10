@@ -26,6 +26,9 @@ class Adventure():
         self._history.push(self._current_room)
         self._current_room = self._current_room.get_connection(direction)
         return True
+    
+    def back(self) -> None:
+        
 
 if __name__ == "__main__":
     from sys import argv
