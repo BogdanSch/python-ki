@@ -36,7 +36,7 @@ if __name__ == "__main__":
 
     # Create game
     adventure = Adventure(filename)
-
+    synonyms = 
     # Welcome user
     print("Welcome to Adventure.\n")
     # Print very first room description
