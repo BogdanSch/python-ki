@@ -47,7 +47,7 @@ if __name__ == "__main__":
         # Prompt, converting all input to upper case
         command = input("> ").upper()
         
-        is_success = adventure.move(command)
+        is_successful = adventure.move(command)
         
         print(adventure.room_description())
 
