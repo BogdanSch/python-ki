@@ -28,7 +28,7 @@ def load_room_graph() -> Room:
                     destination = current_data
                 if current_data.isdigit():
                     source_room.add_connection(current_data, destination_room)
-                    destination = current_data
+                    destination = None
                 elif destination_room != None:
                     source_room.add_connection(current_data, destination_room)
                     destination_room = None
