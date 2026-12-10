@@ -48,9 +48,6 @@ if __name__ == "__main__":
         # Prompt, converting all input to upper case
         command = input("> ").upper()
         # Allows player to exit the game loop
-        if command == "QUIT" or com:
-            break
-        
         command_synonym = synonyms.get(command, None)
         if command_synonym is not None:
             command = command_synonym
