@@ -19,7 +19,7 @@ def load_room_graph() -> 'Room':
             
             connections_data = line.split("\t")
             print(connections_data[0])
-            source_room = rooms[int(connections_data[0].strip())]
+            source_room = rooms[int(connections_data[0])]
             
             for i in range(1, len(connections_data)):
                 current_data = connections_data[i].strip()
