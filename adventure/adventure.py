@@ -64,6 +64,7 @@ if __name__ == "__main__":
         if command_synonym is not None:
             command = command_synonym
         
+        match 
         if command == "QUIT":
             break
         elif command == "BACK":
