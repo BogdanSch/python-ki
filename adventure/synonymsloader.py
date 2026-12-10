@@ -1,1 +1,1 @@
-def load_synonyms()
+def load_synonyms(path: str = "")
