@@ -53,7 +53,7 @@ if __name__ == "__main__":
         
         command_synonym = synonyms.get(command, None)
         if command_synonym is not None:
-            command = co
+            command = command_synonym
         
         is_successful = adventure.move(command)
         if is_successful:
