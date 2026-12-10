@@ -5,4 +5,4 @@ class History:
         self._history: list[Room] = []
         
     def push(self, room: Room) -> None:
-        self._history.inse
+        self._history.insert(0, room)
