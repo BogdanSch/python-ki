@@ -2,7 +2,7 @@ from room import Room
 
 def load_room_graph(filename: str = "data/TinyAdv.dat") -> Room:
     rooms: dict[int, Room] = dict()
-    with open() as f:
+    with open(filename) as f:
         while True:
             line = f.readline()
             if line == "\n":
