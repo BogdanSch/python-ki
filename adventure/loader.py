@@ -21,7 +21,7 @@ def load_room_graph() -> 'Room':
             source_room = rooms[connections_data[0]]
             
             for i in range(1, len(connections_data)):
-                
+                data = .strip()
                 if connections_data[i].isalpha():
                     destination_room = rooms[connections_data[i]]
                 elif connections_data[i].isdigit():
