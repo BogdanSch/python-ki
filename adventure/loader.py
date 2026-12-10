@@ -24,9 +24,9 @@ def load_room_graph() -> 'Room':
             for i in range(1, len(connections_data)):
                 current_data = connections_data[i].strip()
                 if current_data.isalpha():
-                    destination_room = rooms[int(current_data)]
-                elif current_data.isdigit():
                     source_room.add_connection(current_data, destination_room)
+                elif current_data.isdigit():
+                    destination_room = rooms[int(current_data)]
     
     # assert rooms[1].has_connection("WEST")
     # assert rooms[2].get_connection("EAST")._short_description == "Outside building"
