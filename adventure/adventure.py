@@ -52,7 +52,7 @@ if __name__ == "__main__":
         if command_synonym is not None:
             command = command_synonym
         
-        if command == "QUIT" or com:
+        if command == "QUIT":
             break
         is_successful = adventure.move(command)
         if is_successful:
