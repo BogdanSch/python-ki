@@ -71,9 +71,7 @@ if __name__ == "__main__":
                 adventure.back()
             case _:
                 print("It's neither 10 nor 20")
-        elif command == :
-            print(adventure.room_description())
-            
+
         is_successful = adventure.move(command)
         if is_successful:
             print(adventure.room_description())
