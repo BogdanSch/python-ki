@@ -6,8 +6,8 @@ class Adventure():
     def __init__(self, filename):
         self._current_room = loader.load_room_graph(filename)
                 
-    assert rooms[1].has_connection("WEST")
-    assert rooms[2].get_connection("EAST")._short_description == "Outside building"
+        assert rooms[1].has_connection("WEST")
+        assert rooms[2].get_connection("EAST")._short_description == "Outside building"
 
     # Pass along the description of the current room, be it short or long
     def room_description(self):
