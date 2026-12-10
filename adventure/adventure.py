@@ -51,7 +51,6 @@ if __name__ == "__main__":
         if command == "QUIT" or com:
             break
         
-        command_synonym = synonyms.get(command, None)
         if command_synonym is not None:
             command = command_synonym
         
