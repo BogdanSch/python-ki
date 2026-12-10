@@ -25,7 +25,6 @@ class Adventure():
     def back(self) -> None:
         previous_room = self._history.pop()
         self._current_room = previous_room
-        return True
         
 
 if __name__ == "__main__":
