@@ -46,11 +46,11 @@ if __name__ == "__main__":
     while True:
         # Prompt, converting all input to upper case
         command = input("> ").upper()
+        # Allows player to exit the game loop
+        if command == "QUIT":
+            break
+        
         
         is_successful = adventure.move(command)
         
         print(adventure.room_description())
-
-        # Allows player to exit the game loop
-        if command == "QUIT":
-            break
