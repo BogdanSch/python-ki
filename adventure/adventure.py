@@ -68,7 +68,7 @@ if __name__ == "__main__":
             case "QUIT":
                 break
             case "BACK":
-            adventure.back()
+                adventure.back()
             case _:
                 print("It's neither 10 nor 20")
         elif command == :
