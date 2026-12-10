@@ -70,10 +70,8 @@ if __name__ == "__main__":
             case "BACK":
                 adventure.back()
             case _:
-                print("It's neither 10 nor 20")
-
-        is_successful = adventure.move(command)
-        if is_successful:
-            print(adventure.room_description())
-        else:
-            print("Invalid command.")
+                is_successful = adventure.move(command)
+                if is_successful:
+                    print(adventure.room_description())
+                else:
+                    print("Invalid command.")
