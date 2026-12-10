@@ -1,3 +1,3 @@
 class History:
     def __init__(self):
-        self._
+        self._history = []
