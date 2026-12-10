@@ -15,7 +15,7 @@ class Adventure():
         if not self._current_room.has_connection(direction):
             return False
             
-        has_connection
+        self._current_room - 
         pass
 
 if __name__ == "__main__":
