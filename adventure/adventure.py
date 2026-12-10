@@ -23,7 +23,8 @@ if __name__ == "__main__":
         print("Usage: python3 adventure.py [name]")
         exit(1)
         
-        
+    assert rooms[1].has_connection("WEST")
+    assert rooms[2].get_connection("EAST")._short_description == "Outside building"
 
     # Load the requested game or else Tiny
     print("Loading...")
