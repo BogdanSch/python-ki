@@ -6,3 +6,6 @@ class History:
         
     def push(self, room: Room) -> None:
         self._history.insert(0, room)
+        
+    def pop(self) -> Room:
+        return 
