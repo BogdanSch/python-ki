@@ -46,8 +46,6 @@ if __name__ == "__main__":
         
         adventure.move(command)
         print(adventure.room_description())
-        # Perform the move or other command
-        # TODO
 
         # Allows player to exit the game loop
         if command == "QUIT":
