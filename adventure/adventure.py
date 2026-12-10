@@ -52,4 +52,5 @@ if __name__ == "__main__":
         
         
         is_successful = adventure.move(command)
-        print(adventure.room_description())
+        if is_successful:
+            print(adventure.room_description())
