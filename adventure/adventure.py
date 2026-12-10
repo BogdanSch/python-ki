@@ -18,6 +18,7 @@ class Adventure():
         if direction == 'BACK':
             previous_room = self._history.pop()
             
+            
         if not self._current_room.has_connection(direction):
             return False
         
