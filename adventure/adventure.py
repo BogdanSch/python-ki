@@ -64,7 +64,13 @@ if __name__ == "__main__":
         if command_synonym is not None:
             command = command_synonym
         
-        match 
+        match x:
+        case 10:
+            print("It's 10")
+        case 20:
+            print("It's 20")
+        case _:
+            print("It's neither 10 nor 20")
         if command == "QUIT":
             break
         elif command == "BACK":
