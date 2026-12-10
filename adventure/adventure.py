@@ -12,8 +12,7 @@ class Adventure():
 
     # Move to a different room by changing "current" room, if possible
     def move(self, direction: str) -> bool:
-        
-        # TODO
+        self._current_room.has
         pass
 
 if __name__ == "__main__":
