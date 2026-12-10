@@ -19,7 +19,6 @@ class Adventure():
         if not self._current_room.has_connection(direction):
             return False
         
-        self._current_room.is_visited = True
         self._history.push(self._current_room)
         self._current_room = self._current_room.get_connection(direction)
         return True
