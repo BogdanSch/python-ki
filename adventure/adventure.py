@@ -1,4 +1,5 @@
 import loader
+from import load_synonyms
 
 class Adventure():
 
