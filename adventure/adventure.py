@@ -50,7 +50,6 @@ if __name__ == "__main__":
         if command == "QUIT":
             break
         
-        
         is_successful = adventure.move(command)
         if is_successful:
             print(adventure.room_description())
