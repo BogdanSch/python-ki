@@ -71,8 +71,6 @@ if __name__ == "__main__":
                 print("It's 20")
             case _:
                 print("It's neither 10 nor 20")
-        if command == :
-            break
         elif command == "BACK":
             adventure.back()
             print(adventure.room_description())
