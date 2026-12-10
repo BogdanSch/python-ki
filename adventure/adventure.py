@@ -66,7 +66,7 @@ if __name__ == "__main__":
         
         match command:
         case 10:
-            print("It's 10")
+            break
         case 20:
             print("It's 20")
         case _:
