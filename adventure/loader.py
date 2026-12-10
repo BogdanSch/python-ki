@@ -26,7 +26,7 @@ def load_room_graph() -> Room:
                 
                 if current_data.isalpha():
                     destination = current_data
-                if current_data.isdigit():
+                elif current_data.isdigit():
                     source_room.add_connection(current_data, destination_room)
                     destination = None
     
