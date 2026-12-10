@@ -65,13 +65,13 @@ if __name__ == "__main__":
             command = command_synonym
         
         match command:
-        case 10:
+        case "QUIT":
             break
         case 20:
             print("It's 20")
         case _:
             print("It's neither 10 nor 20")
-        if command == "QUIT":
+        if command == :
             break
         elif command == "BACK":
             adventure.back()
