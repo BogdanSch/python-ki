@@ -67,11 +67,11 @@ if __name__ == "__main__":
         match command:
             case "QUIT":
                 break
-            case 20:
+            case "BACK":
                 print("It's 20")
             case _:
                 print("It's neither 10 nor 20")
-        elif command == "BACK":
+        elif command == :
             adventure.back()
             print(adventure.room_description())
             
