@@ -45,6 +45,7 @@ if __name__ == "__main__":
     # Prompt the user for commands until they type QUIT
     while True:
         # Prompt, converting all input to upper case
+        whi
         command = input("> ").upper()
         
         is_successful = adventure.move(command)
