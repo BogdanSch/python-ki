@@ -8,4 +8,4 @@ class History:
         self._history.append(room)
         
     def pop(self) -> Room:
-        return 
+        return self._history.pop()
