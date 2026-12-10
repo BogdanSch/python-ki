@@ -16,7 +16,7 @@ class Adventure():
     # Move to a different room by changing "current" room, if possible
     def move(self, direction: str) -> bool:
         if direction == 'BACK':
-            previous_room = self._history.pop(self._current_room)
+            previous_room = self._history.pop()
             
         if not self._current_room.has_connection(direction):
             return False
