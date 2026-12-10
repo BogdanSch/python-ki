@@ -69,6 +69,8 @@ if __name__ == "__main__":
                 break
             case "BACK":
                 adventure.back()
+            case _:
+                print("It's neither 10 nor 20")
 
         is_successful = adventure.move(command)
         if is_successful:
