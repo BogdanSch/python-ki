@@ -22,6 +22,8 @@ if __name__ == "__main__":
     if len(argv) not in [1,2]:
         print("Usage: python3 adventure.py [name]")
         exit(1)
+        
+        
 
     # Load the requested game or else Tiny
     print("Loading...")
