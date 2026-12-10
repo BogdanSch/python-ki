@@ -64,7 +64,7 @@ if __name__ == "__main__":
         if command_synonym is not None:
             command = command_synonym
         
-        match x:
+        match command:
         case 10:
             print("It's 10")
         case 20:
