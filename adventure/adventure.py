@@ -48,6 +48,7 @@ if __name__ == "__main__":
         command = input("> ").upper()
         
         adventure.move(command)
+        
         print(adventure.room_description())
 
         # Allows player to exit the game loop
