@@ -16,7 +16,7 @@ class Adventure():
             return False
             
         self._current_room = self._current_room.get_connection(direction)
-        pass
+        return True
 
 if __name__ == "__main__":
     from sys import argv
