@@ -1,8 +1,8 @@
 from room import Room
 
-def load_room_graph(filename: str) -> Room:
+def load_room_graph(filename: str = "data/TinyAdv.dat") -> Room:
     rooms: dict[int, Room] = dict()
-    with open("data/TinyAdv.dat") as f:
+    with open() as f:
         while True:
             line = f.readline()
             if line == "\n":
