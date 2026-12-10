@@ -23,7 +23,7 @@ def load_room_graph() -> 'Room':
             for i in range(1, len(connections_data)):
                 current_data = connections_data[i].strip()
                 if current_data.isalpha():
-                    destination_room = rooms[connections_data[i]]
+                    destination_room = rooms[int(current_data)]
                 elif current_data.isdigit():
                     source_room.add_connection(connections_data[i], destination_room)
     
