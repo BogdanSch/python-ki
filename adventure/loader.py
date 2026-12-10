@@ -29,9 +29,6 @@ def load_room_graph() -> Room:
                 if current_data.isdigit():
                     source_room.add_connection(current_data, destination_room)
                     destination = None
-                elif destination_room != None:
-                    source_room.add_connection(current_data, destination_room)
-                    destination_room = None
     
     assert rooms[1].has_connection("WEST")
     assert rooms[2].get_connection("EAST")._short_description == "Outside building"
