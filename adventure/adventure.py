@@ -17,9 +17,9 @@ class Adventure():
     def move(self, direction: str) -> bool:
         if not self._current_room.has_connection(direction):
             return False
-            
+        
+        
         self._current_room = self._current_room.get_connection(direction)
-        _history
         return True
 
 if __name__ == "__main__":
