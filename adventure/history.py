@@ -4,5 +4,4 @@ class History:
     def __init__(self):
         self._history: list[Room] = []
         
-    def push(self
-    , )
+    def push(self, target: Room)
