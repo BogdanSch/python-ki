@@ -23,10 +23,9 @@ class Adventure():
         return True
     
     def back(self) -> None:
-        if direction == 'BACK':
-            previous_room = self._history.pop()
-            self._current_room = previous_room
-            return True
+        previous_room = self._history.pop()
+        self._current_room = previous_room
+        return True
         
 
 if __name__ == "__main__":
