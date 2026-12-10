@@ -29,6 +29,7 @@ def load_room_graph() -> 'Room':
                 elif current_data.isdigit():
                     destination_room = rooms[int(current_data)]
     
+    print(rooms)
     assert rooms[1].has_connection("WEST")
     assert rooms[2].get_connection("EAST")._short_description == "Outside building"
         
