@@ -1,5 +1,6 @@
 import loader
 from synonymsloader import load_synonyms
+from History
 
 class Adventure():
 
