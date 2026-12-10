@@ -14,7 +14,7 @@ class Adventure():
         return self._current_room.description()
         
     def short_room_description(self) -> str:
-        return self._current_room.description()
+        return self._current_room.short_description()
 
     # Move to a different room by changing "current" room, if possible
     def move(self, direction: str) -> bool:
