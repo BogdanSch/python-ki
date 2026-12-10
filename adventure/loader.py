@@ -24,6 +24,7 @@ def load_room_graph() -> Room:
             for i in range(1, len(connections_data)):
                 current_data = connections_data[i].strip()
                 
+                if 
                 if current_data.isdigit():
                     destination_room = rooms[int(current_data)]
                 elif destination_room != None:
