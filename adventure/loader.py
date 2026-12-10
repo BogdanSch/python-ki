@@ -31,7 +31,7 @@ def load_room_graph() -> Room:
                     destination = None
     
     assert rooms[1].has_connection("WEST")
-    assert rooms[2].get_connection("EAST")._short_description == "Outside building"
+    assert rooms[2].get_connection("EAST").short_description == "Outside building"
         
     return rooms[1]
 
