@@ -51,7 +51,7 @@ if __name__ == "__main__":
         if command == "QUIT":
             break
         
-        synonyms.get(, None)
+        synonyms.get(command, None)
         is_successful = adventure.move(command)
         if is_successful:
             print(adventure.room_description())
