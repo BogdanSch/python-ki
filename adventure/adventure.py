@@ -3,7 +3,7 @@ from synonymsloader import load_synonyms
 from history import History
 
 class Adventure():
-    FORCED_CONNECTION_COMMAND: str = ""
+    FORCED_CONNECTION_COMMAND: str = "FORCED"
     # Create rooms and items for the game that was specified at the command line
     def __init__(self, filename) -> None:
         self._current_room = loader.load_room_graph(filename)
