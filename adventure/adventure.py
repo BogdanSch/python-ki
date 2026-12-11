@@ -14,7 +14,8 @@ class Adventure():
     def room_description(self) -> str:
         result = []
         if self._forced_room_description is not None:
-            result += self._forced_room_description
+            result.append(self._forced_room_description)
+            result.append("\n")
         result.append(self._current_room.description())
         _forced_room_description = None
         return "".join(result)
