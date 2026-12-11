@@ -68,7 +68,7 @@ class Adventure():
         target_item = self._picked_up_items.pop(target_index)
         self._picked_up_items.append(target_item)
         
-        return item is not None
+        return True
 
 if __name__ == "__main__":
     from sys import argv
