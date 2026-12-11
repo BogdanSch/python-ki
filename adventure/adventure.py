@@ -66,8 +66,7 @@ class Adventure():
             return False
             
         target_item = self._picked_up_items.pop(target_index)
-        if target_item:
-            self._picked_up_items.append(target_item)
+        self._picked_up_items.append(target_item)
         
         return item is not None
 
