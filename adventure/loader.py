@@ -30,6 +30,7 @@ def load_room_graph(filename: str = "data/TinyAdv.dat") -> Room:
                 elif current_data.isdigit():
                     source_room.add_connection(destination, rooms[int(current_data)])
                     destination = None
+        
         while True:
             line = f.readline()
             if line == "\n":
