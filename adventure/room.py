@@ -28,5 +28,6 @@ class Room:
         self._items.append(item)
         
     def remove_item(self, item_name: str) -> None:
-        for i in range(len(self._items))
+        for i in range(len(self._items)):
+            
         return self._items.pop()
