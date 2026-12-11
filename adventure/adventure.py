@@ -48,7 +48,7 @@ class Adventure():
             return
         self._current_room = previous_room
         
-    def pick
+    def take(self) -> None:
 
 if __name__ == "__main__":
     from sys import argv
