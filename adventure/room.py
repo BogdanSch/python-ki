@@ -13,6 +13,7 @@ class Room:
         self._is_visited = True
         
     def description(self) -> str:
+        
         return self.short_description if self._is_visited and not self.has_connection("FORCED") else self.long_description
         
     def add_connection(self, direction: str, other: 'Room') -> None:
