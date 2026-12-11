@@ -17,8 +17,9 @@ class Room:
         
         for item in self._items:
             result.append(str(item))
-        if 
-        result.append(self.short_description if self._is_visited and not self.has_connection("FORCED") else self.long_description)   
+        if self._is_visited and not self.has_connection("FORCED"):
+            result.append()
+        result.append(self.short_description if  else self.long_description)   
         
         return "\n".join(result)
         
