@@ -19,7 +19,7 @@ class Room:
             result.append(self.short_description)
         else:
             result.append(self.long_description) 
-                for item in self._items:
+        for item in self._items:
             result.append(str(item))
         
         return "\n".join(result)
