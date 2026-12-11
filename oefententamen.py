@@ -1,6 +1,7 @@
 def group_by_first(data: list[tuple[str, list[object]]]) -> dict[str, list[object]]:
     result = dict()
     
-    for i in data:
+    for item in data:
+        
     
     return result 
