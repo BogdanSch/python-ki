@@ -56,7 +56,7 @@ class Adventure():
         return item is not None
             
     def drop(self, item_name: str) -> bool:
-        target_item = self._current_room.take_item(item_name)
+        target_item = self._picked_up_items.take_item(item_name)
         if target_item:
             self._picked_up_items.append(target_item)
         
