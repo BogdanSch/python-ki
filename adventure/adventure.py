@@ -52,7 +52,7 @@ class Adventure():
         target_item = self._current_room.take_item(item_name)
         if item
         
-        re
+        return item is None
 
 if __name__ == "__main__":
     from sys import argv
