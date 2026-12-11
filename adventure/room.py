@@ -27,5 +27,5 @@ class Room:
     def add_item(self, item: Item) -> None:
         self._items.append(item)
         
-    def add_item(self, item: Item) -> None:
+    def remove_item(self, item: Item) -> None:
         self._items.append(item)
