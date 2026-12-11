@@ -23,10 +23,9 @@ class Adventure():
             # Print forced room description
             target_room.set_visited()
         else:
-        
-        self._current_room.set_visited()
-        self._history.push(self._current_room)
-        self._current_room = self._current_room.get_connection(direction)
+            self._current_room.set_visited()
+            self._history.push(self._current_room)
+            self._current_room = self._current_room.get_connection(direction)
         
         return True
     
