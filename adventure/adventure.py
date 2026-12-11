@@ -61,8 +61,9 @@ class Adventure():
             if self._picked_up_items[i].name == item_name:
                 target_index = i
                 break
-            
-        target_item = self._picked_up_items
+        
+        if tar
+        target_item = self._picked_up_items.pop(target_index)
         if target_item:
             self._picked_up_items.append(target_item)
         
