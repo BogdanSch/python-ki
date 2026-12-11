@@ -19,7 +19,6 @@ class Room:
             result.append(str(item))
         result.append(self.short_description if self._is_visited and not self.has_connection("FORCED") else self.long_description)        
         return "\n".join(result)
-        return 
         
     def add_connection(self, direction: str, other: 'Room') -> None:
         self._connections[direction] = other
