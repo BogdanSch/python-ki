@@ -33,4 +33,5 @@ class Room:
             if self._items[i].name == item_name:
                 target_index = i
                 break
+        
         return self._items.pop()
