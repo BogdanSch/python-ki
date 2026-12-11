@@ -9,5 +9,4 @@ def group_by_first(data: list[tuple[str, list[object]]]) -> dict[str, list[objec
         for value in item[1]:
             collection.append(value)
             
-    
     return result 
