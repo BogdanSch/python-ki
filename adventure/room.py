@@ -28,7 +28,7 @@ class Room:
         self._items.append(item)
         
     def remove_item(self, item_name: str) -> None:
-        
+        index = -1
         for i in range(len(self._items)):
             if self._items[i].name == item_name:
                 break
