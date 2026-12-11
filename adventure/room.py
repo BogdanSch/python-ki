@@ -15,9 +15,6 @@ class Room:
     def description(self) -> str:
         result = []
         
-        for item in self._items:
-            result.append(str(item))
-            
         if self._is_visited and not self.has_connection("FORCED"):
             result.append(self.short_description)
         else:
