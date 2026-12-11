@@ -58,7 +58,9 @@ class Adventure():
     def drop(self, item_name: str) -> bool:
         target_index = -1
         for i in range(len(self._picked_up_items)):
-            if self._picked_up_items
+            if self._picked_up_items[i].name == item_name:
+                tar
+                break
             
         target_item = self._picked_up_items
         if target_item:
