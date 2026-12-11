@@ -28,7 +28,7 @@ class Adventure():
         else:
             self._history.push(self._current_room)
         
-        self._current_room = target_room
+            self._current_room = target_room
         return True
     
     def back(self) -> None:
