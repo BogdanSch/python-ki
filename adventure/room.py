@@ -27,7 +27,7 @@ class Room:
     def add_item(self, item: Item) -> None:
         self._items.append(item)
         
-    def take_item(self, item_name: str) -> None:
+    def take_item(self, item_name: str) -> Item | None:
         target_index = -1
         for i in range(len(self._items)):
             if self._items[i].name == item_name:
