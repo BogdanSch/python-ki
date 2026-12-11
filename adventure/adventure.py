@@ -121,6 +121,7 @@ if __name__ == "__main__":
         
         if tool_result:
             
+            
         is_successful = adventure.move(command)
         if is_successful:
             print(adventure.room_description())
