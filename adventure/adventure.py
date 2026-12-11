@@ -24,7 +24,7 @@ class Adventure():
         if target_room.has_connection():
             target_room.set_visited()
             self._forced_room_description = target_room.description()
-            target_room = target_room.get_connection("")
+            target_room = target_room.get_connection(self.FORCED_CONNECTION_COMMAND)
         # else:
         self._history.push(self._current_room)
         self._current_room = target_room
