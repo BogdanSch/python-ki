@@ -36,8 +36,9 @@ def load_room_graph(filename: str = "data/TinyAdv.dat") -> Room:
             if line == "\n":
                 break
             
-            print
+            
             tool_data = line.split("\t")
+            print(tool_data)
             if len(tool_data) != 3:
                 continue
             
