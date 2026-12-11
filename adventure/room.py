@@ -1,11 +1,10 @@
 class Room:
     def __init__(self, room_id: int, short_description: str, long_description: str) -> None:
-        self.id = room_id
-        self.short_description = short_description
+        self.id = room_idisttion
         self.long_description = long_description
         self._is_visited = False
         self._connections: dict[str, 'Room'] = dict()
-        self._items = []
+        self._items: l = []
         
     def set_visited(self) -> None:
         self._is_visited = True
