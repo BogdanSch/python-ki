@@ -6,6 +6,7 @@ def group_by_first(data: list[tuple[str, list[object]]]) -> dict[str, list[objec
     
     for item in data:
         collection = result.setdefault(item[0], [])
-        
+        for value in item[1]:
+            collection.append()
     
     return result 
