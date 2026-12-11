@@ -1,4 +1,5 @@
 from room import Room
+from item import Item
 
 def load_room_graph(filename: str = "data/TinyAdv.dat") -> Room:
     rooms: dict[int, Room] = dict()
