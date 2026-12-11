@@ -48,7 +48,7 @@ class Adventure():
             return
         self._current_room = previous_room
         
-    def take(self, item_name: str) -> None:
+    def take(self, item_name: str) -> bool:
         self._current_room.take_item()
         
 
