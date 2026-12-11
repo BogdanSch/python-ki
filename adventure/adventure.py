@@ -66,7 +66,7 @@ class Adventure():
             return False
             
         target_item = self._picked_up_items.pop(target_index)
-        self._picked_up_items.append(target_item)
+        self._current_room.append(target_item)
         
         return True
 
