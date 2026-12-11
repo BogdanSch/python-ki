@@ -1,2 +1,2 @@
-def group_by_first(: list[tuple[str, list[object]]]) -> dict[str, list[int]]:
+def group_by_first(: list[tuple[str, list[object]]]) -> dict[str, list[object]]:
     
