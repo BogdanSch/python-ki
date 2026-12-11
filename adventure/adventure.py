@@ -112,7 +112,7 @@ if __name__ == "__main__":
                 print(adventure.room_description())
         
         if "TAKE" in command:
-            adventure.
+            adventure.ta
         elif "DROP" in command:
         is_successful = adventure.move(command)
         if is_successful:
