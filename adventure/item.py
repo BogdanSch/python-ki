@@ -1,3 +1,4 @@
 class Item:
-    def __init__(self, name: str, ) -> None:
+    def __init__(self, name: str, description: str) -> None:
+        self.name =
         
