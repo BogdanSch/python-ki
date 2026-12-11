@@ -28,4 +28,4 @@ class Room:
         self._items.append(item)
         
     def remove_item(self, item_name: str) -> None:
-        
+        self._items.
