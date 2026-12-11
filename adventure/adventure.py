@@ -49,7 +49,7 @@ class Adventure():
         self._current_room = previous_room
         
     def take(self, item_name: str) -> bool:
-        self._current_room.take_item(item_name)
+        item = self._current_room.take_item(item_name)
         
 
 if __name__ == "__main__":
