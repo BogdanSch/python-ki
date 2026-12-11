@@ -69,6 +69,8 @@ class Adventure():
         self._current_room.add_item(target_item)
         
         return True
+        
+def parse_comman
 
 if __name__ == "__main__":
     from sys import argv
