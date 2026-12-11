@@ -71,7 +71,7 @@ class Adventure():
         return True
         
 def parse_tool_name(command: str) -> list[str]:
-    return command.split()
+    return command.split()[1]
 
 if __name__ == "__main__":
     from sys import argv
