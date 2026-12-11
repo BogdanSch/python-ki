@@ -4,5 +4,5 @@ class Item:
         self.description = description
         
     def __str__(self) -> str:
-        return f""
+        return f"{self.name}"
         
