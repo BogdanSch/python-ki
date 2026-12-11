@@ -104,7 +104,6 @@ if __name__ == "__main__":
         if command_synonym is not None:
             command = command_synonym
         
-        if command 
         match command:
             case "QUIT":
                 break
