@@ -118,6 +118,7 @@ if __name__ == "__main__":
             tool_name = parse_tool_name(command)
             tool_result = adventure.take()
         elif "DROP" in command:
+            tool_name = parse_tool_name(command)
             tool_result = adventure.drop(parse_tool_name(command))
         
         if tool_result:
