@@ -59,7 +59,7 @@ class Adventure():
         target_index = -1
         for i in range(len(self._picked_up_items)):
             if self._picked_up_items[i].name == item_name:
-                tar
+                target_index = i
                 break
             
         target_item = self._picked_up_items
