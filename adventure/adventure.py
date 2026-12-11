@@ -114,7 +114,9 @@ if __name__ == "__main__":
         if "TAKE" in command:
             result = adventure.take(command.split(" ")[1])
         elif "DROP" in command:
-            adventure.drop(command.split(" ")[1])
+            result = adventure.drop(command.split(" ")[1])
+        
+        if result 
             
         is_successful = adventure.move(command)
         if is_successful:
