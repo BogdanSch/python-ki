@@ -21,7 +21,6 @@ class Adventure():
         self._current_room.set_visited()
         target_room = self._current_room.get_connection(direction)
         if target_room.has_connection("FORCED"):
-            # How to Print forced room description
             target_room.set_visited()
         else:
             self._history.push(self._current_room)
