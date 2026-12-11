@@ -50,7 +50,9 @@ class Adventure():
         
     def take(self, item_name: str) -> bool:
         target_item = self._current_room.take_item(item_name)
+        if item
         
+        re
 
 if __name__ == "__main__":
     from sys import argv
