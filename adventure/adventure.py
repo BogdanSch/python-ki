@@ -12,7 +12,7 @@ class Adventure():
 
     # Pass along the description of the current room, be it short or long
     def room_description(self) -> str:
-        result = ""
+        result = []
         if self._forced_room_description is not None:
             result += self._forced_room_description
         return "\n".join(forced_room_description, self._current_room.description())
