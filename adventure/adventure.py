@@ -111,7 +111,7 @@ if __name__ == "__main__":
                 adventure.back()
                 print(adventure.room_description())
         
-        if 
+        if command.
         is_successful = adventure.move(command)
         if is_successful:
             print(adventure.room_description())
