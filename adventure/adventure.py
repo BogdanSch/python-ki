@@ -110,5 +110,9 @@ if __name__ == "__main__":
             case "BACK":
                 adventure.back()
                 print(adventure.room_description())
-            case _:
-                
+        
+        is_successful = adventure.move(command)
+                if is_successful:
+                    print(adventure.room_description())
+                else:
+                    print("Invalid command.")
