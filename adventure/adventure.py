@@ -121,7 +121,7 @@ if __name__ == "__main__":
             tool_name = parse_tool_name(command)
             tool_result = adventure.drop(tool_name)
             print(f"{tool_name} dropped." if tool_result else "No such item.")
-        
+        else:
         is_successful = adventure.move(command)
         if is_successful:
             print(adventure.room_description())
