@@ -24,6 +24,7 @@ class Adventure():
             target_room.set_visited()
         else:
             self._history.push(self._current_room)
+            
         self._current_room = target_room
         return True
     
