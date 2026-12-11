@@ -36,6 +36,7 @@ def load_room_graph(filename: str = "data/TinyAdv.dat") -> Room:
                 break
             
             tool_data = line.split("\t")
+            
             room_id = int(tool_data[2].strip())
             rooms[room_id].add_item(Item(tool_data[0], tool_data[1]))
     
