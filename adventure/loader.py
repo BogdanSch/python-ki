@@ -34,18 +34,7 @@ def load_room_graph(filename: str = "data/TinyAdv.dat") -> Room:
             if line == "\n":
                 break
             
-            connections_data = line.split("\t")
-            source_room = rooms[int(connections_data[0])]
-            
-            destination: str | None = None
-            for i in range(1, len(connections_data)):
-                current_data = connections_data[i].strip()
-                
-                if current_data.isalpha():
-                    destination = current_data
-                elif current_data.isdigit():
-                    source_room.add_connection(destination, rooms[int(current_data)])
-                    destination = None
+           
     
     assert rooms[1].has_connection("WEST")
     assert rooms[2].get_connection("EAST").short_description == "Outside building"
