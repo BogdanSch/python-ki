@@ -3,5 +3,6 @@ class Item:
         self.name = name
         self.description = description
         
-    def 
+    def __str__(self) -> str:
+        
         
