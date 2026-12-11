@@ -121,7 +121,7 @@ if __name__ == "__main__":
         elif "DROP" in command:
             tool_name = parse_tool_name(command)
             tool_result = adventure.drop(tool_name)
-            print(f"{tool_name} dropped.")
+            print(f"{tool_name} dropped." if too)
         
         is_successful = adventure.move(command)
         if is_successful:
