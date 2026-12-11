@@ -31,5 +31,6 @@ class Room:
         index = -1
         for i in range(len(self._items)):
             if self._items[i].name == item_name:
+                index = i
                 break
         return self._items.pop()
