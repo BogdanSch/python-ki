@@ -25,4 +25,4 @@ class Room:
         return self._connections.get(direction, None) 
         
     def add_item(self, item: Item) -> None:
-        
+        self._i
