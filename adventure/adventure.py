@@ -1,6 +1,7 @@
 import loader
 from synonymsloader import load_synonyms
 from history import History
+from item import Item
 
 class Adventure():
     FORCED_CONNECTION_COMMAND: str = "FORCED"
