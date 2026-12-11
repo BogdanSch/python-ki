@@ -2,6 +2,7 @@ def group_by_first(data: list[tuple[str, list[object]]]) -> dict[str, list[objec
     """
     >>> group_by_first([])
     {}
+    >>> group_by_first([])
     
     """
     result = dict()
