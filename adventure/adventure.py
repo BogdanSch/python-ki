@@ -17,6 +17,7 @@ class Adventure():
             result.append(self._forced_room_description)
             result.append("\n")
             self._forced_room_description = None
+            
         result.append(self._current_room.description())
         return "".join(result)
 
