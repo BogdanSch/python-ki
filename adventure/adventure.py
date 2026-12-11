@@ -50,7 +50,8 @@ class Adventure():
         
     def take(self, item_name: str) -> bool:
         target_item = self._current_room.take_item(item_name)
-        if item
+        if target_item:
+            
         
         return item is not None
 
