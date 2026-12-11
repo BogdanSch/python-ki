@@ -92,7 +92,6 @@ if __name__ == "__main__":
     # Create game
     adventure = Adventure(filename)
     synonyms = load_synonyms()
-    print(synonyms)
     # Welcome user
     print("Welcome to Adventure.\n")
     # Print very first room description
