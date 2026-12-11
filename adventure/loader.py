@@ -35,9 +35,9 @@ def load_room_graph(filename: str = "data/TinyAdv.dat") -> Room:
             if line == "\n":
                 break
             
-           tool_data = line.split("\t")
-           room_id = tool_data[2]
-           rooms[room_id].add_item(Item(tool_data[0], tool_data[1]))
+            tool_data = line.split("\t")
+            room_id = tool_data[2]
+            rooms[room_id].add_item(Item(tool_data[0], tool_data[1]))
     
     assert rooms[1].has_connection("WEST")
     assert rooms[2].get_connection("EAST").short_description == "Outside building"
