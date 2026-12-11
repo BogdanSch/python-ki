@@ -123,6 +123,8 @@ if __name__ == "__main__":
         
         if tool_result:
             print(f"{tool_name} taken.")
+        else:
+            print(f"{tool_name} d")
             
             
         is_successful = adventure.move(command)
