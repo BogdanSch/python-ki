@@ -64,6 +64,7 @@ class Adventure():
         
         if target_index == -1:
             return False
+            
         target_item = self._picked_up_items.pop(target_index)
         if target_item:
             self._picked_up_items.append(target_item)
