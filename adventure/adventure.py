@@ -116,7 +116,7 @@ if __name__ == "__main__":
         
         if "TAKE" in command:
             tool_name = parse_tool_name(command)
-            tool_result = adventure.take()
+            tool_result = adventure.take(tool_name)
             print(f"{tool_name} taken." if tool_result else "No such item.")
         elif "DROP" in command:
             tool_name = parse_tool_name(command)
