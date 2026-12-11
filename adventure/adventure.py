@@ -70,7 +70,8 @@ class Adventure():
         
         return True
         
-def parse_command(command: str) -> 
+def parse_command(command: str) -> list[str]:
+    return 
 
 if __name__ == "__main__":
     from sys import argv
