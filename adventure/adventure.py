@@ -8,7 +8,7 @@ class Adventure():
     def __init__(self, filename) -> None:
         self._current_room = loader.load_room_graph(filename)
         self._history = History()
-        self._forced_room_description = 
+        self._forced_room_description = None
 
     # Pass along the description of the current room, be it short or long
     def room_description(self) -> str:
