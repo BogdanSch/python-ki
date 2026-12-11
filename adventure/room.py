@@ -5,7 +5,7 @@ class Room:
         self.long_description = long_description
         self._is_visited = False
         self._connections: dict[str, 'Room'] = dict()
-        self._items: l = []
+        self._items: list[] = []
         
     def set_visited(self) -> None:
         self._is_visited = True
