@@ -1,1 +1,1 @@
-def group_by_first() -> 
+def group_by_first() -> dict[str, ]
