@@ -49,7 +49,7 @@ class Adventure():
         self._current_room = previous_room
         
     def take(self, item_name: str) -> None:
-        self._current_room.remove()
+        self._current_room.take_item()
         
 
 if __name__ == "__main__":
