@@ -115,7 +115,7 @@ if __name__ == "__main__":
                 print(adventure.room_description())
         
         if "TAKE" in command:
-            result = adventure.take(command.split(" ")[1])
+            result = adventure.take(parse_tool_name(command))
         elif "DROP" in command:
             result = adventure.drop(command.split(" ")[1])
         
