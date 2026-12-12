@@ -34,7 +34,7 @@ class Room:
     def has_condition(item_name: str) -> bool:
         return self._required_item_name is not None
         
-    def 
+    def check_condition(item_name: str) -> bool:
     
     def add_connection(self, direction: str, other: 'Room') -> None:
         self._connections[direction] = other
