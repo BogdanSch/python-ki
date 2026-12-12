@@ -19,11 +19,6 @@ class Room:
             return self.short_description
         else:
             return self.long_description()
-            result.append(self.long_description) 
-            for item in self._items:
-                result.append(str(item))
-        
-        return "\n".join(result)
         
     def long_description(self) -> str:
         result = []
