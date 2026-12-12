@@ -61,7 +61,7 @@ class Adventure():
         if target_item:
             self._picked_up_items.append(target_item)
         
-        return item is not None
+        return target_item is not None
             
     def drop(self, item_name: str) -> bool:
         target_index = -1
