@@ -28,10 +28,10 @@ class Room:
         
         return "\n".join(result)
     
-    def add_condition(item_name: str) -> None:
+    def add_condition(self, item_name: str) -> None:
         self._required_item_name = item_name
         
-    def has_condition(item_name: str) -> bool:
+    def has_condition(self, item_name: str) -> bool:
         return self._required_item_name is not None
         
     # def check_condition(item_name: str) -> bool:
