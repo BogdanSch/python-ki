@@ -9,6 +9,7 @@ class Room:
         self._connections: dict[str, 'Room'] = dict()
         self._items: list[Item] = []
         
+        
     def set_visited(self) -> None:
         self._is_visited = True
         
