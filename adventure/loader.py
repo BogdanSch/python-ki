@@ -26,7 +26,7 @@ def load_room_graph(filename: str = "data/TinyAdv.dat") -> Room:
                 current_data = connections_data[i].strip()
                 if "/" in current_data and destination is not None:
                     condition_details = current_data.split("/")
-                     rooms[int(condition_details)
+                     rooms[int(condition_details[0])
                     source_room.add_connection(destination,])
                     destination = None
                 elif current_data.isalpha():
