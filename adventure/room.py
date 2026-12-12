@@ -34,7 +34,8 @@ class Room:
     def has_condition(self) -> bool:
         return self._required_item_name is not None
     
-    def get_
+    def get_condition(self) -> str | None:
+        return self._required_item_name
     # def check_condition(item_name: str) -> bool:
     #     return self._required_item_name == item_name
         
