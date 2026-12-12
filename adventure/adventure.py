@@ -26,7 +26,8 @@ class Adventure():
     def long_room_description(self) -> str:
         return self._current_room.long_description()
         
-    def inventory(self) -> 
+    def inventory(self) -> str:
+        
 
     # Move to a different room by changing "current" room, if possible
     def move(self, direction: str) -> bool:
