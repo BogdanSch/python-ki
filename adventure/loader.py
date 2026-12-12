@@ -25,7 +25,7 @@ def load_room_graph(filename: str = "data/TinyAdv.dat") -> Room:
             for i in range(1, len(connections_data)):
                 current_data = connections_data[i].strip()
                 if "/" in current_data:
-                    current_data.split("/")
+                    condition_details = current_data.split("/")
                 elif current_data.isalpha():
                     destination = current_data
                 elif current_data.isdigit():
