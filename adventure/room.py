@@ -46,7 +46,7 @@ class Room:
     def has_connection(self, direction: str) -> bool:
         return direction in self._connections
     
-    def get_connection(self, direction: str, target_tool: str | None) -> 'Room' | None:
+    def get_connection(self, direction: str, target_tool_name: str | None) -> 'Room' | None:
         connections = self._connections.get(direction, None) 
         if connections is None:
             return
