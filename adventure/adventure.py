@@ -123,7 +123,7 @@ if __name__ == "__main__":
                     INVENTORY lists all items in your inventory.
                 """)
             case "LOOK":
-                adventure.long_room_description()
+                print(adventure.long_room_description()
             case "INVENTORY":
                 
             case _:
