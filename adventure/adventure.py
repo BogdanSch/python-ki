@@ -27,7 +27,7 @@ class Adventure():
         return self._current_room.long_description()
         
     def inventory(self) -> str:
-        return "".join([self.])
+        return "".join([self._picked_up_items])
 
     # Move to a different room by changing "current" room, if possible
     def move(self, direction: str) -> bool:
