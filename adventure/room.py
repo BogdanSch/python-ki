@@ -13,8 +13,6 @@ class Room:
         self._is_visited = True
         
     def description(self) -> str:
-        result = []
-        
         if self._is_visited and not self.has_connection("FORCED"):
             return self.short_description
         else:
