@@ -25,7 +25,7 @@ class Room:
         return "\n".join(result)
         
     def get_long_description(self) -> str:
-        
+        return self.long_description
         
     def add_connection(self, direction: str, other: 'Room') -> None:
         self._connections[direction] = other
