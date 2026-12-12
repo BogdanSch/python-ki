@@ -116,9 +116,9 @@ if __name__ == "__main__":
                 print("""
                     You can move by typing directions such as EAST/WEST/IN/OUT
                     QUIT quits the game.
-HELP prints instructions for the game.
-LOOK lists the complete description of the room and its contents.
-INVENTORY lists all items in your inventory.
+                    HELP prints instructions for the game.
+                    LOOK lists the complete description of the room and its contents.
+                    INVENTORY lists all items in your inventory.
                 """)
         
         if "TAKE" in command:
