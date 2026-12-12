@@ -33,7 +33,6 @@ class Room:
         
         return "\n".join(result)
         
-        
     def add_connection(self, direction: str, other: 'Room') -> None:
         self._connections[direction] = other
         
