@@ -40,7 +40,8 @@ class Room:
     #     return self._required_item_name == item_name
         
     def unlock(self, tool_name: str) -> bool:
-        
+        if self._required_item_name != tool_name: 
+            return
         
     
     def add_connection(self, direction: str, other: 'Room') -> None:
