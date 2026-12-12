@@ -39,7 +39,7 @@ class Room:
     # def check_condition(item_name: str) -> bool:
     #     return self._required_item_name == item_name
         
-    def unlock(self, tool_name: str) -> bool:
+    def condition_satisunlock(self, tool_name: str) -> bool:
         if self._required_item_name != tool_name: 
             return
         
