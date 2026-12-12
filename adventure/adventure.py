@@ -28,7 +28,7 @@ class Adventure():
         
     def inventory(self) -> str:
         if len(self._picked_up_items) == 0:
-            return ""
+            return "Your inventory is empty"
         return "\n".join([str(item) for item in self._picked_up_items])
 
     # Move to a different room by changing "current" room, if possible
