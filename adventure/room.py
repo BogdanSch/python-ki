@@ -54,7 +54,7 @@ class Room:
             return
         
         for connection in connections:
-            if target_tool_name is not None and :
+            if target_tool_name is not None:
                 if connection.has_condition() and condition_filfilled(target_tool_name):
                 return connection
             elif not connection.has_condition():
