@@ -45,6 +45,9 @@ class Room:
     
     def get_connection(self, direction: str) -> 'Room' | None:
         connections = self._connections.get(direction, None) 
+        if connections is None:
+            return
+        
         for connection in connections:
             
         
