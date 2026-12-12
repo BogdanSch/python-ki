@@ -6,7 +6,7 @@ class Room:
         self.short_description = short_description
         self.long_description = long_description
         self._is_visited = False
-        self._connections: dict[str, 'Room'] = dict()
+        self._connections: dict[str, list['Room'] = dict()
         self._items: list[Item] = []
         
         
