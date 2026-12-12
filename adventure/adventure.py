@@ -123,7 +123,7 @@ if __name__ == "__main__":
                     INVENTORY lists all items in your inventory.
                 """)
             case "LOOK":
-                
+                ad
             case "INVENTORY":
                 
             case _:
