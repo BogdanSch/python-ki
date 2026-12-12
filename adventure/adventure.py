@@ -121,17 +121,17 @@ if __name__ == "__main__":
                     INVENTORY lists all items in your inventory.
                 """)
             case _:
-            if "TAKE" in command:
-                tool_name = parse_tool_name(command)
-                tool_result = adventure.take(tool_name)
-                print(f"{tool_name} taken." if tool_result else "No such item.")
-            elif "DROP" in command:
-                tool_name = parse_tool_name(command)
-                tool_result = adventure.drop(tool_name)
-                print(f"{tool_name} dropped." if tool_result else "No such item.")
-            else:
-                is_successful = adventure.move(command)
-                if is_successful:
-                    print(adventure.room_description())
+                if "TAKE" in command:
+                    tool_name = parse_tool_name(command)
+                    tool_result = adventure.take(tool_name)
+                    print(f"{tool_name} taken." if tool_result else "No such item.")
+                elif "DROP" in command:
+                    tool_name = parse_tool_name(command)
+                    tool_result = adventure.drop(tool_name)
+                    print(f"{tool_name} dropped." if tool_result else "No such item.")
                 else:
-                    print("Invalid command.")
+                    is_successful = adventure.move(command)
+                    if is_successful:
+                        print(adventure.room_description())
+                    else:
+                        print("Invalid command.")
