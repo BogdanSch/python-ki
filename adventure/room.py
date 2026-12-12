@@ -26,8 +26,8 @@ class Room:
         
     def long_description(self) -> str:
         result.append(self.long_description) 
-            for item in self._items:
-                result.append(str(item))
+        for item in self._items:
+            result.append(str(item))
         
     def add_connection(self, direction: str, other: 'Room') -> None:
         self._connections[direction] = other
