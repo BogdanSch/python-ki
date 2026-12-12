@@ -128,7 +128,7 @@ if __name__ == "__main__":
             case "LOOK":
                 print(adventure.long_room_description())
             case "INVENTORY":
-                print(adventure._picked_up_items())
+                print(adventure.inventory())
             case _:
                 if "TAKE" in command:
                     tool_name = parse_tool_name(command)
