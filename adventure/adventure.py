@@ -123,8 +123,7 @@ You can move by typing directions such as EAST/WEST/IN/OUT
 QUIT quits the game.
 HELP prints instructions for the game.
 LOOK lists the complete description of the room and its contents.
-INVENTORY lists all items in your inventory.
-                """)
+INVENTORY lists all items in your inventory.""")
             case "LOOK":
                 print(adventure.full_room_description())
             case "INVENTORY":
