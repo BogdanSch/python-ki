@@ -32,7 +32,7 @@ class Room:
         self._required_item_name = item_name
         
     def has_condition(item_name: str) -> bool:
-        
+        return 
     
     def add_connection(self, direction: str, other: 'Room') -> None:
         self._connections[direction] = other
