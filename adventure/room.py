@@ -49,7 +49,7 @@ class Room:
             return
         
         for connection in connections:
-            if connection.has_condition() and :
+            if connection.has_condition() and tool_name :
                 return connection
         
     def add_item(self, item: Item) -> None:
