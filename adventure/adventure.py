@@ -112,7 +112,8 @@ if __name__ == "__main__":
             case "BACK":
                 adventure.back()
                 print(adventure.room_description())
-            case ""
+            case "HELP":
+                
         
         if "TAKE" in command:
             tool_name = parse_tool_name(command)
