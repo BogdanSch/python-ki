@@ -8,7 +8,7 @@ class Room:
         self._is_visited = False
         self._connections: dict[str, list['Room']] = dict()
         self._items: list[Item] = []
-        self._unlock_item_name = 
+        self._unlock_item_name = None
         
     def set_visited(self) -> None:
         self._is_visited = True
