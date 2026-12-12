@@ -22,6 +22,16 @@ class Adventure():
             
         result.append(self._current_room.description())
         return "".join(result)
+        
+    def room_description(self) -> str:
+        result = []
+        if self._forced_room_description is not None:
+            result.append(self._forced_room_description)
+            result.append("\n")
+            self._forced_room_description = None
+            
+        result.append(self._current_room.description())
+        return "".join(result)
 
     # Move to a different room by changing "current" room, if possible
     def move(self, direction: str) -> bool:
