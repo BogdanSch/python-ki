@@ -38,7 +38,7 @@ class Room:
     #     return self._required_item_name == item_name
         
     def add_connection(self, direction: str, other: 'Room') -> None:
-        self._connections[direction] = other
+        self._connections.setdef[direction] = other
         
     def has_connection(self, direction: str) -> bool:
         return direction in self._connections
