@@ -18,6 +18,7 @@ class Room:
         if self._is_visited and not self.has_connection("FORCED"):
             return self.short_description
         else:
+            return 
             result.append(self.long_description) 
             for item in self._items:
                 result.append(str(item))
