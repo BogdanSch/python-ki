@@ -121,7 +121,7 @@ if __name__ == "__main__":
                     INVENTORY lists all items in your inventory.
                 """)
             case "LOOK":
-            case ""
+            case "INVE"
             case _:
                 if "TAKE" in command:
                     tool_name = parse_tool_name(command)
