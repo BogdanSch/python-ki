@@ -118,8 +118,7 @@ if __name__ == "__main__":
                 adventure.back()
                 print(adventure.room_description())
             case "HELP":
-                print("""
-You can move by typing directions such as EAST/WEST/IN/OUT
+                print("""You can move by typing directions such as EAST/WEST/IN/OUT
 QUIT quits the game.
 HELP prints instructions for the game.
 LOOK lists the complete description of the room and its contents.
