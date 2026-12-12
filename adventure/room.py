@@ -45,7 +45,8 @@ class Room:
     
     def get_connection(self, direction: str) -> 'Room' | None:
         connections = self._connections.get(direction, None) 
-        for conn
+        for connection in connections:
+            
         
     def add_item(self, item: Item) -> None:
         self._items.append(item)
