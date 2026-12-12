@@ -36,8 +36,6 @@ class Room:
     
     def get_condition(self) -> str | None:
         return self._required_item_name
-    # def check_condition(item_name: str) -> bool:
-    #     return self._required_item_name == item_name
         
     def condition_filfilled(self, tool_name: str) -> bool:
         return self._required_item_name == tool_name: 
