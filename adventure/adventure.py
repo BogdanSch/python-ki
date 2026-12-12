@@ -129,12 +129,12 @@ if __name__ == "__main__":
             case _:
                 if "TAKE" in command:
                     tool_name = parse_tool_name(command)
-                    tool_result = adventure.take(tool_name)
+                    tool_taken = adventure.take(tool_name)
                     print(f"{tool_name} taken." if tool_result else "No such item.")
                 elif "DROP" in command:
                     tool_name = parse_tool_name(command)
                     tool_dropped = adventure.drop(tool_name)
-                    print(f"{tool_name} dropped." if tool_result else "No such item.")
+                    print(f"{tool_name} dropped." if tool_dropped else "No such item.")
                 else:
                     is_successful = adventure.move(command)
                     if is_successful:
