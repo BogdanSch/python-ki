@@ -24,7 +24,7 @@ class Adventure():
         return "".join(result)
         
     def long_room_description(self) -> str:
-        result.append(self._current_room.description())
+        result.append(self._current_room.get_())
         return "".join(result)
 
     # Move to a different room by changing "current" room, if possible
