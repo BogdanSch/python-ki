@@ -30,7 +30,8 @@ class Room:
         result.append(self.long_description) 
         for item in self._items:
             result.append(str(item))
-            
+        
+        return "\n".join(result)
         
         
     def add_connection(self, direction: str, other: 'Room') -> None:
