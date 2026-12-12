@@ -50,7 +50,7 @@ class Room:
         
         for connection in connections:
             if connection.has_condition():
-                
+                return connection
         
     def add_item(self, item: Item) -> None:
         self._items.append(item)
