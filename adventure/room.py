@@ -41,6 +41,7 @@ class Room:
         
     def unlock(self, tool_name: str) -> bool:
         
+        
     
     def add_connection(self, direction: str, other: 'Room') -> None:
         self._connections.setdefault(direction, []).append(other)
