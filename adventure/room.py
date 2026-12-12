@@ -31,7 +31,7 @@ class Room:
     def add_condition(item_name: str) -> None:
         self._required_item_name = item_name
         
-    def _condition(item_name: )
+    def has_condition(item_name: )
     
     def add_connection(self, direction: str, other: 'Room') -> None:
         self._connections[direction] = other
