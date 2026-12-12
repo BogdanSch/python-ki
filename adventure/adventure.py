@@ -24,7 +24,7 @@ class Adventure():
         return "".join(result)
         
     def long_room_description(self) -> str:
-        return self._current_room.long_description()
+        return self._current_room.full_description()
         
     def inventory(self) -> str:
         return "\n".join([str(item) for item in self._picked_up_items])
