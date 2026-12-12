@@ -120,6 +120,8 @@ if __name__ == "__main__":
                     LOOK lists the complete description of the room and its contents.
                     INVENTORY lists all items in your inventory.
                 """)
+            case _:
+                
         
         if "TAKE" in command:
             tool_name = parse_tool_name(command)
