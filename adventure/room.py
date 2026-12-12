@@ -37,7 +37,8 @@ class Room:
     # def check_condition(item_name: str) -> bool:
     #     return self._required_item_name == item_name
         
-    def unlock(self)
+    def unlock(self) -> bool:
+        
     
     def add_connection(self, direction: str, other: 'Room') -> None:
         self._connections.setdefault(direction, []).append(other)
