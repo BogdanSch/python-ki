@@ -23,7 +23,7 @@ class Adventure():
         result.append(self._current_room.description())
         return "".join(result)
         
-    def long_room_description(self) -> str:
+    def full_room_description(self) -> str:
         return self._current_room.full_description()
         
     def inventory(self) -> str:
