@@ -27,7 +27,9 @@ class Room:
             result.append(str(item))
         
         return "\n".join(result)
-        
+    
+    def add_condition()
+    
     def add_connection(self, direction: str, other: 'Room') -> None:
         self._connections[direction] = other
         
