@@ -56,7 +56,7 @@ class Room:
                 return connection
         
         for connection in connections:
-            if not connection.has_condition() and connection.condition_fulfilled(tools):
+            if not connection.has_condition():
                 return connection
         
         
