@@ -1,7 +1,7 @@
 from room import Room
 from item import Item
 
-def load_room_graph(filename: str = "data/CrowtherAdv.dat") -> Room:
+def load_room_graph(filename: str = "data/TinyAdv.dat") -> Room:
     rooms: dict[int, Room] = dict()
     with open(filename) as f:
         while True:
@@ -26,9 +26,7 @@ def load_room_graph(filename: str = "data/CrowtherAdv.dat") -> Room:
                 current_data = connections_data[i].strip()
                 if "/" in current_data and destination is not None:
                     condition_details = current_data.split("/")
-                    print(condition_details=
-                    8+\9-60n9yt[='
-                    7\-i0p9k.;[']'']
+                    print(condition_details)
                     condition_room = rooms[int(condition_details[0])]
                     
                     condition_room.add_condition(condition_details[1].strip())
