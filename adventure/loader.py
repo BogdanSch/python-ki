@@ -36,8 +36,8 @@ def load_room_graph(filename: str = "data/CrowtherAdv.dat") -> Room:
                 elif current_data.isalpha():
                     destination = current_data
                 elif current_data.isdigit():
-                    source_room.add_connection(destination, rooms[int(current_data)])
-                    destination = None
+                    # source_room.add_connection(destination, rooms[int(current_data)])
+                    # destination = None
         
         while True:
             line = f.readline()
