@@ -10,7 +10,7 @@ class Adventure():
         self._current_room = loader.load_room_graph(filename)
         self._history = History()
         self._forced_room_description = None
-        self._picked_up_items: list[Item] = []
+        self._inventory: list[Item] = []
 
     # Pass along the description of the current room, be it short or long
     def room_description(self) -> str:
@@ -68,15 +68,15 @@ class Adventure():
             
     def drop(self, item_name: str) -> bool:
         target_index = -1
-        for i in range(len(self._picked_up_items)):
-            if self._picked_up_items[i].name == item_name:
+        for i in range(len(self._inventory)):
+            if self._inventory[i].name == item_name:
                 target_index = i
                 break
         
         if target_index == -1:
             return False
             
-        target_item = self._picked_up_items.pop(target_index)
+        target_item = self._inventory.pop(target_index)
         self._current_room.add_item(target_item)
         
         return True
