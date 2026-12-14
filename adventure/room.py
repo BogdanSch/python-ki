@@ -52,7 +52,7 @@ class Room:
             return
         
         for connection in connections:
-            if target_tool_name is not None:
+            if tools is not None:
                 if connection.has_condition() and self.condition_fulfilled(tools):
                     return connection
             elif not connection.has_condition():
