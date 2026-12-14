@@ -27,9 +27,9 @@ class Adventure():
         return self._current_room.full_description()
         
     def inventory(self) -> str:
-        if len(self._picked_up_items) == 0:
+        if len(self._inventory) == 0:
             return "Your inventory is empty"
-        return "\n".join([str(item) for item in self._picked_up_items])
+        return "\n".join([str(item) for item in self._inventory])
 
     # Move to a different room by changing "current" room, if possible
     def move(self, direction: str) -> bool:
@@ -37,14 +37,14 @@ class Adventure():
             return False
             
         self._current_room.set_visited()
-        target_room = self._current_room.get_connection(direction, self._picked_up_items)
+        target_room = self._current_room.get_connection(direction, self._inventory)
         if not target_room:
             return False
         
         if target_room.has_connection(self.FORCED_CONNECTION_COMMAND):
             target_room.set_visited()
             self._forced_room_description = target_room.description()
-            target_room = target_room.get_connection(self.FORCED_CONNECTION_COMMAND, self._picked_up_items)
+            target_room = target_room.get_connection(self.FORCED_CONNECTION_COMMAND, self._inventory)
         else:
             self._history.push(self._current_room)
 
@@ -62,7 +62,7 @@ class Adventure():
     def take(self, item_name: str) -> bool:
         target_item = self._current_room.take_item(item_name)
         if target_item:
-            self._picked_up_items.append(target_item)
+            self._inventory.append(target_item)
         
         return target_item is not None
             
