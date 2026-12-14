@@ -114,7 +114,7 @@ if __name__ == "__main__":
     print(adventure.room_description())
 
     # Prompt the user for commands until they type QUIT
-    while True:
+    while not :
         # Prompt, converting all input to upper case
         command = input("> ").strip().upper()
         command_synonym = synonyms.get(command, None)
