@@ -39,7 +39,7 @@ class Adventure():
             
         self._current_room.set_visited()
         target_room = self._current_room.get_connection(direction, self._picked_up_items)
-        if not tar
+        if not target_room 
         
         if target_room.has_connection(self.FORCED_CONNECTION_COMMAND):
             target_room.set_visited()
