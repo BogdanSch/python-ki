@@ -51,7 +51,7 @@ def load_room_graph(filename: str = "data/CrowtherAdv.dat") -> Room:
             rooms[room_id].add_item(Item(tool_data[0], tool_data[1]))
     
     assert rooms[1].has_connection("WEST")
-    assert rooms[2].get_connection("EAST").short_description == "Outside building"
+    assert rooms[2].get_connection("EAST", []).short_description == "Outside building"
         
     return rooms[1]
 
