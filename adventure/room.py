@@ -73,4 +73,4 @@ class Room:
                 break
         if target_index == -1:
             return
-        return self._items.pop()
+        return self._items.pop(target_index)
