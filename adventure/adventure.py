@@ -27,7 +27,7 @@ class Adventure():
         return self._current_room.full_description()
         
     def get_inventory_names(self) -> list[str]:
-        return [name for ]
+        return [name for item in self._inventory]
         
     def inventory(self) -> str:
         if len(self._inventory) == 0:
