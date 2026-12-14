@@ -82,7 +82,7 @@ class Adventure():
         return True
         
     def is_won(self) -> bool:
-        return self._current_room.id
+        return self._current_room.is_closed_connection()
         
 def parse_tool_name(command: str) -> list[str]:
     return command.split()[1]
