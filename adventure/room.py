@@ -60,7 +60,7 @@ class Room:
                 return connection
     
     def is_closed_connection(self) -> bool:
-        return
+        return len(self._connections.keys()) == 0
     
     def add_item(self, item: Item) -> None:
         self._items.append(item)
