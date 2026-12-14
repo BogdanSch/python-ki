@@ -35,7 +35,6 @@ class Adventure():
     def move(self, direction: str) -> bool:
         if not self._current_room.has_connection(direction):
             return False
-        target_tool = self._current_room
             
         self._current_room.set_visited()
         target_room = self._current_room.get_connection(direction, self._picked_up_items)
