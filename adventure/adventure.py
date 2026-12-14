@@ -81,6 +81,9 @@ class Adventure():
         
         return True
         
+    def is_won(self) -> bool:
+        return self._current_room
+        
 def parse_tool_name(command: str) -> list[str]:
     return command.split()[1]
 
