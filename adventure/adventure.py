@@ -26,6 +26,8 @@ class Adventure():
     def full_room_description(self) -> str:
         return self._current_room.full_description()
         
+    def 
+        
     def inventory(self) -> str:
         if len(self._inventory) == 0:
             return "Your inventory is empty"
