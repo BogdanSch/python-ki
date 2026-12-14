@@ -33,9 +33,9 @@ class Adventure():
 
     # Move to a different room by changing "current" room, if possible
     def move(self, direction: str) -> bool:
-        if self.is_won() or :
+        if self.is_won() or not self._current_room.has_connection(direction):
             return False
-        if not self._current_room.has_connection(direction):
+        if :
             return False
             
         self._current_room.set_visited()
