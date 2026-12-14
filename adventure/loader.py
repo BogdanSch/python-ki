@@ -41,7 +41,8 @@ def load_room_graph(filename: str = "data/CrowtherAdv.dat") -> Room:
                     # source_room.add_connection(destination, rooms[int(current_data)])
                     # destination = None
                     
-                
+                if target_room is not None:
+                    
         
         while True:
             line = f.readline()
