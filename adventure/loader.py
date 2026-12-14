@@ -1,7 +1,7 @@
 from room import Room
 from item import Item
 
-def load_room_graph(filename: str = "data/TinyAdv.dat") -> Room:
+def load_room_graph(filename: str = "data/CrowtherAdv.dat") -> Room:
     rooms: dict[int, Room] = dict()
     with open(filename) as f:
         while True:
