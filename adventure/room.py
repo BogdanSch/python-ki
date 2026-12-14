@@ -59,7 +59,8 @@ class Room:
             if not connection.has_condition():
                 return connection
     
-    def is_
+    def is_closed_connection(self) -> bool:
+        return
     
     def add_item(self, item: Item) -> None:
         self._items.append(item)
