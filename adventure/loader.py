@@ -31,7 +31,7 @@ def load_room_graph(filename: str = "data/CrowtherAdv.dat") -> Room:
                     condition_room = rooms[int(condition_details[0])]
                     
                     condition_room.add_condition(condition_details[1].strip())
-                    target_room = cond
+                    target_room = condition_room
                     # source_room.add_connection(destination, condition_room)
                     # destination = None
                 elif current_data.isalpha():
