@@ -40,12 +40,11 @@ class Adventure():
             return False
             
         self._current_room.set_visited()
-        target_connection = self._current_room.get_connection(direction, self.get_inventory_item_names())
-        if not target_connection:
+        target_room = self._current_room.get_connection(direction, self.get_inventory_item_names())
+        if not target_room:
             return False
         
         self._history.push(self._current_room)
-        target_room = target_connection[1]
         # Chain of Forced rooms
         while target_room.has_connection(self.FORCED_CONNECTION):
             target_room.set_visited()
