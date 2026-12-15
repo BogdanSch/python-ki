@@ -8,7 +8,7 @@ class Room:
         self.short_description = short_description
         self.long_description = long_description
         self._is_visited = False
-        self._connections: dict[str, list[]] = dict()
+        self._connections: dict[str, list[Connection]] = dict()
         self._items: list[Item] = []
         
     def set_visited(self) -> None:
