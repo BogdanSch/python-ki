@@ -4,7 +4,7 @@ from history import History
 from item import Item
 
 class Adventure():
-    FORCED_CONNECTION_COMMAND: str = "FORCED"
+    FORCED_CONNECTION: str = "FORCED"
     # Create rooms and items for the game that was specified at the command line
     def __init__(self, filename) -> None:
         self._current_room = loader.load_room_graph(filename)
@@ -47,10 +47,10 @@ class Adventure():
         self._history.push(self._current_room)
         target_room = target_connection[1]
         # Chain of Forced rooms
-        while target_room.has_connection(self.FORCED_CONNECTION_COMMAND):
+        while target_room.has_connection(self.FORCED_CONNECTION):
             target_room.set_visited()
             self._forced_room_description = target_room.description()
-            target_room = target_room.get_connection(self.FORCED_CONNECTION_COMMAND, self.get_inventory_item_names())
+            target_room = target_room.get_connection(self.FORCED_CONNECTION, self.get_inventory_item_names())
 
         self._current_room = target_room
         
