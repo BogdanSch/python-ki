@@ -40,7 +40,7 @@ class Room:
     #     return self._required_item_name in tools 
         
     def add_connection(self, direction: str, item_name: str, other: 'Room') -> None:
-        self._connections.setdefault(direction, []).append(other)
+        self._connections.setdefault(direction, []).append((item_name, other))
         
     def has_connection(self, direction: str) -> bool:
         return direction in self._connections
