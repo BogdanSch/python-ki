@@ -28,9 +28,9 @@ def load_room_graph(filename: str = "data/CrowtherAdv.dat") -> Room:
                 
                 if "/" in current_data:
                     condition_data = current_data.split("/")
-                    target_room = rooms[int(condition_details[0])]
+                    target_room = rooms[int(condition_data[0])]
                     
-                    tool_name = condition_details[1].strip()
+                    tool_name = condition_data[1].strip()
                 elif current_data.isalpha():
                     destination = current_data
                 elif current_data.isdigit():
