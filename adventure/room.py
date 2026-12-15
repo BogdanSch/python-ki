@@ -30,7 +30,7 @@ class Room:
     # def add_condition(self, item_name: str) -> None:
     #     self._required_item_name = item_name
         
-    def has_condition(self) -> bool:
+    def has_condition(self, ) -> bool:
         return self._required_item_name is not None
     
     # def get_condition(self) -> str | None:
