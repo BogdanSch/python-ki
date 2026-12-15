@@ -25,6 +25,7 @@ def load_room_graph(filename: str = "data/CrowtherAdv.dat") -> Room:
             for i in range(1, len(connections_data)):
                 current_data = connections_data[i].strip()
                 target_room = None
+                tool_name = None
                 
                 if "/" in current_data:
                     condition_data = current_data.split("/")
