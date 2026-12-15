@@ -40,7 +40,7 @@ class Adventure():
             return False
             
         self._current_room.set_visited()
-        target_room = self._current_room.get_connection(direction, self.get_inventory_item_names())
+        target_connection = self._current_room.get_connection(direction, self.get_inventory_item_names())
         if not target_room:
             return False
         
