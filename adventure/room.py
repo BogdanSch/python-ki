@@ -29,9 +29,6 @@ class Room:
         
         return "\n".join(result)
     
-    # def add_condition(self, item_name: str) -> None:
-    #     self._required_item_name = item_name
-        
     def _has_condition(self, connection: Connection) -> bool:
         return connection[0] is not None
     
