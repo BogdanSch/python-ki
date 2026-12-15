@@ -57,7 +57,7 @@ class Room:
                 return connection
         
         for connection in connections:
-            if not connection.has_condition():
+            if not self._has_condition(connection):
                 return connection
     
     def is_closed_connection(self) -> bool:
