@@ -1,6 +1,6 @@
 from item import Item
 
-
+T = 
 
 class Room:
     def __init__(self, room_id: int, short_description: str, long_description: str) -> None:
