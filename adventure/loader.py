@@ -37,7 +37,7 @@ def load_room_graph(filename: str = "data/CrowtherAdv.dat") -> Room:
                     target_room = rooms[int(current_data)]
                     
                 if target_room is not None and destination is not None:
-                    source_room.add_connection(destination, target_room)
+                    source_room.add_connection(destination, target_room, )
                     destination = None
                     
         
