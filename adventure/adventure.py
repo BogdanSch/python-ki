@@ -45,7 +45,7 @@ class Adventure():
             return False
         
         self._history.push(self._current_room)
-        # Chain of Forced rooms
+
         while target_room.has_connection(self.FORCED_CONNECTION):
             target_room.set_visited()
             self._forced_room_description = target_room.description()
