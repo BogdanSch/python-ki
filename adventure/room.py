@@ -8,7 +8,6 @@ class Room:
         self._is_visited = False
         self._connections: dict[str, list[tuple[str | None, 'Room']]] = dict()
         self._items: list[Item] = []
-        self._required_item_name: str | None = None
         
     def set_visited(self) -> None:
         self._is_visited = True
