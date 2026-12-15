@@ -50,7 +50,7 @@ class Adventure():
         while target_room.has_connection(self.FORCED_CONNECTION):
             target_room.set_visited()
             self._forced_room_description = target_room.description()
-            target_room = target_room.get_connection(self.FORCED_CONNECTION, self.get_inventory_item_names())
+            target_room = target_room.get_connection(self.FORCED_CONNECTION, self.get_inventory_item_names())[1]
 
         self._current_room = target_room
         
