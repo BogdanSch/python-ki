@@ -35,9 +35,6 @@ class Room:
     def _has_condition(self, connection: Connection) -> bool:
         return connection[0] is not None
     
-    # def get_condition(self) -> str | None:
-    #     return self._required_item_name
-        
     def _condition_fulfilled(self, connection: Connection, tools: list[str]) -> bool:
         return connection[0] in tools 
         
