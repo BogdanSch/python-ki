@@ -39,7 +39,7 @@ class Room:
     # def condition_fulfilled(self, tools: list[str]) -> bool:
     #     return self._required_item_name in tools 
         
-    def add_connection(self, direction: str, other: 'Room') -> None:
+    def add_connection(self, direction: str, item_name: str, other: 'Room') -> None:
         self._connections.setdefault(direction, []).append(other)
         
     def has_connection(self, direction: str) -> bool:
