@@ -33,7 +33,7 @@ class Room:
     #     self._required_item_name = item_name
         
     def _has_condition(self, connection: Connection) -> bool:
-        return self. is not None
+        return connection is not None
     
     # def get_condition(self) -> str | None:
     #     return self._required_item_name
